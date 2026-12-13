@@ -90,3 +90,163 @@ header .lead{margin:0 0 20px;max-width:720px}
 .rating-buttons button{min-width:44px}
 .filters input,.filters select,.clear-rating{min-height:44px}
 .clear-rating,.team-people label button{min-width:44px}
+
+@media (min-width:1180px){
+  .wrap{
+    max-width:none;
+    width:100%;
+  }
+  .desktop-shell{
+    display:grid;
+    grid-template-columns:220px 280px minmax(0,1fr);
+    column-gap:18px;
+    align-items:start;
+  }
+  .desktop-rail,
+  .desktop-tools,
+  .desktop-main{
+    min-width:0;
+  }
+  .desktop-rail .panel{
+    margin:0 0 14px;
+    padding:15px;
+  }
+  .desktop-rail .panel h2{
+    font-size:1.25rem;
+  }
+  .desktop-tools .people-panel,
+  .desktop-tools .search-panel{
+    width:100%;
+    margin:0 0 14px;
+  }
+  .desktop-main #playHint{
+    margin:0 0 12px;
+  }
+  .desktop-main #catalog{
+    min-width:0;
+  }
+  .intro-lead{
+    font-size:.98rem!important;
+  }
+  .intro-steps{
+    gap:7px;
+  }
+  .intro-steps>div{
+    padding:8px;
+  }
+  .intro-steps strong{
+    width:28px;
+    height:28px;
+    flex-basis:28px;
+  }
+  .intro-steps small,
+  .intro-foot,
+  .inventory-hint,
+  .intro-rule{
+    font-size:.72rem;
+  }
+  .christmas-links{
+    gap:5px;
+  }
+  .christmas-links a{
+    grid-template-columns:28px 1fr;
+    padding:7px 8px;
+  }
+  .inventory-summary{
+    grid-template-columns:1fr;
+  }
+  .inventory-summary .inventory-visual{
+    display:none;
+  }
+  .inventory-stats{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+  .inventory-stats span{
+    min-width:0;
+    padding:7px 5px;
+  }
+  .inventory-link{
+    width:100%;
+    justify-content:center;
+    padding:10px;
+  }
+  .team-panel{
+    padding:14px;
+  }
+  .team-people{
+    grid-template-columns:1fr;
+  }
+  .team-actions{
+    display:grid;
+    grid-template-columns:1fr;
+  }
+  .team-actions button{
+    width:100%;
+  }
+  .add-player-form>div{
+    flex-direction:column;
+  }
+  .add-player-form button{
+    width:100%;
+  }
+  .search-panel .controls{
+    padding:12px;
+  }
+  .search-panel .filters{
+    display:grid;
+    grid-template-columns:1fr;
+  }
+  .search-panel .filters label{
+    flex-basis:auto;
+  }
+  .search-panel .actions{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+  }
+  .search-panel .actions button{
+    width:100%;
+  }
+  .chapter-group{
+    margin:0 0 14px;
+  }
+  .chapter-group .grid{
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  }
+  .card{
+    min-height:100%;
+  }
+}
+
+@media (min-width:1180px) and (max-width:1320px){
+  .desktop-shell{
+    grid-template-columns:200px 260px minmax(0,1fr);
+  }
+  .chapter-group .grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media (min-width:768px) and (max-width:1179px){
+  .wrap{
+    max-width:none;
+  }
+  .intro{
+    grid-template-columns:1fr 1fr;
+  }
+  .inventory-summary,
+  .people-panel,
+  .search-panel{
+    grid-column:1/-1;
+  }
+  .inventory-summary{
+    grid-template-columns:minmax(0,1fr) minmax(180px,35%);
+  }
+  .team-people{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .search-panel .filters{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}

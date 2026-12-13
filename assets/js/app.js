@@ -121,3 +121,51 @@ if(playerFilter){
  show();
 }
 })();
+
+(() => {
+const desktop=window.matchMedia('(min-width:1180px)');
+const wrap=document.querySelector('.wrap');
+const header=wrap?.querySelector('header');
+const intro=wrap?.querySelector('.intro');
+const people=wrap?.querySelector('#peoplePanel');
+const finder=wrap?.querySelector('#search-panel');
+const playHint=wrap?.querySelector('#playHint');
+const catalog=wrap?.querySelector('#catalog');
+if(!wrap||!header||!intro||!people||!finder||!playHint||!catalog)return;
+const panels=[...intro.querySelectorAll(':scope>.panel')];
+if(panels.length<3)return;
+const [start,christmas,inventory]=panels;
+let shell=null;
+function enterDesktop(){
+ if(shell||!desktop.matches)return;
+ shell=document.createElement('div');
+ shell.className='desktop-shell';
+ const left=document.createElement('aside');
+ left.className='desktop-rail';
+ const middle=document.createElement('aside');
+ middle.className='desktop-tools';
+ const right=document.createElement('main');
+ right.className='desktop-main';
+ left.append(start,christmas,inventory);
+ middle.append(people,finder);
+ right.append(playHint,catalog);
+ shell.append(left,middle,right);
+ wrap.insertBefore(shell,header.nextSibling);
+ intro.remove();
+}
+function leaveDesktop(){
+ if(!shell)return;
+ wrap.insertBefore(intro,shell);
+ intro.append(start,christmas,inventory,people,finder);
+ wrap.insertBefore(playHint,shell);
+ wrap.insertBefore(catalog,shell);
+ shell.remove();
+ shell=null;
+}
+function syncDesktop(){
+ if(desktop.matches)enterDesktop();
+ else leaveDesktop();
+}
+syncDesktop();
+desktop.addEventListener?.('change',syncDesktop);
+})();
