@@ -123,7 +123,7 @@ if(playerFilter){
 })();
 
 (() => {
-const desktop=window.matchMedia('(min-width:1180px)');
+const desktop=window.matchMedia('(min-width:1024px)');
 const wrap=document.querySelector('.wrap');
 const header=wrap?.querySelector('header');
 const intro=wrap?.querySelector('.intro');
@@ -141,15 +141,32 @@ function enterDesktop(){
  shell=document.createElement('div');
  shell.className='desktop-shell';
  const left=document.createElement('aside');
- left.className='desktop-rail';
- const middle=document.createElement('aside');
- middle.className='desktop-tools';
+ left.className='desktop-left';
  const right=document.createElement('main');
  right.className='desktop-main';
- left.append(start,christmas,inventory);
- middle.append(people,finder);
- right.append(playHint,catalog);
- shell.append(left,middle,right);
+ people.open=false;
+ const nav=document.createElement('nav');
+ nav.className='desktop-quick-nav';
+ nav.setAttribute('aria-label','Schnellnavigation');
+ nav.innerHTML='<a href="#"><span>1</span><strong>Start Here</strong></a><a href="#search-panel"><span>2</span><strong>Mission finden</strong></a><a href="#catalog"><span>3</span><strong>Kapitel starten</strong></a>';
+ nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',event=>{
+  const href=link.getAttribute('href');
+  if(href==='#'){
+   event.preventDefault();
+   header.scrollIntoView({behavior:'smooth',block:'start'});
+   return;
+  }
+  const target=document.querySelector(href);
+  if(!target)return;
+  event.preventDefault();
+  if(target.id==='search-panel')target.open=true;
+  if(target.tagName==='DETAILS')target.open=true;
+  target.scrollIntoView({behavior:'smooth',block:'start'});
+ }));
+ left.append(people,nav);
+ right.append(finder,catalog);
+ [...catalog.querySelectorAll('.chapter-group')].forEach(group=>group.open=true);
+ shell.append(left,right);
  wrap.insertBefore(shell,header.nextSibling);
  intro.remove();
 }
