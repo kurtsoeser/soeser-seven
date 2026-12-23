@@ -292,7 +292,8 @@ function renderTemplateImages(model,pair,visibility){
   img.id=i===0?'playTemplateImageA':'playTemplateImageB';
   img.loading='lazy';
   img.alt=show?item.alt:'';
-  img.src=show?'assets/models/'+item.image:'';
+  if(show)img.src='assets/models/'+item.image;
+  else img.removeAttribute('src');
   img.hidden=!show;
   container.append(img);
  }
@@ -373,6 +374,9 @@ document.querySelectorAll('[data-play]').forEach(button=>{
 });
 const closeButton=document.getElementById('playClose');
 closeButton?.addEventListener('click',clearTemplateArea);
+document.addEventListener('keydown',event=>{
+ if(event.key==='Escape')clearTemplateArea();
+});
 document.getElementById('playPrev')?.addEventListener('click',()=>{
  const id=document.getElementById('playId')?.textContent;
  setTemplateForCard(document.getElementById(id));

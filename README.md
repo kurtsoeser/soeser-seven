@@ -4,7 +4,7 @@
 
 Eine mobile Sammlung von LEGO-Spielen mit 200 Challenges in den Kapiteln A bis G.
 
-65 Challenges können eine lokale Modellvorlage zeigen oder verdeckt aufgeben. Die 22 digitalen Modellvorlagen liegen unter `assets/models/`; Favoriten, Bewertungen und die bestehende Spiellogik bleiben lokal im Browser erhalten.
+67 Challenges können eine lokale Modellvorlage zeigen oder verdeckt aufgeben. Die 22 digitalen Modellvorlagen liegen unter `assets/models/`; Favoriten, Bewertungen und die bestehende Spiellogik bleiben lokal im Browser erhalten.
 
 ## Status
 

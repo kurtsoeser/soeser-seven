@@ -5,7 +5,7 @@ Aus dem gelieferten **V27-HTML-Starter** eine stabile, mobile-first, statische M
 
 ## Ausgangslage
 - 200 Challenges in sieben Kapiteln A–G, feste IDs (A-001 etc.).
-- 65 Challenges können lokale Modellvorlagen sichtbar oder verdeckt nutzen; die 22 digitalen Vorlagen liegen unter `assets/models/`.
+- 67 Challenges können lokale Modellvorlagen sichtbar oder verdeckt nutzen; die 22 digitalen Vorlagen liegen unter `assets/models/`.
 - Dunkles Schwarz-Gold-Design, Blueprint-Bilder, Start Here, Christmas Run, LEGO-Inventar.
 - Spielmodus mit Regeln, Timer, W6-Würfel, Teamgenerator, Favoriten, Sternebewertungen und zusätzlichen Namen.
 - Vorhandenes JavaScript und CSS wurden nur aus HTML ausgelagert.

@@ -14,7 +14,10 @@
     "material": "15 zufällige Steine",
     "rules": "Ziehe blind 15 Steine aus einer Box. Baue daraus in 5 Minuten ein Fantasietier, das ohne Stütze steht. Gib ihm einen Namen und beschreibe seine ungewöhnlichste Fähigkeit.",
     "win": "Mission erfüllt, wenn das Tier selbstständig steht und Kopf, Körper und mindestens ein weiteres Körperteil erkennbar sind.",
-    "chaos": "Würfle vorab: Die Augenzahl bestimmt die Anzahl der Beine. Fehlende Beine dürfen angedeutet werden."
+    "chaos": "Würfle vorab: Die Augenzahl bestimmt die Anzahl der Beine. Fehlende Beine dürfen angedeutet werden.",
+    "templateSlug": "mini-hund",
+    "templateVisibility": "visible",
+    "templatePair": ""
   },
   {
     "id": "A-002",
@@ -405,7 +408,10 @@
     "material": "Zwei vergleichbare 12-Stein-Sets je Team",
     "rules": "Je Team erhält der Architekt 12 Steine und baut hinter einem Sichtschutz 60 Sekunden ein Modell. Der Partner bekommt dieselben Steintypen. Der Architekt beschreibt 3 Minuten lang ausschließlich mit Worten; zeigen, berühren und vormachen sind verboten. Danach werden beide Modelle nebeneinandergestellt.",
     "win": "Zählt Steine, die in Farbe, Position und Verbindung richtig sitzen. Mehr Treffer gewinnen; bei Gleichstand neue Runde mit 8 Steinen.",
-    "chaos": "Der Architekt darf keine Farbnamen verwenden."
+    "chaos": "Der Architekt darf keine Farbnamen verwenden.",
+    "templateSlug": "mini-roboter",
+    "templateVisibility": "hidden",
+    "templatePair": ""
   },
   {
     "id": "C-202",
