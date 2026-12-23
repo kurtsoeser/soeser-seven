@@ -20,7 +20,7 @@ document.querySelectorAll('.christmas-links a').forEach(link=>link.addEventListe
 
 
 (()=>{
-const defaults=['Spieler 1','Spieler 2','Spieler 3','Spieler 4','Spieler 5','Spieler 6','Spieler 7','Spieler 8','Spieler 9','Spieler 10','Spieler 11','Spieler 12','Spieler 13','Spieler 14'];
+const defaults=['Paul','Martin','Elias','Tobias','Emilia','Clemens','Simon'];
 const root=document.getElementById('teamPeople'),result=document.getElementById('teamResult'),playResult=document.getElementById('playTeamResult'),form=document.getElementById('addPlayerForm'),input=document.getElementById('newPlayerName'),message=document.getElementById('addPlayerMessage');
 let extras=[];try{const saved=JSON.parse(localStorage.getItem('soeser-seven-extra-players-v1')||'[]');if(Array.isArray(saved))extras=saved.filter(x=>typeof x==='string'&&x.trim().length>0&&x.length<=40).slice(0,50)}catch(e){}
 const normalized=x=>x.trim().replace(/\s+/g,' ');const key=x=>normalized(x).toLocaleLowerCase('de-AT');extras=[...new Map(extras.filter(x=>!defaults.some(y=>key(y)===key(x))).map(x=>[key(x),normalized(x)])).values()];

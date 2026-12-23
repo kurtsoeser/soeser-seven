@@ -1380,14 +1380,15 @@ body.players-open{
 /* Desktop overview correction: three independent full-width tiles. */
 @media (min-width:768px){
   .desktop-overview{
-    display:flex;
-    flex-direction:column;
-    gap:12px;
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:16px;
     width:100%;
     margin:0 0 16px;
   }
   .desktop-overview>.panel{
     width:100%;
+    min-width:0;
     margin:0;
     padding:18px 20px;
   }
@@ -1444,5 +1445,29 @@ body.players-open{
   .desktop-overview .inventory-summary .inventory-link{
     display:inline-flex;
     width:auto;
+  }
+}
+
+@media (min-width:768px) and (max-width:1199px){
+  .desktop-overview .intro-steps{
+    grid-template-columns:1fr;
+  }
+  .desktop-overview .inventory-summary .inventory-stats{
+    grid-template-columns:1fr;
+  }
+}
+
+@media (min-width:768px){
+  .desktop-overview .inventory-summary{
+    grid-column:auto!important;
+  }
+  .desktop-overview .inventory-summary .inventory-stats{
+    grid-template-columns:1fr;
+  }
+  .desktop-overview .inventory-summary .inventory-stats span{
+    min-width:0;
+  }
+  .desktop-overview .inventory-summary .inventory-link{
+    max-width:100%;
   }
 }
