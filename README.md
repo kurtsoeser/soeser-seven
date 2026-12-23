@@ -2,11 +2,13 @@
 
 **BUILD. BATTLE. CHAOS. REPEAT.**
 
-Eine mobile Sammlung von LEGO-Spielen mit 135 Challenges in den Kapiteln A bis G.
+Eine mobile Sammlung von LEGO-Spielen mit 200 Challenges in den Kapiteln A bis G.
+
+65 Challenges können eine lokale Modellvorlage zeigen oder verdeckt aufgeben. Die 22 digitalen Modellvorlagen liegen unter `assets/models/`; Favoriten, Bewertungen und die bestehende Spiellogik bleiben lokal im Browser erhalten.
 
 ## Status
 
-Der V27-Starter ist integriert. Die bestehende Oberfläche, alle 135 Challenge-Karten und die ausgelagerte Spiellogik werden lokal und auf GitHub Pages geprüft. Die spätere V28-Vereinfachung ist gezielt auf diesen stabilen Stand übertragen.
+Der V27-Starter ist integriert. Die bestehende Oberfläche, alle 200 Challenge-Karten und die ausgelagerte Spiellogik werden lokal und auf GitHub Pages geprüft. Die spätere V28-Vereinfachung ist gezielt auf diesen stabilen Stand übertragen.
 
 Alle Challenge-Daten stehen zunächst weiter in `index.html`. `data/challenges.json` ist ein exportierter Referenzbestand und noch keine unabhängige Datenquelle.
 

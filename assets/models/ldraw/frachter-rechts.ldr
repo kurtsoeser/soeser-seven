@@ -1,0 +1,19 @@
+0 Frachtboot B
+0 Name: frachter-rechts.ldr
+0 Originalmodell fuer das 10696-Spielblatt
+0 // Schwimmer und Deck
+1 70 40 -24 20 1 0 0 0 1 0 0 0 1 3001.dat
+1 70 40 -24 100 1 0 0 0 1 0 0 0 1 3001.dat
+1 10 40 -32 60 1 0 0 0 1 0 0 0 1 3031.dat
+0 STEP
+0 // Kabine und Fracht
+1 15 40 -56 30 1 0 0 0 1 0 0 0 1 3004.dat
+1 15 40 -56 50 1 0 0 0 1 0 0 0 1 3004.dat
+1 25 10 -56 60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 25 70 -56 60 0 0 -1 0 1 0 1 0 0 3004.dat
+1 27 30 -56 80 0 0 -1 0 1 0 1 0 0 3004.dat
+1 27 50 -56 80 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 // Kabinenabschluss und Signal
+1 4 40 -64 40 1 0 0 0 1 0 0 0 1 3022.dat
+1 1 70 -80 50 1 0 0 0 1 0 0 0 1 3005.dat

@@ -1,0 +1,22 @@
+0 Baum auf der Wiese
+0 Name: baum-auf-wiese.ldr
+0 Originalmodell fuer das 10696-Spielblatt
+0 // Wiese und Stamm
+1 10 40 -8 40 1 0 0 0 1 0 0 0 1 3031.dat
+1 4 20 -16 10 1 0 0 0 1 0 0 0 1 3023.dat
+1 70 40 -32 50 0 0 -1 0 1 0 1 0 0 3002.dat
+1 70 40 -56 50 0 0 -1 0 1 0 1 0 0 3002.dat
+0 STEP
+0 // Kreuzkrone und Seitenblätter
+1 2 40 -80 40 1 0 0 0 1 0 0 0 1 3001.dat
+1 2 40 -104 40 0 0 -1 0 1 0 1 0 0 3001.dat
+1 27 10 -104 40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 27 70 -104 40 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 // Vordere und hintere Blätter
+1 288 40 -128 10 1 0 0 0 1 0 0 0 1 3004.dat
+1 288 40 -128 70 1 0 0 0 1 0 0 0 1 3004.dat
+0 STEP
+0 // Zwei Früchte
+1 25 30 -152 10 1 0 0 0 1 0 0 0 1 3005.dat
+1 25 50 -152 70 1 0 0 0 1 0 0 0 1 3005.dat

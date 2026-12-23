@@ -196,3 +196,124 @@ teamRoot?.addEventListener('click',()=>setTimeout(updateHeaderCount,0));
 updateHeaderCount();
 [...catalog.querySelectorAll('.chapter-group')].forEach(group=>group.open=false);
 })();
+
+(()=>{
+let modelManifest=null;
+fetch('assets/models/manifest.json').then(r=>r.ok?r.json():null).then(data=>{modelManifest=data}).catch(()=>{modelManifest=null});
+
+function templateArea(){
+ let area=document.getElementById('playTemplate');
+ if(area)return area;
+ const overlay=document.getElementById('playOverlay');
+ const teamBox=overlay?.querySelector('.play-team-box');
+ area=document.createElement('section');
+ area.id='playTemplate';
+ area.className='play-template';
+ area.hidden=true;
+ area.innerHTML='<div class="play-template-head"><div><b>MODELLVORLAGE</b><strong id="playTemplateName"></strong></div><button type="button" id="playTemplateToggle">Vorlage zeigen</button></div><div class="play-template-images"></div><p class="play-template-capacity" id="playTemplateCapacity"></p>';
+ if(teamBox?.nextSibling)teamBox.parentNode.insertBefore(area,teamBox.nextSibling);
+ else teamBox?.parentNode.append(area);
+ return area;
+}
+
+function modelCapacity(model){
+ const cap=model?.capacity?.maxCopiesPooledByBoxCount;
+ if(!cap)return '';
+ return `Digital geprüft · ${model.pieceCount} Teile · identische Kopien aus 1/2/3 Boxen: ${cap['1']}/${cap['2']}/${cap['3']}`;
+}
+
+function pairCapacity(pair){
+ const cap=(pair?.capacityForOneOfEach || pair?.capacityForOneEach || pair?.capacityForOneOfEachPair)?.maxCopiesPooledByBoxCount;
+ if(!cap)return '';
+ return `Vergleichspaar · ein Modell von jeder Variante aus 1/2/3 Boxen: ${cap['1']}/${cap['2']}/${cap['3']}`;
+}
+
+function resetTemplate(){
+ const area=document.getElementById('playTemplate');
+ if(!area)return;
+ area.hidden=true;
+ area.querySelectorAll('.play-template-images img').forEach(img=>{img.hidden=true;img.removeAttribute('src')});
+ const toggle=document.getElementById('playTemplateToggle');
+ if(toggle)toggle.textContent='Vorlage zeigen';
+}
+
+function ensureTemplateImage(id,alt,src){
+ const container=document.querySelector('.play-template-images');
+ let img=document.getElementById(id);
+ if(!img){
+  img=document.createElement('img');
+  img.id=id;
+  img.loading='lazy';
+  container.append(img);
+ }
+ img.alt=alt||'';
+ img.src=src;
+ img.hidden=true;
+ return img;
+}
+
+function setTemplateForCard(card){
+ if(!card)return resetTemplate();
+ const slug=card.dataset.templateSlug||'';
+ if(!slug)return resetTemplate();
+ const area=templateArea();
+ if(!area)return;
+ const toggle=document.getElementById('playTemplateToggle');
+ const name=document.getElementById('playTemplateName');
+ const capacity=document.getElementById('playTemplateCapacity');
+ const model=modelManifest?.models?.find(m=>m.slug===slug);
+ if(!model){area.hidden=true;return}
+ const pairId=card.dataset.templatePair||'';
+ const pair=pairId?modelManifest.comparisonPairs?.find(p=>p.id===pairId):null;
+ name.textContent=model.name;
+ capacity.textContent=pair?pairCapacity(pair):modelCapacity(model);
+ const imgA=ensureTemplateImage('playTemplateImageA',model.alt,'assets/models/'+model.image);
+ let imgB=null;
+ if(pair&&pair.modelSlugs?.length===2){
+  const second=modelManifest.models.find(m=>m.slug===pair.modelSlugs[1]);
+  if(second){
+   imgB=ensureTemplateImage('playTemplateImageB',second.alt,'assets/models/'+second.image);
+  }
+ }
+ const visibleDefault=card.dataset.templateVisibility==='visible';
+ area.hidden=false;
+ if(visibleDefault){
+  imgA.hidden=false;
+  if(pair&&imgB?.src)imgB.hidden=false;
+  toggle.textContent='Vorlage ausblenden';
+ }else{
+  imgA.hidden=true;
+  if(imgB)imgB.hidden=true;
+  toggle.textContent='Vorlage zeigen';
+ }
+ if(toggle.dataset.bound!=='1'){
+  toggle.dataset.bound='1';
+  toggle.addEventListener('click',()=>{
+   const showing=imgA.hidden===false;
+   imgA.hidden=showing;
+   if(pairId&&imgB?.src)imgB.hidden=showing;
+   toggle.textContent=showing?'Vorlage zeigen':'Vorlage ausblenden';
+  });
+ }
+}
+
+document.querySelectorAll('[data-play]').forEach(button=>{
+ button.addEventListener('click',()=>{
+  setTimeout(()=>{
+   const id=document.getElementById('playId')?.textContent||button.dataset.play;
+   const card=document.getElementById(id);
+   setTemplateForCard(card);
+  },0);
+ });
+});
+const closeButton=document.getElementById('playClose');
+closeButton?.addEventListener('click',resetTemplate);
+document.getElementById('playPrev')?.addEventListener('click',()=>setTimeout(()=>{
+ const id=document.getElementById('playId')?.textContent;
+ setTemplateForCard(document.getElementById(id));
+},0));
+document.getElementById('playNext')?.addEventListener('click',()=>setTimeout(()=>{
+ const id=document.getElementById('playId')?.textContent;
+ setTemplateForCard(document.getElementById(id));
+},0));
+})();

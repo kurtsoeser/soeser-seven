@@ -1,0 +1,22 @@
+0 Bogenbrücke
+0 Name: bogenbruecke.ldr
+0 Originalmodell fuer das 10696-Spielblatt
+0 // Grundplatte und Pfeiler
+1 14 80 -8 40 1 0 0 0 1 0 0 0 1 3035.dat
+1 71 40 -32 40 1 0 0 0 1 0 0 0 1 3003.dat
+1 71 120 -32 40 1 0 0 0 1 0 0 0 1 3003.dat
+0 STEP
+0 // Überhang und Balken
+1 25 50 -56 40 1 0 0 0 1 0 0 0 1 3002.dat
+1 25 110 -56 40 1 0 0 0 1 0 0 0 1 3002.dat
+1 71 80 -80 40 1 0 0 0 1 0 0 0 1 3007.dat
+0 STEP
+0 // Fahrbahn und rote Markierung
+1 272 80 -88 30 1 0 0 0 1 0 0 0 1 3710.dat
+1 272 80 -88 50 1 0 0 0 1 0 0 0 1 3710.dat
+1 4 30 -88 40 0 0 -1 0 1 0 1 0 0 3023.dat
+1 4 130 -88 40 0 0 -1 0 1 0 1 0 0 3023.dat
+0 STEP
+0 // Zwei Pfosten
+1 0 30 -112 30 1 0 0 0 1 0 0 0 1 3005.dat
+1 0 130 -112 30 1 0 0 0 1 0 0 0 1 3005.dat
