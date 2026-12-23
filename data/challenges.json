@@ -14,7 +14,10 @@
     "material": "15 zufällige Steine",
     "rules": "Ziehe blind 15 Steine aus einer Box. Baue daraus in 5 Minuten ein Fantasietier, das ohne Stütze steht. Gib ihm einen Namen und beschreibe seine ungewöhnlichste Fähigkeit.",
     "win": "Mission erfüllt, wenn das Tier selbstständig steht und Kopf, Körper und mindestens ein weiteres Körperteil erkennbar sind.",
-    "chaos": "Würfle vorab: Die Augenzahl bestimmt die Anzahl der Beine. Fehlende Beine dürfen angedeutet werden."
+    "chaos": "Würfle vorab: Die Augenzahl bestimmt die Anzahl der Beine. Fehlende Beine dürfen angedeutet werden.",
+    "templateSlug": "mini-hund",
+    "templateVisibility": "visible",
+    "templatePair": ""
   },
   {
     "id": "A-002",
@@ -335,9 +338,9 @@
       "▣ 1 Box bei 7 Pers."
     ],
     "material": "Beutel mit je sechs roten, blauen, gelben und grünen Teilen; Punktepapier",
-    "rules": "Alle schreiben vor dem ersten Zug verdeckt eine Farbe auf. Zieht einen Stein und legt ihn zurück. Wer getroffen hat, bekommt einen Punkt und muss in der nächsten Runde eine andere Farbe wählen. Wer nicht getroffen hat, darf wechseln oder bleiben. Schreibt vor jedem Zug den aktuellen Tipp verdeckt auf und zeigt ihn gleichzeitig. Acht Runden.",
-    "win": "Die meisten Punkte gewinnen.",
-    "chaos": "Nach einem Treffer ist die Farbe für zwei Runden gesperrt."
+    "rules": "1. Alle schreiben eine geheime Farbe auf. 2. Eine Person zieht einen Teil aus dem Beutel und legt ihn sichtbar zurück. 3. Jeder Spieler zeigt gleichzeitig seinen Tipp. 4. Jeder Treffer bringt einen Punkt; acht Runden werden gespielt.",
+    "win": "Die meisten Trefferpunkte nach acht Runden gewinnen. Bei Gleichstand gewinnt der Spieler mit den meisten unterschiedlichen richtigen Farben.",
+    "chaos": "In jeder Runde muss eine andere Farbe gewählt werden."
   },
   {
     "id": "B-114",
@@ -405,7 +408,10 @@
     "material": "Zwei vergleichbare 12-Stein-Sets je Team",
     "rules": "Je Team erhält der Architekt 12 Steine und baut hinter einem Sichtschutz 60 Sekunden ein Modell. Der Partner bekommt dieselben Steintypen. Der Architekt beschreibt 3 Minuten lang ausschließlich mit Worten; zeigen, berühren und vormachen sind verboten. Danach werden beide Modelle nebeneinandergestellt.",
     "win": "Zählt Steine, die in Farbe, Position und Verbindung richtig sitzen. Mehr Treffer gewinnen; bei Gleichstand neue Runde mit 8 Steinen.",
-    "chaos": "Der Architekt darf keine Farbnamen verwenden."
+    "chaos": "Der Architekt darf keine Farbnamen verwenden.",
+    "templateSlug": "mini-roboter",
+    "templateVisibility": "hidden",
+    "templatePair": ""
   },
   {
     "id": "C-202",
@@ -590,7 +596,7 @@
       "▣ STANDARD"
     ],
     "material": "Je Team 40 Steine und ein Radsatz; drei Auftragszettel",
-    "rules": "Beide Dreierteams bekommen je 40 Steine und einen vergleichbaren Radsatz. Zieht geheim eine Zusatzaufgabe: Dach, abnehmbares Teil oder genau zwei sichtbare Farben. Baut sechs Minuten. Danach prüft ihr beide Fahrzeuge und erratet die gegnerische Zusatzaufgabe.",
+    "rules": "Beide Dreierteams bekommen je 40 Steine und einen vergleichbaren Radsatz. Zieht geheim eine Zusatzaufgabe: Dach, abnehmbares Teil oder genau zwei sichtbare Farben. Baut acht Minuten. Danach prüft ihr beide Fahrzeuge und erratet die gegnerische Zusatzaufgabe.",
     "win": "Je ein Punkt für rollendes Fahrzeug, erfüllten Geheimauftrag und korrekt erratenen gegnerischen Auftrag. Bei Gleichstand eine weitere Runde ohne Geheimauftrag.",
     "chaos": "Zusatzaufgabe erst nach 3 Minuten ziehen."
   },
@@ -657,10 +663,10 @@
       "✧ Geheim",
       "▣ STANDARD"
     ],
-    "material": "40 Steine je Team",
-    "rules": "Jedes Team erhält 40 Steine. Nur Person A kennt die geheime Aufgabe „Fahrzeug mit Dach und Ladefläche“. A darf 30 Sekunden schweigend maximal 10 Steine vorbauen. Danach bauen B und C fünf Minuten weiter; A darf nur zusehen.",
-    "win": "Das Team gewinnt, dessen Fahrzeug frei rollt und Dach sowie Ladefläche besitzt. Schaffen es beide, gewinnt das Fahrzeug mit weniger verbauten Steinen.",
-    "chaos": "A darf nur 5 Steine vorbauen."
+    "material": "40 Bausteine je Team; eine Fahrzeuggrundplatte, zwei Zettel, Räder",
+    "rules": "1. Zieht einen Zettel mit „Fahrzeug mit Dach und Ladefläche“. 2. Person A baut 30 Sekunden bis zu zehn Steine als sichtbaren Hinweis. 3. Die anderen bauen vier Minuten weiter; Person A bleibt nur Beobachter. 4. Fügt am Ende Räder und beide Merkmale sichtbar hinzu.",
+    "win": "Das Team hat ein freistehendes Fahrzeug mit Dach und einer erkennbaren Ladefläche. Wenn beide Teams erfolgreich sind, gewinnt das Fahrzeug mit weniger Bausteinen.",
+    "chaos": "Person A darf höchstens fünf Steine vorbauen."
   },
   {
     "id": "D-306",
@@ -725,10 +731,10 @@
       "✧ Reparatur · Zusammenarbeit",
       "▣ 1 Box bei 6 Pers."
     ],
-    "material": "Je Dreierteam 35 Bausteine, zwei gleich hohe Bücher, Lineal, Würfel, Timer",
-    "rules": "Baut drei Minuten eine Brücke. Würfelt: 1–2 entfernt einen Stein am Ende, 3–4 in der Mitte, 5–6 an einer Stütze. Ist dort keiner erreichbar, nehmt einen frei erreichbaren Brückenstein. Repariert zwei Minuten.",
-    "win": "Größte freie Spannweite, die auf denselben Büchern zehn Sekunden hält. Ohne gültige Brücke: 0 cm.",
-    "chaos": "Nur eine Person darf während der Reparatur sprechen."
+    "material": "Je Dreierteam 35 Bausteine, zwei gleich hohe Bücher, Lineal, Würfel und Timer",
+    "rules": "1. Baut drei Minuten eine Brücke zwischen den beiden gleich hohen Bücherenden. 2. Würfelt einmal: 1–2 entfernt einen Stein am Ende, 3–4 aus der Mitte, 5–6 an einer Stütze. 3. Entfernt nur den gewürfelten Stein und repariert die Brücke zwei Minuten.",
+    "win": "Erfolg, wenn die reparierte Brücke beide Bücher verbindet und zehn Sekunden ohne Einsturz hält.",
+    "chaos": "Während der Reparatur darf nur eine Person sprechen."
   },
   {
     "id": "D-310",
@@ -760,7 +766,7 @@
       "▣ 1 Box bei 6 Pers."
     ],
     "material": "Je Dreierteam 35 Bausteine, vier Sonderteile, Timer",
-    "rules": "Baut sechs Minuten ein Haus mit Dach und Türöffnung. Bei Minute 1, 2, 3 und 4 wird je ein Sonderteil angeboten. Bietet verdeckt null bis drei unbenutzte Teile. Nur das höchste eindeutige Gebot über null gewinnt und wird bezahlt; sonst bleibt das Teil liegen. Pausiert den Bautimer für jedes Gebot kurz.",
+    "rules": "Baut acht Minuten ein Haus mit Dach und Türöffnung. Bei Minute 1, 2, 3 und 4 wird je ein Sonderteil angeboten. Bietet verdeckt null bis drei unbenutzte Teile. Nur das höchste eindeutige Gebot über null gewinnt und wird bezahlt; sonst bleibt das Teil liegen. Pausiert den Bautimer für jedes Gebot kurz.",
     "win": "Höchstes vollständiges Haus, das zehn Sekunden steht. Bei Gleichstand: weniger verbaute Teile.",
     "chaos": "Letztes Sonderteil erst nach dem Gebot zeigen."
   },
@@ -1698,5 +1704,1900 @@
     "rules": "Zieht pro Team eine geheime Zielfarbe. Handelt drei Minuten außchließlich mit Gesten und freiwilligen Tauschangeboten. Deckt danach die Ziele auf.",
     "win": "Die meisten Steine in der eigenen Zielfarbe gewinnen.",
     "chaos": "Nach 90 Sekunden nur noch Zweierpakete tauschen."
+  },
+  {
+    "id": "A-008",
+    "title": "Die verbotene Farbe",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 6,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 6 Min.",
+      "✧ Kreativität · Einschränkung",
+      "▣ 1 Box bei 1 Pers."
+    ],
+    "material": "Gemischte Steine; drei Becher",
+    "rules": "1. Zieht verdeckt eine verbotene Farbe. 2. Baut fünf Minuten ein kleines Fahrzeug. 3. Verwendet keine sichtbaren Teile der gezogenen Farbe. 4. Prüft nach dem Bau das Fahrzeug auf Sichtbarkeit der Farbe.",
+    "win": "Das Fahrzeug steht frei und enthält keine sichtbare Teilfläche der verbotenen Farbe.",
+    "chaos": "Die verbotene Farbe wird zufällig in der letzten Minute gewechselt."
+  },
+  {
+    "id": "A-009",
+    "title": "Der Stein-Doppelgänger",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 7,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 7 Min.",
+      "✧ Gedächtnis · Form",
+      "▣ STANDARD"
+    ],
+    "material": "Vier Paare gleich geformter Teile",
+    "rules": "1. Baut mit einem Satz vier bis sechs Teile zu einem kleinen Turm. 2. Betrachtet ihn 20 Sekunden. 3. Baut mit einem zweiten Satz eine Kopie, ohne das Original anzusehen. 4. Vergleicht Form und Lage.",
+    "win": "Mindestens acht Steine stimmen in Form, Lage oder Ausrichtung überein.",
+    "chaos": "Nur mit einer Hand bauen."
+  },
+  {
+    "id": "A-010",
+    "title": "Keine Ecke erlaubt",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 8,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 8 Min.",
+      "✧ Architektur · Restriktion",
+      "▣ 1 Box bei 1 Pers."
+    ],
+    "material": "Gemischte Bausteine",
+    "rules": "1. Baut acht Minuten eine Landschaft aus gemischten Steinen. 2. Vermeidet ein rechtwinkliges Gebäude. 3. Baut keine lange gerade Mauer. 4. Teilt die Landschaft in drei erkennbare Bereiche.",
+    "win": "Die Landschaft hat drei Bereiche und kein klassisches Eckgebäude.",
+    "chaos": "Mindestens ein Bereich steht auf einer nicht tragenden, optisch schwebenden Fläche."
+  },
+  {
+    "id": "A-011",
+    "title": "Rückwärts erfunden",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 6,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 6 Min.",
+      "✧ Chaos · Kreativität",
+      "▣ STANDARD"
+    ],
+    "material": "Gemischte Steine",
+    "rules": "1. Erfinde zuerst einen Namen und eine ungewöhnliche Eigenschaft. 2. Baue fünf Minuten das passende Miniaturmodell. 3. Stelle das Modell mit dem Namen vor.",
+    "win": "Name, Eigenschaft und Modell passen widerspruchsfrei zusammen.",
+    "chaos": "Der Name muss auf ein Geräusch enden."
+  },
+  {
+    "id": "A-012",
+    "title": "Der humorvolle Mangel",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 5,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 5 Min.",
+      "✧ Humor · Kreativität",
+      "▣ STANDARD"
+    ],
+    "material": "Sechs bis zehn gemischte Teile",
+    "rules": "1. Würfelt einen absichtlichen Mangel: Rad, Dach, Spitze oder Tür. 2. Baut vier Minuten etwas Nützliches. 3. Zeigt den gezogenen Mangel deutlich.",
+    "win": "Das Modell erfüllt seinen Zweck trotz des sichtbaren Mangels.",
+    "chaos": "Der Mangel wird erst nach 60 Sekunden Bauzeit bekannt."
+  },
+  {
+    "id": "B-117",
+    "title": "Der Farbstreik",
+    "chapter": "B",
+    "mode": "Duo",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Team · Farbe",
+      "▣ 2 Boxen bei 2 Pers."
+    ],
+    "material": "Je 15 Teile pro Person; eine verbotene Farbe",
+    "rules": "1. Jede Person zieht eine verbotene Farbe. 2. Baut vier Minuten eine eigene Szene. 3. Verbindet beide Szenen in der Mitte. 4. Prüft, ob die verbotene Farbe sichtbar richtig verwendet wurde.",
+    "win": "Die Szene wirkt zusammenhängend und die verbotene Farbe erscheint nur in der zugewiesenen Hälfte.",
+    "chaos": "Nach zwei Minuten tauschen beide Personen ihre Hälfte."
+  },
+  {
+    "id": "B-118",
+    "title": "Nur die Mitte zählt",
+    "chapter": "B",
+    "mode": "Team",
+    "minutes": 10,
+    "labels": [
+      "♟ 2–4 Spieler",
+      "◷ 10 Min.",
+      "✧ Team · Mitte",
+      "▣ 2 Boxen bei 4 Pers."
+    ],
+    "material": "Gemeinsame Baufläche; gemischte Steine",
+    "rules": "1. Teilt die Baufläche in vier Bereiche. 2. Plant drei Minuten gemeinsam. 3. Jede Person baut in ihrem zugewürfelten Bereich. 4. Verbindet alle Viertel in der Mitte.",
+    "win": "Die Mitte enthält mindestens drei sichtbare Verbindungen und kein Randfeld bleibt leer.",
+    "chaos": "Eine Person darf nur eine Hand benutzen."
+  },
+  {
+    "id": "B-119",
+    "title": "Der unsichtbare Auftrag",
+    "chapter": "B",
+    "mode": "Duo",
+    "minutes": 9,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 9 Min.",
+      "✧ Gedächtnis · Geheimauftrag",
+      "▣ 1 Box bei 2 Pers."
+    ],
+    "material": "Gemischte Steine; zwei kleine Zettel",
+    "rules": "1. Jede Person schreibt einen heimlichen Auftrag auf einen Zettel. 2. Baut fünf Minuten nebeneinander. 3. Nennt den Auftrag nicht laut. 4. Ratet beide Aufträge getrennt.",
+    "win": "Mindestens einer der beiden Aufträge wird am Modell richtig erraten.",
+    "chaos": "Der Auftrag darf keine Form oder Farbe nennen."
+  },
+  {
+    "id": "B-120",
+    "title": "Baue rückwärts",
+    "chapter": "B",
+    "mode": "Duo",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Zeitumkehr · Team",
+      "▣ 1 Box bei 2 Pers."
+    ],
+    "material": "Gemischte Steine; zwei Bauflächen",
+    "rules": "1. Person A baut zwei Minuten ein Startmodell. 2. Person B entfernt drei Minuten lang nur vereinbarte Teile und legt sie zur Seite. 3. Person B baut mit diesen Teilen drei Minuten etwas Neues.",
+    "win": "Das neue Modell ist sichtbar anders und steht zehn Sekunden.",
+    "chaos": "Person B muss den zuletzt entfernten Stein zuerst wiederverwenden."
+  },
+  {
+    "id": "B-121",
+    "title": "Ein Stein pro Minute",
+    "chapter": "B",
+    "mode": "Team",
+    "minutes": 12,
+    "labels": [
+      "♟ 2–4 Spieler",
+      "◷ 12 Min.",
+      "✧ Tempo · Limit",
+      "▣ 2 Boxen bei 4 Pers."
+    ],
+    "material": "Eine große Teilmenge; Timer",
+    "rules": "1. Baut zwölf Minuten an einem gemeinsamen Modell. 2. Jede Minute darf jede Person genau einen Stein setzen. 3. Zwischen den Minuten werden keine Steine bewegt.",
+    "win": "Das Modell ist zusammenhängend und zeigt mindestens vier erkennbare Details.",
+    "chaos": "In Minute vier wird eine verbotene Steingröße ausgelost."
+  },
+  {
+    "id": "C-212",
+    "title": "Links gegen Rechts",
+    "chapter": "C",
+    "mode": "Duell",
+    "minutes": 7,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 7 Min.",
+      "✧ Duell · Platz",
+      "▣ 1 Box bei 2 Pers."
+    ],
+    "material": "Eine gemeinsame Baufläche; je 20 Teile",
+    "rules": "1. Teilt eine gemeinsame Baufläche in links und rechts. 2. Beide Seiten bauen drei Minuten eine Fahrzeughälfte. 3. Verbindet die Hälften in der Mitte. 4. Prüft das Freistehen.",
+    "win": "Das Fahrzeug steht zehn Sekunden und beide Hälften sind stabil verbunden.",
+    "chaos": "Die linke Seite darf keine rote Farbe verwenden."
+  },
+  {
+    "id": "C-213",
+    "title": "Das leise Duell",
+    "chapter": "C",
+    "mode": "Duell",
+    "minutes": 6,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 6 Min.",
+      "✧ Ruhe · Zeit",
+      "▣ 1 Box bei 2 Pers."
+    ],
+    "material": "Gemischte Steine; Sichtschutz",
+    "rules": "1. Baut zeitgleich sechs Minuten je ein Tier. 2. Jede Person darf pro Minute höchstens einmal sprechen. 3. Findet am Ende einen gemeinsamen Namen.",
+    "win": "Beide Tiere sind erkennbar und der gemeinsame Name passt zu beiden.",
+    "chaos": "Die Lautstärkeregel gilt nur in der letzten Minute."
+  },
+  {
+    "id": "C-214",
+    "title": "Zwei Boxen, kein Nehmen",
+    "chapter": "C",
+    "mode": "Duell",
+    "minutes": 9,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 9 Min.",
+      "✧ Duell · Tausch",
+      "▣ 2 Boxen bei 2 Pers."
+    ],
+    "material": "Zwei getrennte Steinmengen",
+    "rules": "1. Jede Person bekommt eine eigene Box. 2. Baut vier Minuten ein eigenes Modell. 3. Tauscht einmal genau gleich viele Teile. 4. Baut drei Minuten weiter.",
+    "win": "Beide Modelle stehen frei und erfüllen ihr zugelostes Thema.",
+    "chaos": "Der einmalige Tausch umfasst genau zehn Teile."
+  },
+  {
+    "id": "C-215",
+    "title": "Der widersprüchliche Auftrag",
+    "chapter": "C",
+    "mode": "Duell",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Paradoxon · Kreativität",
+      "▣ STANDARD"
+    ],
+    "material": "Gemischte Steine; zwei Auftragskarten",
+    "rules": "1. Jeder Spieler zieht eine Karte mit einem scheinbaren Widerspruch, zum Beispiel klein aber schwer. 2. Baut jeweils sechs Minuten ein passendes Modell. 3. Erklärt zum Schluss in höchstens zehn Worten, wie der Widerspruch funktioniert.",
+    "win": "Der Widerspruch wird als sichtbare Funktion oder optische Täuschung klar erklärt.",
+    "chaos": "Die Erklärung darf nur aus zehn Worten bestehen."
+  },
+  {
+    "id": "C-216",
+    "title": "Nicht kopieren!",
+    "chapter": "C",
+    "mode": "Duell",
+    "minutes": 7,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 7 Min.",
+      "✧ Kontrast · Duell",
+      "▣ 1 Box bei 2 Pers."
+    ],
+    "material": "Gemischte Steine; zwei Bauflächen",
+    "rules": "1. Person A baut zwei Minuten ein kleines Modell. 2. Person B baut fünf Minuten ein anderes Modell, ohne dieselben sichtbaren Teilformen oder dieselbe Hauptfarbe zu kopieren. 3. Beide Modelle werden nebeneinander verglichen.",
+    "win": "Die Modelle sind erkennbar verschieden und bestehen aus derselben Grundmenge.",
+    "chaos": "Person B muss eine Hauptfarbe verdoppeln."
+  },
+  {
+    "id": "D-312",
+    "title": "Team ohne Anführer",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 10,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 10 Min.",
+      "✧ Team · Gleichgewicht",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Gemeinsame Box; eine Bauplatte",
+    "rules": "1. Teilt das Modell in gleich große Bereiche auf. 2. Baut vier Minuten, ohne eine Gruppenleitung zu bestimmen. 3. Jeder baut nur in seinem Bereich. 4. Verbindet alle Bereiche in einer gemeinsamen Minute.",
+    "win": "Das Modell steht frei und alle Bereiche sind stabil verbunden.",
+    "chaos": "Eine Person darf nur gerade Bauteile hinzufügen."
+  },
+  {
+    "id": "D-313",
+    "title": "Nur drei bauen",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 8,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 8 Min.",
+      "✧ Team · Tempo",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Gemeinsame Steine auf einer Bauplatte; drei Rollen- oder Zettelkarten",
+    "rules": "1. Würfelt drei Bauende aus dem Team aus. 2. Die drei Bauenden bauen fünf Minuten gemeinsam. 3. Die übrigen Personen geben pro Minute genau eine kurze Anweisung. 4. Nach fünf Minuten werden die Hände weggenommen.",
+    "win": "Das Modell steht frei und setzt mindestens drei gegebene Anweisungen sichtbar um.",
+    "chaos": "Eine Anweisung darf nur aus Fragen bestehen."
+  },
+  {
+    "id": "D-314",
+    "title": "Die fünf Lücken",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 9,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 9 Min.",
+      "✧ Team · Ergänzung",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Eine Bauplatte, etwa 40 gemischte Steine und fünf Zettel",
+    "rules": "1. Baut drei Minuten einen Rahmen mit genau fünf sichtbaren Lücken. 2. Zieht der Reihe nach fünf Rollen: Dach, Tür, Rad, Farbe und Humor. 3. Jede Rolle schließt genau eine eigene Lücke. 4. Das Team verbindet alle Teile eine Minute lang.",
+    "win": "Erfolg, wenn alle fünf Lücken geschlossen sind und das Gesamtmodell frei steht.",
+    "chaos": "Eine Rolle darf eine Lücke absichtlich größer gestalten."
+  },
+  {
+    "id": "D-315",
+    "title": "Der falsche Turm",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 7,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 7 Min.",
+      "✧ Team · Optik",
+      "▣ 1 Box bei 6 Pers."
+    ],
+    "material": "Gemischte Steine",
+    "rules": "1. Baut gemeinsam einen Turm. 2. Von vorne muss der Turm wie ein Gebäude wirken; von der Seite muss ein Tier oder Fahrzeug erkennbar sein. 3. Zwei Personen prüfen beide Ansichten getrennt.",
+    "win": "Zwei Prüfer erkennen unabhängig voneinander jeweils eine andere Hauptform.",
+    "chaos": "Der Turm darf nicht mehr als 15 sichtbare Teile hoch sein."
+  },
+  {
+    "id": "D-316",
+    "title": "Team-Tausch",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 10,
+    "labels": [
+      "♟ 4–6 Spieler",
+      "◷ 10 Min.",
+      "✧ Team · Wechsel",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Zwei gemeinsame Bauflächen",
+    "rules": "1. Teilt zwei Bauflächen auf. 2. Jedes Teammitglied baut drei Minuten an einer Aufgabe. 3. Danach tauscht jede Person einmal Platz und Aufgabe mit der Nachbarperson. 4. Verbindet das Modell in der letzten Minute.",
+    "win": "Das Modell bleibt zusammenhängend und enthält mindestens zwei Ideen aus anderen Bereichen.",
+    "chaos": "Beim Platzwechsel darf nur eine Hand mitgenommen werden."
+  },
+  {
+    "id": "E-414",
+    "title": "Turm mit einem Loch",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 10,
+    "labels": [
+      "♟ 2–6 Spieler",
+      "◷ 10 Min.",
+      "✧ Architektur · Limit",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Gemischte Steine; Bauplatte",
+    "rules": "1. Baut gemeinsam einen Turm auf einer Bauplatte. 2. Lasst in der Mitte ein sichtbares Loch frei. 3. Achtet darauf, dass das Loch geplant und stabil begrenzt ist. 4. Lasst den Turm zehn Sekunden stehen.",
+    "win": "Der Turm steht zehn Sekunden und das mittige Loch bleibt offen.",
+    "chaos": "Das Loch muss groß genug für einen Schlüsselstein sein."
+  },
+  {
+    "id": "E-415",
+    "title": "Brücke ohne Stütze",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 12,
+    "labels": [
+      "♟ 2–6 Spieler",
+      "◷ 12 Min.",
+      "✧ Brücke · Balance",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Gemischte Steine; zwei markierte Tischpunkte",
+    "rules": "1. Markiert zwei Punkte auf dem Tisch. 2. Baut acht Minuten eine Brücke zwischen ihnen. 3. Entfernt vor dem Test jede Stütze unter der Mitte. 4. Prüft die freie Spannweite zehn Sekunden.",
+    "win": "Die Brücke hält zwischen den Punkten ohne mittlere Stütze zehn Sekunden.",
+    "chaos": "Die beiden Brückenhälften müssen unterschiedliche Hauptfarben haben."
+  },
+  {
+    "id": "E-416",
+    "title": "Gemeinsame Grenze",
+    "chapter": "E",
+    "mode": "Team",
+    "minutes": 9,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 9 Min.",
+      "✧ Team · Landschaft",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Gemeinsame Baufläche; zwei Farben",
+    "rules": "1. Teilt die Baufläche mit einer sichtbaren Grenze. 2. Jede Seite baut vier Minuten eine eigene Landschaft. 3. Baut die gemeinsame Mitte in der letzten Minute. 4. Achtet darauf, dass beide Seiten ineinander greifen.",
+    "win": "Die Grenze bleibt erkennbar und beide Landschaften greifen in der Mitte ineinander.",
+    "chaos": "Die Grenze darf nur aus Teilen einer dritten Farbe bestehen."
+  },
+  {
+    "id": "E-417",
+    "title": "Drei Farben, eine Kreatur",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 10,
+    "labels": [
+      "♟ 2–6 Spieler",
+      "◷ 10 Min.",
+      "✧ Kreatur · Farbe",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Drei farbliche Teilmengen",
+    "rules": "1. Jede Gruppe bekommt eine Farbe. 2. Baut gemeinsam zehn Minuten eine Kreatur mit Kopf, Körper und mindestens zwei Gliedmaßen. 3. Jede Farbe muss sichtbar eingebaut werden.",
+    "win": "Alle drei Farben sind sichtbar und die Kreatur steht frei.",
+    "chaos": "Eine Farbe darf nur in der Mitte sichtbar sein."
+  },
+  {
+    "id": "E-418",
+    "title": "Ein Bauwerk, drei Geheimnisse",
+    "chapter": "E",
+    "mode": "Team",
+    "minutes": 12,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 12 Min.",
+      "✧ Geheimnisse · Bauwerk",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Gemeinsame Steine; drei kleine Zettel",
+    "rules": "1. Verteilt drei geheime Zettel mit Bauhinweisen. 2. Baut zwölf Minuten ein gemeinsames Bauwerk. 3. Nennt die Hinweise nicht laut. 4. Die Mitspieler erraten nach dem Bau alle drei Hinweise.",
+    "win": "Mindestens zwei Geheimhinweise werden korrekt erraten.",
+    "chaos": "Ein Geheimnis darf sich nur durch Bewegung zeigen."
+  },
+  {
+    "id": "F-521",
+    "title": "Der Würfel entscheidet",
+    "chapter": "F",
+    "mode": "Solo",
+    "minutes": 6,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 6 Min.",
+      "✧ Würfel · Glück",
+      "▣ STANDARD"
+    ],
+    "material": "Gemischte Steine; Würfel",
+    "rules": "1. Teilt das Modell in drei Bauabschnitte. 2. Vor jedem Abschnitt würfelt ihr: 1–2 nur kleine Teile, 3–4 nur große Teile, 5–6 beliebige Teile. 3. Baut acht Minuten ein rollendes Gefährt.",
+    "win": "Das Gefährt hat mindestens zwei Räder und erfüllt alle drei Würfelabschnitte.",
+    "chaos": "Der letzte Abschnitt wird mit geschlossenen Augen gebaut."
+  },
+  {
+    "id": "F-522",
+    "title": "Farb-Lotto",
+    "chapter": "F",
+    "mode": "Duo",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Lotto · Farbe",
+      "▣ 1 Box bei 2 Pers."
+    ],
+    "material": "Gemischte Steine; Becher",
+    "rules": "1. Jede Person zieht drei Farbchips. 2. Baut gemeinsam acht Minuten ein Modell. 3. Alle gezogenen Farben müssen sichtbar werden. 4. Fremde Farben dürfen nicht verwendet werden.",
+    "win": "Alle gezogenen Farben sind sichtbar und keine fremde Farbe wurde verbaut.",
+    "chaos": "Eine gezogene Farbe wird erst in der letzten Minute sichtbar."
+  },
+  {
+    "id": "F-523",
+    "title": "Nur gerade Zahlen",
+    "chapter": "F",
+    "mode": "Duo",
+    "minutes": 7,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 7 Min.",
+      "✧ Würfel · Restriktion",
+      "▣ STANDARD"
+    ],
+    "material": "Gemischte Steine; Würfel",
+    "rules": "1. Würfelt in jeder Runde. 2. Bei ungerader Zahl dürfen nur gerade Formen verwendet werden, bei gerader Zahl nur ungerade Formen. 3. Baut gemeinsam sieben Minuten ein Modell.",
+    "win": "Das Modell steht und mindestens fünf Würfelrunden wurden korrekt umgesetzt.",
+    "chaos": "Ein unpassender Wurf darf einmal wiederholt werden."
+  },
+  {
+    "id": "F-524",
+    "title": "Der letzte Stein",
+    "chapter": "F",
+    "mode": "Team",
+    "minutes": 10,
+    "labels": [
+      "♟ 2–6 Spieler",
+      "◷ 10 Min.",
+      "✧ Risiko · Gemeinschaft",
+      "▣ 1 Box bei 6 Pers."
+    ],
+    "material": "Kleine gemeinsame Box",
+    "rules": "1. Das Team wählt heimlich einen letzten Stein aus. 2. Baut zehn Minuten ein Modell, ohne diesen Stein zu verwenden. 3. Enthüllt den Stein und tauscht höchstens zwei weitere Teile aus. 4. Testet die Wirkung.",
+    "win": "Das Modell wirkt mit dem enthüllten Stein vollständiger und bleibt frei stehen.",
+    "chaos": "Der letzte Stein muss mitten in das Modell passen."
+  },
+  {
+    "id": "F-525",
+    "title": "Chaoszug",
+    "chapter": "F",
+    "mode": "Team",
+    "minutes": 9,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 9 Min.",
+      "✧ Chaos · Team",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Gemischte Steine; Würfel",
+    "rules": "1. Eine neue Person würfelt jede Minute eine Regel aus: Farbe, Teilgröße, Seite oder Hand. 2. Baut neun Minuten an einem gemeinsamen Modell weiter. 3. Prüft am Ende alle neun Minuten.",
+    "win": "Mindestens sechs der neun ausgelosten Regeln sind sichtbar umgesetzt.",
+    "chaos": "In Minute neun gelten alle Regeln gleichzeitig."
+  },
+  {
+    "id": "G-623",
+    "title": "Der unsichtbare Auftrag",
+    "chapter": "G",
+    "mode": "Duo",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Bluff · Geheimauftrag",
+      "▣ 1 Box bei 2 Pers."
+    ],
+    "material": "Gemischte Steine; Zettel",
+    "rules": "1. Jede Person erhält einen verdeckten Auftrag. 2. Baut gemeinsam oder nebeneinander acht Minuten. 3. Zeigt das fertige Modell. 4. Jede Person tippt jetzt verdeckt auf den Auftrag der anderen.",
+    "win": "Mindestens einer der beiden Aufträge wird korrekt erraten.",
+    "chaos": "Ein Auftrag darf nur über eine fehlende Farbe funktionieren."
+  },
+  {
+    "id": "G-624",
+    "title": "Absichtlich falsch gebaut",
+    "chapter": "G",
+    "mode": "Duell",
+    "minutes": 7,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 7 Min.",
+      "✧ Bluff · Täuschung",
+      "▣ STANDARD"
+    ],
+    "material": "Gemischte Steine",
+    "rules": "1. Baut in sieben Minuten absichtlich ein Modell, das eine andere Aufgabe vortäuscht. 2. Die Gegner haben eine Minute zum Erraten der echten Absicht. 3. Die Absicht wird erst danach enthüllt.",
+    "win": "Mindestens eine Absicht wird falsch oder richtig erraten; die echte Absicht muss als Bauentscheidung sichtbar sein.",
+    "chaos": "Die Erklärung darf keine Bildsprache enthalten."
+  },
+  {
+    "id": "G-625",
+    "title": "Die Lüge am Tisch",
+    "chapter": "G",
+    "mode": "Team",
+    "minutes": 9,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 9 Min.",
+      "✧ Bluff · Team",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Gemeinsame Steine",
+    "rules": "1. Eine Person nennt eine neue Regel oder erklärt absichtlich einen Bluff. 2. Das Team baut neun Minuten. 3. Die anderen Personen entscheiden getrennt, ob die Regel echt oder Bluff war. 4. Danach wird die Regel aufgelöst.",
+    "win": "Mindestens drei Einschätzungen sind richtig.",
+    "chaos": "Eine echte Regel darf erst nach der Hälfte der Bauzeit gelten."
+  },
+  {
+    "id": "G-626",
+    "title": "Geheimfarbe",
+    "chapter": "G",
+    "mode": "Duo",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Geheimnis · Farbe",
+      "▣ 1 Box bei 2 Pers."
+    ],
+    "material": "Gemischte Steine; drei Farbchips",
+    "rules": "1. Jede Person wählt heimlich eine Geheimfarbe. 2. Baut gemeinsam ein Modell mit allen sichtbaren Nicht-Geheimfarben. 3. Die Geheimfarben erscheinen nur einmal verdeckt. 4. Beide Geheimfarben werden getrennt erraten.",
+    "win": "Beide Geheimfarben werden unabhängig voneinander richtig erraten.",
+    "chaos": "Eine Geheimfarbe darf nur in der Mitte sichtbar sein."
+  },
+  {
+    "id": "G-627",
+    "title": "Letzte Ausrede",
+    "chapter": "G",
+    "mode": "Team",
+    "minutes": 10,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 10 Min.",
+      "✧ Humor · Verteidigung",
+      "▣ 2 Boxen bei 6 Pers."
+    ],
+    "material": "Gemeinsame Steine",
+    "rules": "1. Baut zehn Minuten absichtlich ein unvollständiges oder schräges Modell. 2. Jede Person verteidigt einen sichtbaren Fehler in einem Satz als kreative Designentscheidung. 3. Die anderen entscheiden, ob die Verteidigung akzeptabel ist.",
+    "win": "Mindestens drei Verteidigungen werden vom Team als kreative Entscheidung akzeptiert.",
+    "chaos": "Eine Verteidigung darf aus genau einem Wort bestehen."
+  },
+  {
+    "id": "A-013",
+    "title": "Leuchtturm nachbauen",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 8,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 8 Min.",
+      "✧ Vorlage · Turm",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Ein bereitgelegter Satz aus 10696 mit dem Leuchtturm-Bauteilbild. Vorlage: Leuchtturm (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Sieht euch die Vorlage für 30 Sekunden an. 2. Baut acht Minuten den Leuchtturm. 3. Verwendet keine Fremdvorlage. 4. Lasst den Turm zehn Sekunden stehen.",
+    "win": "Der Turm steht frei und hat Sockel, Mast und sichtbare Spitze.",
+    "chaos": "Nach vier Minuten wird die Vorlage für zehn Sekunden verdeckt.",
+    "templateSlug": "leuchtturm",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "A-014",
+    "title": "Mini-Roboter mit Bewegung",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 9,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 9 Min.",
+      "✧ Vorlage · Figur",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Ein vollständiger 10696-Teilesatz für das Mini-Roboter-Modell. Vorlage: Mini-Roboter (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut acht Minuten den Mini-Roboter. 2. Fügt anschließend einen beweglichen Arm hinzu. 3. Stellt den Roboter auf eine ebene Fläche. 4. Bewegt den Arm einmal vollständig.",
+    "win": "Der Roboter steht frei und mindestens ein Arm bewegt sich sichtbar.",
+    "chaos": "Der zweite Arm darf nur aus drei Teilen bestehen.",
+    "templateSlug": "mini-roboter",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "A-015",
+    "title": "Farbtreppe abbilden",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 7,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 7 Min.",
+      "✧ Vorlage · Muster",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Farbstufen-Vorlage und geeignete 10696-Teile. Vorlage: Farbstufen (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Betrachtet die Farbstufen-Vorlage 20 Sekunden. 2. Baut fünf Minuten dieselbe Aufstiegfolge. 3. Haltet die Reihenfolge der Farbwerte ein. 4. Prüft die Stufenhöhe.",
+    "win": "Mindestens vier Stufen sind in Farbe und Höhe eindeutig erkennbar.",
+    "chaos": "Eine Stufe wird verdeckt vorgelesen statt gezeigt.",
+    "templateSlug": "farbstufen",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "A-016",
+    "title": "Baum auf Wiese aus Erinnerung",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 8,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 8 Min.",
+      "✧ Gedächtnis · Natur",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Baum-auf-Wiese-Vorlage für das offene 30-Sekunden-Fenster. Vorlage: Baum auf der Wiese (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Betrachtet die Vorlage 30 Sekunden. 2. Verdeckt das Bild. 3. Baut acht Minuten Baum und Wiese aus Erinnerung. 4. Nennt jede sichtbare Figur.",
+    "win": "Baum, Wiese und mindestens zwei erkennbare Details stimmen mit der Vorlage überein.",
+    "chaos": "Nur fünf Teile dürfen zweifarbig sein.",
+    "templateSlug": "baum-auf-wiese",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "A-017",
+    "title": "Nur die Hälfte der Brücke",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 7,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 7 Min.",
+      "✧ Vorlage · Hälfte",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Bogenbrücken-Vorlage und gleiches 10696-Teileset. Vorlage: Bogenbrücke (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Betrachtet die Vorlage 20 Sekunden. 2. Baut nur die sichtbare Hälfte. 3. Ergänzt fünf Minuten eine zweite symmetrische oder passende Hälfte.",
+    "win": "Die Brücke hat zwei erkennbare Hälften und steht ohne Umfallen.",
+    "chaos": "Die zweite Hälfte darf nur aus drei Farben bestehen.",
+    "templateSlug": "bogenbruecke",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "A-018",
+    "title": "Frachtfloß in 60 Sekunden",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 5,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 5 Min.",
+      "✧ Speed · Vorlage",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Frachtfloß-Vorlage plus 10696-Teile. Vorlage: Frachtfloß (10 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Seht die Vorlage zehn Sekunden. 2. Verdeckt sie. 3. Baut 60 Sekunden ein Frachtfloß. 4. Hände weg bei der Stoppmeldung.",
+    "win": "Das Floß steht frei und hat Ladefläche sowie Rand.",
+    "chaos": "Nur eine Hand benutzen.",
+    "templateSlug": "frachtfloss",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "A-019",
+    "title": "Mini-Hund in anderer Pose",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 6,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 6 Min.",
+      "✧ Vorlage · Abwandlung",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Mini-Hund-Vorlage und passendes 10696-Teileset. Vorlage: Mini-Hund (7 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut drei Minuten den Mini-Hund. 2. Ändert danach eine Pose: Kopf, Schwanz oder Vorderbein. 3. Zeigt die Änderung deutlich.",
+    "win": "Der Hund steht frei und eine Änderung ist eindeutig sichtbar.",
+    "chaos": "Die Änderung darf nur aus zwei zusätzlichen Teilen bestehen.",
+    "templateSlug": "mini-hund",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "A-020",
+    "title": "Torhaus mit offenem Durchgang",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 7,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 7 Min.",
+      "✧ Gebäude · Vorlage",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Torhaus-Vorlage und passendes 10696-Teileset. Vorlage: Torhaus (6 Teile); Kapazität laut Modellprüfung: 2/4/6 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut fünf Minuten das Torhaus. 2. Lasst einen Durchgang frei. 3. Prüft den Durchgang mit einem kleinen LEGO-Stein.",
+    "win": "Der Durchgang ist frei und das Torhaus steht zehn Sekunden.",
+    "chaos": "Der Durchgang muss aus zwei Seiten unterschiedlich breit wirken.",
+    "templateSlug": "torhaus",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "A-021",
+    "title": "Farbkreuz spiegeln",
+    "chapter": "A",
+    "mode": "Solo",
+    "minutes": 6,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 6 Min.",
+      "✧ Muster · Vorlage",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Farbkreuz-Vorlage für 20 Sekunden. Vorlage: Farbkreuz (6 Teile); Kapazität laut Modellprüfung: 2/4/6 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Seht das Farbreuz 20 Sekunden. 2. Verdeckt die Vorlage. 3. Baut acht Minuten ein spiegelgleiches Kreuz.",
+    "win": "Mindestens vier Felder stimmen in Farbe und Lage überein.",
+    "chaos": "Eine Achse wird vertauscht.",
+    "templateSlug": "farbkreuz",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "B-122",
+    "title": "Leuchtturm-Zeitduell",
+    "chapter": "B",
+    "mode": "Duell",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Vorlage · Zeit",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Ein identischer Teilesatz je Spieler oder Staffel mit Pool aus zwei/mehr Boxen. Vorlage: Leuchtturm (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Seht die Vorlage gleich lang. 2. Baut vier Minuten parallel. 3. Beide Hände weg. 4. Vergleicht Höhe und Merkmale.",
+    "win": "Der gleichtere Leuchtturm gewinnt bei gleicher Teilezahl. Bei Gleichstand zählt der stabilere Stand.",
+    "chaos": "Die Vorlage wird nach drei Minuten verdeckt.",
+    "templateSlug": "leuchtturm",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "B-123",
+    "title": "Brückenlast-Duell",
+    "chapter": "B",
+    "mode": "Duell",
+    "minutes": 9,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 9 Min.",
+      "✧ Vorlage · Belastung",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Je ein identischer Bogenbrücken-Satz oder eine Staffel-Lösung. Vorlage: Bogenbrücke (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut beide vier Minuten dieselbe Brücke. 2. Legt drei gleich schwere Teile auf die Mitte. 3. Testet zehn Sekunden.",
+    "win": "Die Brücke mit längerer freier Spannung oder weniger Durchbiegen gewinnt.",
+    "chaos": "Nur die rechte Hälfte darf beladen werden.",
+    "templateSlug": "bogenbruecke",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "B-124",
+    "title": "Roboter-Rollen-Duell",
+    "chapter": "B",
+    "mode": "Duell",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Vorlage · Pose",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Je ein Mini-Roboter-Satz. Vorlage: Mini-Roboter (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut beide vier Minuten den Roboter. 2. Erstellt anschließend eine festgelegte Pose. 3. Beurteilt Sichtbarkeit und Stand.",
+    "win": "Der Roboter bleibt stehen und zeigt die geforderte Pose.",
+    "chaos": "Ein Arm muss nach hinten zeigen.",
+    "templateSlug": "mini-roboter",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "B-125",
+    "title": "Frachtfloß-Sprint",
+    "chapter": "B",
+    "mode": "Duell",
+    "minutes": 7,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 7 Min.",
+      "✧ Vorlage · Tempo",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Je ein Frachtfloß-Satz oder Staffelwechsel. Vorlage: Frachtfloß (10 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Seht die Vorlage 20 Sekunden. 2. Baut fünf Minuten ein Frachtfloß. 3. Legt die gleiche Anzahl Ladeteile auf.",
+    "win": "Mehr Ladefläche frei von Teilen und gleichmäßige Balance gewinnen.",
+    "chaos": "Nur eine Hand darf die Ladung einsetzen.",
+    "templateSlug": "frachtfloss",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "B-126",
+    "title": "Farbstufen-Parallele",
+    "chapter": "B",
+    "mode": "Duell",
+    "minutes": 7,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 7 Min.",
+      "✧ Vorlage · Farbe",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Je ein Farbstufen-Satz. Vorlage: Farbstufen (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut beide sechs Minuten die Farbstufen. 2. Tauscht nach zwei Minuten einmal eine nicht tragende Platte. 3. Testet die Reihenfolge.",
+    "win": "Die höhere Übereinstimmung in Farbe und Höhe gewinnt.",
+    "chaos": "Eine Stufe muss eine Farbe tauschen.",
+    "templateSlug": "farbstufen",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "B-127",
+    "title": "Baum mit Fehler",
+    "chapter": "B",
+    "mode": "Duell",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Fehlerfinden · Vorlage",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Baum-auf-Wiese-Vorlage für beide Spieler. Vorlage: Baum auf der Wiese (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Die Vorlage wird kurz gezeigt. 2. Jeder Spieler baut eine eigene Variante mit genau einem absichtlichen Fehler. 3. Tauscht die Modelle und findet den Fehler.",
+    "win": "Ein gefundenes Modell bringt einen Punkt für Fehlerdiagnose und die richtige Korrektur.",
+    "chaos": "Der Fehler muss in der Wiese liegen.",
+    "templateSlug": "baum-auf-wiese",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "B-128",
+    "title": "Hund gegen Katze",
+    "chapter": "B",
+    "mode": "Duell",
+    "minutes": 7,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 7 Min.",
+      "✧ Vergleich · Tiere",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Je ein Mini-Hund- und Mini-Katze-Satz je nach Teilnehmerzahl. Vorlage: Mini-Hund (7 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Zieht einen der beiden Tieraufträge. 2. Baut vier Minuten das zugewiesene Tier. 3. Stellt beide nebeneinander.",
+    "win": "Das Tier steht frei und zeigt mindestens zwei Kategorienmerkmale.",
+    "chaos": "Ein Tier muss eine ungewöhnliche Kopffarbe erhalten.",
+    "templateSlug": "mini-hund",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "B-129",
+    "title": "Kufenschlitten-Zeit",
+    "chapter": "B",
+    "mode": "Duell",
+    "minutes": 6,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 6 Min.",
+      "✧ Vorlage · Fahrzeug",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Je ein Kufenschlitten-Satz; aus einer Box zwei Kopien möglich. Vorlage: Kufenschlitten (8 Teile); Kapazität laut Modellprüfung: 2/4/6 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut vier Minuten den Kufenschlitten. 2. Stellt ihn auf eine ebene Fläche. 3. Schiebt ihn gleich weit frei an.",
+    "win": "Der Schlitten fährt am weitesten und kippt nicht.",
+    "chaos": "Nur eine Hand darf anschieben.",
+    "templateSlug": "kufen-schlitten",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "B-130",
+    "title": "Fensterpaar im Vergleich",
+    "chapter": "B",
+    "mode": "Duell",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Vergleichspaar · Farbe",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Vergleichspaar Farbfenseter A/B; nur eine Kopie aus einer Variante pro gemeinsamen Boxenset. Vorlage: Farbenfenster A (10 Teile); Vergleichspaar: laut Modellprüfung ist ein Exemplar jeder Variante aus zwei oder drei gemeinsamen Boxen möglich.",
+    "rules": "1. Baut in drei Minuten A. 2. Tauscht die Vorlage und baut in drei Minuten B. 3. Vergleich der zwei Fenster.",
+    "win": "Beide Fenster stehen, beide Varianten zeigen den vorgegebenen Farbumschlag.",
+    "chaos": "Die wechselnde Farbe muss in der Mitte liegen.",
+    "templateSlug": "farbenfenster",
+    "templateVisibility": "visible",
+    "templatePair": "farbenfenster-paar"
+  },
+  {
+    "id": "C-217",
+    "title": "Leuchtturm zu zweit",
+    "chapter": "C",
+    "mode": "Duo",
+    "minutes": 9,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 9 Min.",
+      "✧ Vorlage · Hälfte",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Ein Leuchtturm-Satz pro Team aus zwei gemeinsamen Boxen. Vorlage: Leuchtturm (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Teilt das Modell in Sockel und Spitze. 2. Baut jede Hälfte in getrennten Bereichen. 3. Verbindet beide Hälften in drei Minuten.",
+    "win": "Der Turm steht frei und beide Hälften sind stabil verbunden.",
+    "chaos": "Eine Hälfte darf keine gelben Teile verwenden.",
+    "templateSlug": "leuchtturm",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "C-218",
+    "title": "Brückenhälften",
+    "chapter": "C",
+    "mode": "Duo",
+    "minutes": 10,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 10 Min.",
+      "✧ Vorlage · Koordination",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Ein Bogenbrücken-Satz für beide Personen. Vorlage: Bogenbrücke (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Ein Spieler baut linke Pfeilerhälfte, der andere rechte. 2. Baut jeweils vier Minuten. 3. Verbindet gemeinsam den Mittelbogen.",
+    "win": "Die Brücke spannt frei und hält zehn Sekunden.",
+    "chaos": "Der Mittelbogen darf keine roten Teile enthalten.",
+    "templateSlug": "bogenbruecke",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "C-219",
+    "title": "Roboter-Geheimarm",
+    "chapter": "C",
+    "mode": "Duo",
+    "minutes": 9,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 9 Min.",
+      "✧ Vorlage · Geheimauftrag",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Mini-Roboter-Vorlage; gemeinsamer Teilesatz. Vorlage: Mini-Roboter (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Person A sieht die Vorlage. 2. Beschreibt den Arm in höchstens drei Sätzen. 3. Person B baut fünf Minuten. 4. Seht die Vorlage gemeinsam zur Kontrolle.",
+    "win": "Der Arm hat sichtbare Gelenk- und Greiffunktion.",
+    "chaos": "Die Beschreibung darf keine Farbe nennen.",
+    "templateSlug": "mini-roboter",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "C-220",
+    "title": "Frachtboote im Vergleich",
+    "chapter": "C",
+    "mode": "Duo",
+    "minutes": 9,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 9 Min.",
+      "✧ Vergleichspaar · Fracht",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Vergleichspaar Frachtboot A/B laut Manifest. Vorlage: Frachtboot A (11 Teile); Vergleichspaar: laut Modellprüfung ist ein Exemplar jeder Variante aus zwei oder drei gemeinsamen Boxen möglich.",
+    "rules": "1. Baut je eine Variante mit gemeinsamer Boxenplanung. 2. Testet Beladefläche und Gleichgewicht. 3. Nennt den sichtbaren Unterschied.",
+    "win": "Beide Boote stehen frei und der Unterschied wird korrekt benannt.",
+    "chaos": "Eine Variante bekommt nur drei Ladezüge.",
+    "templateSlug": "frachter-links",
+    "templateVisibility": "visible",
+    "templatePair": "frachtboot-paar"
+  },
+  {
+    "id": "C-221",
+    "title": "Farbstufen tauschen",
+    "chapter": "C",
+    "mode": "Duo",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Vorlage · Austausch",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Ein Farbstufen-Satz. Vorlage: Farbstufen (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut drei Minuten gemeinsam die unteren Stufen. 2. Tauscht die Bauendenrolle. 3. Ergänzt die oberen Stufen vier Minuten.",
+    "win": "Die Farbstufen bilden eine erkennbare Höhe und Reihenfolge.",
+    "chaos": "Eine Stufe muss eine fremde Farbe erhalten.",
+    "templateSlug": "farbstufen",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "C-222",
+    "title": "Baum aus der anderen Sicht",
+    "chapter": "C",
+    "mode": "Duo",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Vorlage · Perspektive",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Baum-auf-Wiese-Vorlage. Vorlage: Baum auf der Wiese (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Person A sieht die Vorlage. 2. Beschreibt sie fünf Minuten lang ohne Bild oder Namen. 3. Person B baut. 4. Zeigt zur Kontrolle die Vorlage.",
+    "win": "Baum und Wiese sind sichtbar und mindestens zwei Details stimmen.",
+    "chaos": "Die Beschreibung darf nur aus Fragen bestehen.",
+    "templateSlug": "baum-auf-wiese",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "C-223",
+    "title": "Mini-Giraffe mit Fehler",
+    "chapter": "C",
+    "mode": "Duo",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Vorlage · Fehler",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Mini-Giraffe-Vorlage. Vorlage: Mini-Giraffe (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut gemeinsam eine Mini-Giraffe. 2. Eine Person fügt einen unsichtbar vereinbarten Fehler ein. 3. Die andere findet ihn mit drei Blicken.",
+    "win": "Der Fehler wird gefunden und korrigiert.",
+    "chaos": "Der Fehler liegt in einer Farbe.",
+    "templateSlug": "mini-giraffe",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "C-224",
+    "title": "Gartenpavillon im Wechsel",
+    "chapter": "C",
+    "mode": "Duo",
+    "minutes": 3,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 3 Min.",
+      "✧ Vorlage · Wechsel",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Eine 12-Teil-Vorlage Gartenpavillon aus einer Box. Person A erhält die dunkelblaue 4×6-Grundplatte, zwei dunkelazurblaue 1×2-Steine, eine gelbe 1×4-Platte, eine limettengrüne 1×2-Platte und eine rote 2×2-Platte. Person B erhält zwei weiße 2×4-Platten, zwei dunkelazurblaue 1×2-Steine, eine gelbe 1×4-Platte und eine limettengrüne 1×2-Platte.",
+    "rules": "1. Person A setzt die dunkelblaue Grundplatte zuerst. 2. Danach setzen A und B genau im Wechsel je genau einen eigenen Teil. 3. Kein Vorsortieren zu einem Modul und kein vorab montiertes Teil. 4. Nach drei Minuten werden alle Teile verglichen.",
+    "win": "Alle zwölf Teile liegen in Form, Farbe und Ausrichtung wie auf der sichtbaren Vorlage; der Pavillon steht frei.",
+    "chaos": "Keine zusätzliche Chaosregel.",
+    "templateSlug": "gartenpavillon",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "C-225",
+    "title": "Farbenfenster Paarblick",
+    "chapter": "C",
+    "mode": "Duo",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Vergleichspaar · Gedächtnis",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Farbenfenster-Vergleichspaar. Vorlage: Farbenfenster A (10 Teile); Vergleichspaar: laut Modellprüfung ist ein Exemplar jeder Variante aus zwei oder drei gemeinsamen Boxen möglich.",
+    "rules": "1. Seht eine Variante 20 Sekunden. 2. Verdeckt sie. 3. Baut eine Variante. 4. Vergleicht mit der zweiten Variante.",
+    "win": "Mindestens drei Farben/Felder stimmen mit der gewählten Vorlage überein.",
+    "chaos": "Die zweite Variante muss in versetzter Lage stehen.",
+    "templateSlug": "farbenfenster",
+    "templateVisibility": "hidden",
+    "templatePair": "farbenfenster-paar"
+  },
+  {
+    "id": "C-226",
+    "title": "Musterwand mit Geheimfeld",
+    "chapter": "C",
+    "mode": "Duo",
+    "minutes": 10,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 10 Min.",
+      "✧ Vorlage · Geheimfeld",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Musterwand-Vorlage. Vorlage: Musterwand (20 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Eine Person sieht die Vorlage. 2. Baut eine Hälfte. 3. Die andere baut die zweite Hälfte nach mündlicher Beschreibung. 4. Enthüllt die Vorlage und vergleicht.",
+    "win": "Mindestens sechs Musterfelder stimmen in Lage oder Farbe.",
+    "chaos": "Ein Feld darf absichtlich fehlen.",
+    "templateSlug": "musterwand",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "D-317",
+    "title": "Leuchtturmstaffel",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 10,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 10 Min.",
+      "✧ Vorlage · Staffel",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Leuchtturm-Satz plus Staffelrollen; Kapazität laut Modellprüfung. Vorlage: Leuchtturm (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Teilt vier Bauabschnitte auf. 2. Jede Person baut genau einen Abschnitt. 3. Wechselt alle zwei Minuten die Rolle. 4. Verbindet die Abschnitte.",
+    "win": "Der Leuchtturm steht frei und alle vier Abschnitte sind sichtbar verbunden.",
+    "chaos": "Eine Rolle baut mit einer Hand.",
+    "templateSlug": "leuchtturm",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "D-318",
+    "title": "Bogenbrücke: Würfel-Baustelle",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 4,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 4 Min.",
+      "✧ Würfel · Aufbau",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Ein vorhandener Bogenbrücken-Satz mit 12 Teilen und ein Würfel.",
+    "rules": "1. Baut vier Minuten gemeinschaftlich eine einzige Bogenbrücke. 2. Reihum würfelt die Person am Zug: 1–2 wählt und setzt selbst ein Teil; 3–4 wählt die nächste Person ein loses Teil, die würfelnde Person setzt es; 5–6 wählt die würfelnde Person ein Teil, die nächste Person setzt es. 3. Passt nicht ein gewähltes Teil, darf die zuständige Person ein anderes passendes Teil wählen, ohne neu zu würfeln. 4. Der Würfel geht danach zur nächsten Person.",
+    "win": "Die 12 Teile sind verbaut, die Bogenbrücke steht auf ihrer Grundplatte und die Öffnung bleibt frei.",
+    "chaos": "Keine Pflicht-Chaosregel.",
+    "templateSlug": "bogenbruecke",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "D-319",
+    "title": "Mini-Roboter mit einer Hand",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 5,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 5 Min.",
+      "✧ Vorlage · Handwechsel",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Mini-Roboter-Vorlage (12 Teile); ein vollständiger Satz für die Runde.",
+    "rules": "1. Eine Person hält das Modell mit einer fest gewählten Hand. 2. Eine zweite Person setzt pro Zug genau einen Stein mit ihrer fest gewählten Hand. 3. Nach jedem Stein tauschen Halter und Bauperson die Rollen; weitere Personen dürfen beraten.",
+    "win": "Der Mini-Roboter steht frei und alle zwölf Teile stimmen mit der Vorlage überein.",
+    "chaos": "Vor dem Start wählt jede aktive Person ihre Bauhand; während eines Zuges darf keine zweite Hand ans Modell.",
+    "templateSlug": "mini-roboter",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "D-320",
+    "title": "Frachtfloß auf Zeit",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 8,
+    "labels": [
+      "♟ 4–6 Spieler",
+      "◷ 8 Min.",
+      "✧ Vorlage · Zeit",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Zwei identische 10-Teil-Sätze Frachtfloß aus mindestens zwei Boxen; ein gemeinsamer Stoppuhr- oder Timerstart.",
+    "rules": "1. Zwei Teams sehen dieselbe Vorlage. 2. Beide starten gleichzeitig; jedes Team baut je einen identischen Frachtfloß. 3. Bei „Fertig“ werden Hände weggenommen und die Zeit gestoppt. 4. Erst danach werden alle zehn Teile, Farben und Ausrichtungen verglichen.",
+    "win": "Das kürzere gültige Ergebnis gewinnt; gültig ist es nur, wenn alle zehn Teile in Farbe, Platz und Ausrichtung zur Vorlage passen.",
+    "chaos": "Keine Pflicht-Chaosregel.",
+    "templateSlug": "frachtfloss",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "D-321",
+    "title": "Farbstufen-Basar",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 8,
+    "labels": [
+      "♟ 4–6 Spieler",
+      "◷ 8 Min.",
+      "✧ Tausch · Team",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Zwei identische 11-Teil-Sätze Farbstufen aus mindestens zwei Boxen; Team A erhält die rote 2×2-Deckplatte, Team B erhält die grüne 4×4-Grundplatte; die restlichen 18 Teile werden je neun aufgeteilt.",
+    "rules": "1. Beide Teams sehen dieselbe Farbstufen-Vorlage. 2. Baut acht Minuten; handelt nur 1:1 freiwillig, niemand nimmt Teile weg. 3. Optional würfelt ein Team die angebotene Art: 1–3 Stein, 4–5 Platte, 6 freie Wahl. 4. Beide Teams müssen ihre eigene Farbstufe fertigbauen.",
+    "win": "Gemeinsam gewonnen, wenn beide Teams innerhalb acht Minuten jeweils alle elf Teile in richtiger Reihenfolge und Ausrichtung verbauen; keine Teamwertung gegen das andere Team.",
+    "chaos": "Keine Pflicht-Chaosregel; optional würfelt ein Angebot nur die Art des nächsten Tauschstücks.",
+    "templateSlug": "farbstufen",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "D-322",
+    "title": "Baum mit verdecktem Fehler",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 10,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 10 Min.",
+      "✧ Vorlage · Fehler",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Baum-auf-Wiese-Vorlage. Vorlage: Baum auf der Wiese (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut gemeinsam den Baum. 2. Eine Person fügt einen vereinbarten Fehler ein. 3. Das Team sucht ihn mit genau drei Blicken.",
+    "win": "Der Fehler wird gefunden und innerhalb einer Minute korrigiert.",
+    "chaos": "Der Fehler liegt in der Wiese.",
+    "templateSlug": "baum-auf-wiese",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "D-323",
+    "title": "Mini-Hund nach Ansage",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 2,
+    "labels": [
+      "♟ 2–6 Spieler",
+      "◷ 2 Min.",
+      "✧ Ansage · Vorlage",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Mini-Hund-Vorlage auf dem Bildschirm; ein 7-Teil-Satz für die Bauperson; Sichtschutz oder abgewandter Blick.",
+    "rules": "1. Eine Person sieht die verdeckte Vorlage. 2. Eine zweite Person baut mit geschlossenen Augen oder abgewandtem Blick. 3. Die Ansage beschreibt zwei Minuten lang nur Kopf, Körper, Beine und Schwanz; Gesten und Handkontakt am Modell sind verboten. Rückfragen sind erlaubt. Weitere Personen führen Timer und Rollenwechsel.",
+    "win": "Die sieben Teile sitzen in Form und Ausrichtung korrekt; der Hund steht frei und alle vier Bereiche sind erkennbar.",
+    "chaos": "In der nächsten Runde tauschen Ansage und Baurolle die Plätze; derselbe 7-Teil-Satz wird erneut verwendet.",
+    "templateSlug": "mini-hund",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "D-324",
+    "title": "Torhaus-Rollenlotto",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 9,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 9 Min.",
+      "✧ Zufall · Team",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Torhaus-Satz; sechs Rollenrollen. Vorlage: Torhaus (6 Teile); Kapazität laut Modellprüfung: 2/4/6 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Würfelt Rollen für Tor, Wand, Dach und Durchgang aus. 2. Baut in zwei Minuten pro Rolle. 3. Verbindet alle Teile.",
+    "win": "Das Torhaus steht frei und der Durchgang ist offen.",
+    "chaos": "Eine Rolle baut nur mit einer Hand.",
+    "templateSlug": "torhaus",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "D-325",
+    "title": "Doppeltor nach Gefühl",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 5,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 5 Min.",
+      "✧ Blindbau · Team",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Doppeltor-Vorlage (15 Teile); ein vollständiger Satz für das Team; nach der Vorlage 60 Sekunden Vorbereitung und vier Minuten Bauzeit.",
+    "rules": "1. Alle sehen die Doppeltor-Vorlage 60 Sekunden lang. 2. Danach legt das Team die 15 Teile griffbereit bereit. 3. Nur eine Bauperson ist aktiv: Sie setzt mit geschlossenen oder verbundenen Augen jeweils einen Stein; nur die aktive Person fasst das Modell an. Nach jedem Satz gibt sie per „Weiter“ ab. 4. Reden und Hinweise sind erlaubt.",
+    "win": "Nach vier Minuten stehen das Doppeltor frei und beide Durchgänge sind geöffnet; Farbabweichungen allein sind kein Misserfolg.",
+    "chaos": "Optional darf die aktive Person nur eine Hand benutzen.",
+    "templateSlug": "doppeltor",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "D-326",
+    "title": "Aussichtsturm still",
+    "chapter": "D",
+    "mode": "Team",
+    "minutes": 6,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 6 Min.",
+      "✧ Schweigen · Vorlage",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Aussichtsturm-Vorlage (16 Teile) sichtbar auf dem Bildschirm; ein vollständiger Satz mit 16 Teilen pro Team.",
+    "rules": "1. Alle sehen dieselbe Vorlage. 2. Die Runde dauert sechs Minuten. 3. Reihum setzt jede Person genau einen Stein. 4. Keine Sprache und keine Schrift; Gesten sind erlaubt. 5. Nach dem letzten Satz wird die Vorlage gemeinsam verglichen.",
+    "win": "Alle 16 Teile sitzen farblich und räumlich korrekt; der Turm steht zehn Sekunden frei.",
+    "chaos": "Bei der optionalen Chaosrunde darf die aktive Person beim eigenen Zug nur eine Hand benutzen.",
+    "templateSlug": "aussichtsturm",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "E-419",
+    "title": "Gemeinsamer Leuchtturm",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 12,
+    "labels": [
+      "♟ 2–7 Spieler",
+      "◷ 12 Min.",
+      "✧ Gemeinschaft · Vorlage",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Leuchtturm-Satz, Bauplatte. Vorlage: Leuchtturm (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut gemeinsam in zwei Runden. 2. Jede Person übernimmt Sockel, Mast oder Spitze. 3. Verbindet alle Teile. 4. Prüft freien Stand.",
+    "win": "Der Turm steht frei und alle drei Bereiche sind sichtbar.",
+    "chaos": "Eine Rolle darf nur kleine Teile verwenden.",
+    "templateSlug": "leuchtturm",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "E-420",
+    "title": "Gemeinsame Brücke",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 12,
+    "labels": [
+      "♟ 2–7 Spieler",
+      "◷ 12 Min.",
+      "✧ Gemeinschaft · Brücke",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Bogenbrücken-Satz und zwei Tischmarken. Vorlage: Bogenbrücke (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Markiert zwei Punkte. 2. Baut gemeinsam eine Brücke. 3. Entfernt keine zentrale Stütze. 4. Prüft zehn Sekunden.",
+    "win": "Die Brücke hält frei zwischen den Punkten.",
+    "chaos": "Eine Hälfte muss eine andere Hauptfarbe haben.",
+    "templateSlug": "bogenbruecke",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "E-421",
+    "title": "Roboter-Werkstatt",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 12,
+    "labels": [
+      "♟ 2–7 Spieler",
+      "◷ 12 Min.",
+      "✧ Gemeinschaft · Figur",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Mini-Roboter-Satz plus kleine Zusatzteile. Vorlage: Mini-Roboter (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Teilt Kopf, Körper, Arme und Beine. 2. Baut acht Minuten. 3. Fügt eine sichtbare Bewegung hinzu.",
+    "win": "Der Roboter steht frei und mindestens ein bewegliches Bauteil funktioniert.",
+    "chaos": "Nur vier Teile dürfen in einer Rolle liegen.",
+    "templateSlug": "mini-roboter",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "E-422",
+    "title": "Gemeinsames Frachtfloß",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 10,
+    "labels": [
+      "♟ 2–7 Spieler",
+      "◷ 10 Min.",
+      "✧ Gemeinschaft · Ladung",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Frachtfloß-Satz und drei Ladegruppen. Vorlage: Frachtfloß (10 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut acht Minuten das Floß. 2. Verteilt drei Ladungsgruppen. 3. Prüft Gleichgewicht auf ebener Fläche.",
+    "win": "Das Floß steht frei und alle Ladungen bleiben zehn Sekunden liegen.",
+    "chaos": "Eine Ladung darf über eine Seite ragen.",
+    "templateSlug": "frachtfloss",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "E-423",
+    "title": "Farbstufen-Landschaft",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 10,
+    "labels": [
+      "♟ 2–7 Spieler",
+      "◷ 10 Min.",
+      "✧ Gemeinschaft · Muster",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Farbstufen-Satz und eine Bauplatte. Vorlage: Farbstufen (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut vier Minuten gemeinsam die Farbstufen. 2. Ergänzt links und rechts je eine Landschaft. 3. Verbindet alle Teile.",
+    "win": "Farbstufen und Landschaft bilden eine stabile Gesamtfläche.",
+    "chaos": "Eine Landschaft erhält nur eine Hauptfarbe.",
+    "templateSlug": "farbstufen",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "E-424",
+    "title": "Gemeinsamer Baumkreis",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 11,
+    "labels": [
+      "♟ 2–7 Spieler",
+      "◷ 11 Min.",
+      "✧ Gemeinschaft · Natur",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Baum-auf-Wiese-Satz plus Baufläche. Vorlage: Baum auf der Wiese (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut Stamm und Krone gemeinsam. 2. Teilt Wiesenflächen auf. 3. Verbindet alle Teile in der letzten Minute.",
+    "win": "Baum und Wiese stehen frei und mindestens drei Details sind sichtbar.",
+    "chaos": "Eine Wiesenfläche darf nur aus einer Farbe bestehen.",
+    "templateSlug": "baum-auf-wiese",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "E-425",
+    "title": "Mini-Giraffe gemeinsam",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 10,
+    "labels": [
+      "♟ 2–7 Spieler",
+      "◷ 10 Min.",
+      "✧ Gemeinschaft · Tier",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Mini-Giraffe-Satz. Vorlage: Mini-Giraffe (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Teilt Hals, Körper und Beine. 2. Baut acht Minuten gemeinsam. 3. Prüft freien Stand.",
+    "win": "Die Giraffe steht frei und Hals, Körper und Beine sind erkennbar.",
+    "chaos": "Ein Teil muss eine andere Hauptfarbe erhalten.",
+    "templateSlug": "mini-giraffe",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "E-426",
+    "title": "Gemeinsamer Gartenpavillon",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 12,
+    "labels": [
+      "♟ 2–7 Spieler",
+      "◷ 12 Min.",
+      "✧ Gemeinschaft · Gebäude",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Gartenpavillon-Satz und Bauplatte. Vorlage: Gartenpavillon (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut Unterbau, Säulen und Dach getrennt. 2. Verbindet alle Teile in zwei Minuten. 3. Prüft das Dach.",
+    "win": "Pavillon steht frei und Dach sowie Säulen sind sichtbar.",
+    "chaos": "Eine Säule darf keine rechteckige Platte verwenden.",
+    "templateSlug": "gartenpavillon",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "E-427",
+    "title": "Vier Miniteile verbinden",
+    "chapter": "E",
+    "mode": "Koop",
+    "minutes": 10,
+    "labels": [
+      "♟ 2–7 Spieler",
+      "◷ 10 Min.",
+      "✧ Gemeinschaft · Module",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Farbkreuz-Satz und vier Modulflächen. Vorlage: Farbkreuz (6 Teile); Kapazität laut Modellprüfung: 2/4/6 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut vier kleine Module. 2. Verbinde sie in einer gemeinsamen Minute. 3. Das Zentrum muss erkennbar sein.",
+    "win": "Alle vier Module bilden ein stabiles Farbreuz.",
+    "chaos": "Ein Modul erhält nur eine Hauptfarbe.",
+    "templateSlug": "farbkreuz",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "F-526",
+    "title": "Leuchtturm-Würfelbau",
+    "chapter": "F",
+    "mode": "Solo",
+    "minutes": 8,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 8 Min.",
+      "✧ Würfel · Vorlage",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Leuchtturm-Satz und Würfel. Vorlage: Leuchtturm (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut den Turm in drei Würfelabschnitten. 2. Bei 1–2 nur kleine Teile, 3–4 nur große Teile, 5–6 beliebige Teile.",
+    "win": "Der Turm steht frei und alle drei Abschnitte sind sichtbar umgesetzt.",
+    "chaos": "Der letzte Abschnitt wird mit geschlossenen Augen gebaut.",
+    "templateSlug": "leuchtturm",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "F-527",
+    "title": "Brücke würfeln",
+    "chapter": "F",
+    "mode": "Duo",
+    "minutes": 9,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 9 Min.",
+      "✧ Würfel · Brücke",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Bogenbrücken-Satz und Würfel. Vorlage: Bogenbrücke (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut vier Minuten die linke Hälfte. 2. Würfelt für Farbe oder Teilgröße. 3. Baut die rechte Hälfte nach dem Ergebnis.",
+    "win": "Die Brücke hält zehn Sekunden.",
+    "chaos": "Die rechte Hälfte darf nur die Würfelfarbe verwenden.",
+    "templateSlug": "bogenbruecke",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "F-528",
+    "title": "Roboter-Zufallsrolle",
+    "chapter": "F",
+    "mode": "Solo",
+    "minutes": 8,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 8 Min.",
+      "✧ Würfel · Figur",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Mini-Roboter-Satz und Würfel. Vorlage: Mini-Roboter (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Würfelt Rolle, Farbe und Haltung. 2. Baut die Hälfte sichtbar. 3. Zeigt danach die Vorlage zur Kontrolle.",
+    "win": "Der Roboter steht frei und drei Zufallswerte sind sichtbar.",
+    "chaos": "Der Kopf wird auf der Rückseite gebaut.",
+    "templateSlug": "mini-roboter",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "F-529",
+    "title": "Frachtladung Würfel",
+    "chapter": "F",
+    "mode": "Duo",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Würfel · Ladung",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Frachtfloß-Satz und Würfel. Vorlage: Frachtfloß (10 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Würfelt Ladungszahl und Farbe. 2. Baut Floß und Ladung. 3. Testet Balance.",
+    "win": "Floß und Ladung bleiben zehn Sekunden stabil.",
+    "chaos": "Die Ladung darf nur aus 2×2-Platten bestehen.",
+    "templateSlug": "frachtfloss",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "F-530",
+    "title": "Farbstufen-Lotto",
+    "chapter": "F",
+    "mode": "Solo",
+    "minutes": 7,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 7 Min.",
+      "✧ Lotto · Muster",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Farbstufen-Satz und drei Farbkarten. Vorlage: Farbstufen (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Zieht drei Farbwerte. 2. Baut die Stufen in dieser Reihenfolge. 3. Prüft jede Stufe.",
+    "win": "Alle drei gezogenen Farben erscheinen in der richtigen Reihenfolge.",
+    "chaos": "Eine Farbe wird in der letzten Minute ausgespielt.",
+    "templateSlug": "farbstufen",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "F-531",
+    "title": "Baum aus dem Zufallsdeck",
+    "chapter": "F",
+    "mode": "Solo",
+    "minutes": 8,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 8 Min.",
+      "✧ Zufall · Natur",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Baum-auf-Wiese-Satz und Karten. Vorlage: Baum auf der Wiese (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Zieht drei Merkmale: Stamm, Krone, Wiese. 2. Baut nach diesen Merkmalen. 3. Zeigt die Vorlage erst zum Vergleich.",
+    "win": "Baum und Wiese besitzen alle drei gezogenen Merkmale.",
+    "chaos": "Ein Merkmal muss in einer anderen Farbe erscheinen.",
+    "templateSlug": "baum-auf-wiese",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "F-532",
+    "title": "Signalbake Würfel",
+    "chapter": "F",
+    "mode": "Duo",
+    "minutes": 6,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 6 Min.",
+      "✧ Würfel · Speed",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Signalbaken-Satz; einer der 10696-Bestände kann zwei Kopien tragen. Vorlage: Signalbake (5 Teile); Kapazität laut Modellprüfung: 2/4/6 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Würfelt Höhe oder Farbe. 2. Baut 90 Sekunden. 3. Vergleicht beide Baken.",
+    "win": "Die Bake steht frei und erfüllt beide Würfelwerte.",
+    "chaos": "Die Bake muss eine andere Hauptfarbe erhalten.",
+    "templateSlug": "signalbake",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "F-533",
+    "title": "Farbkreuz zufällig",
+    "chapter": "F",
+    "mode": "Solo",
+    "minutes": 6,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 6 Min.",
+      "✧ Würfel · Muster",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Farbkreuz-Satz; einer der 10696-Bestände kann zwei Kopien tragen. Vorlage: Farbkreuz (6 Teile); Kapazität laut Modellprüfung: 2/4/6 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Würfelt die Reihenfolge der Farben. 2. Baut das Farbreuz nach dieser Reihenfolge. 3. Prüft Spiegelung.",
+    "win": "Alle vier Arme stimmen mit der Würfelreihenfolge überein.",
+    "chaos": "Ein Arm wird vertauscht.",
+    "templateSlug": "farbkreuz",
+    "templateVisibility": "visible",
+    "templatePair": ""
+  },
+  {
+    "id": "F-534",
+    "title": "Mini-Hund Würfelpose",
+    "chapter": "F",
+    "mode": "Solo",
+    "minutes": 6,
+    "labels": [
+      "♟ 1 Spieler",
+      "◷ 6 Min.",
+      "✧ Würfel · Tier",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Mini-Hund-Satz. Vorlage: Mini-Hund (7 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Würfelt Kopf, Beine oder Schwanz. 2. Baut den Mini-Hund. 3. Verändert das Ergebnis als Pose. 4. Vergleicht mit der Vorlage.",
+    "win": "Der Hund steht frei und zeigt die gewürfelte Pose.",
+    "chaos": "Nur eine Farbe für die Pose.",
+    "templateSlug": "mini-hund",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "G-628",
+    "title": "Verdeckter Leuchtturm",
+    "chapter": "G",
+    "mode": "Duell",
+    "minutes": 9,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 9 Min.",
+      "✧ Geheimvorlage · Bluff",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Leuchtturm-Vorlage und verdeckter Auftrag. Vorlage: Leuchtturm (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Eine Person sieht die Vorlage. 2. Die andere erhält einen Teilauftrag. 3. Baut gemeinsam acht Minuten. 4. Tipper schätzt das Modell.",
+    "win": "Mindestens ein Geheimmerkmal wird richtig erraten.",
+    "chaos": "Das Geheimmerkmal darf nur in der Spitze liegen.",
+    "templateSlug": "leuchtturm",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "G-629",
+    "title": "Verdeckte Brücke",
+    "chapter": "G",
+    "mode": "Duell",
+    "minutes": 9,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 9 Min.",
+      "✧ Geheimvorlage · Bluff",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Bogenbrücken-Vorlage und ein verdeckter Auftrag. Vorlage: Bogenbrücke (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Eine Person sieht die Vorlage. 2. Baut mit verdecktem Auftrag. 3. Die Gegenseite errät das Merkmal.",
+    "win": "Das Merkmal wird richtig erraten und die Brücke steht.",
+    "chaos": "Das Merkmal liegt im Mittelbogen.",
+    "templateSlug": "bogenbruecke",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "G-630",
+    "title": "Verdeckter Roboterarm",
+    "chapter": "G",
+    "mode": "Duell",
+    "minutes": 9,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 9 Min.",
+      "✧ Geheimvorlage · Rolle",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Mini-Roboter-Vorlage und Zettel. Vorlage: Mini-Roboter (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Eine Person sieht die Vorlage. 2. Sie sagt nur eine Bewegungsrolle. 3. Der Partner baut. 4. Die Rolle wird erraten.",
+    "win": "Arm, Kopf oder Bein wurden korrekt beschrieben und stehen frei.",
+    "chaos": "Die Rolle darf nur aus Fragen bestehen.",
+    "templateSlug": "mini-roboter",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "G-631",
+    "title": "Verdecktes Frachtfloß",
+    "chapter": "G",
+    "mode": "Duell",
+    "minutes": 9,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 9 Min.",
+      "✧ Geheimvorlage · Ladung",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Frachtfloß-Vorlage und drei verdeckte Ladungsrollen. Vorlage: Frachtfloß (10 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut nach verdeckter Ladungsrolle. 2. Der Gegner errät Lage und Farbe. 3. Die Vorlage wird erst danach gezeigt.",
+    "win": "Mindestens zwei Geheimmerkmale werden richtig erraten.",
+    "chaos": "Die Ladung darf nur aus einem Teil bestehen.",
+    "templateSlug": "frachtfloss",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "G-632",
+    "title": "Verdeckte Farbstufen",
+    "chapter": "G",
+    "mode": "Duell",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Geheimvorlage · Reihenfolge",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Farbstufen-Vorlage und Farbkarten. Vorlage: Farbstufen (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Zeigt die Vorlage kurz. 2. Verdeckt sie. 3. Baut die Reihenfolge nach. 4. Der Gegner ändert ein Feld als Bluff.",
+    "win": "Mindestens drei Felder stimmen mit der Vorlage überein.",
+    "chaos": "Ein Feld wird absichtlich vertauscht.",
+    "templateSlug": "farbstufen",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "G-633",
+    "title": "Verdeckter Baumfehler",
+    "chapter": "G",
+    "mode": "Team",
+    "minutes": 10,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 10 Min.",
+      "✧ Geheimvorlage · Fehler",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Baum-auf-Wiese-Vorlage. Vorlage: Baum auf der Wiese (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut gemeinsam den Baum. 2. Eine Person fügt einen verdeckten Fehler ein. 3. Das Team sucht ihn in drei Blicken.",
+    "win": "Der Fehler wird gefunden und korrigiert.",
+    "chaos": "Der Fehler muss in der Krone liegen.",
+    "templateSlug": "baum-auf-wiese",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "G-634",
+    "title": "Verdecktes Torhaus",
+    "chapter": "G",
+    "mode": "Duell",
+    "minutes": 8,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 8 Min.",
+      "✧ Geheimvorlage · Gebäude",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Torhaus-Vorlage und Zettel. Vorlage: Torhaus (6 Teile); Kapazität laut Modellprüfung: 2/4/6 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Eine Person sieht das Torhaus. 2. Gibt nur einen Hinweis pro Minute. 3. Der andere baut. 4. Vergleich mit der Vorlage.",
+    "win": "Durchgang und Dach stimmen mit der Vorlage überein.",
+    "chaos": "Der Hinweis darf keine Farbe nennen.",
+    "templateSlug": "torhaus",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "G-635",
+    "title": "Verdecktes Doppeltor",
+    "chapter": "G",
+    "mode": "Duell",
+    "minutes": 10,
+    "labels": [
+      "♟ 2 Spieler",
+      "◷ 10 Min.",
+      "✧ Geheimvorlage · Bauwerk",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Doppeltor-Vorlage und Zettel. Vorlage: Doppeltor (15 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Baut die Hälfte aus mündlichem Hinweis. 2. Die andere Hälfte wird verdeckt ergänzt. 3. Die Vorlage wird erst am Ende gezeigt.",
+    "win": "Mindestens eine Öffnung und das Dach stimmen.",
+    "chaos": "Eine Öffnung muss größer wirken.",
+    "templateSlug": "doppeltor",
+    "templateVisibility": "hidden",
+    "templatePair": ""
+  },
+  {
+    "id": "G-636",
+    "title": "Verdeckte Musterwand",
+    "chapter": "G",
+    "mode": "Team",
+    "minutes": 12,
+    "labels": [
+      "♟ 3–6 Spieler",
+      "◷ 12 Min.",
+      "✧ Geheimvorlage · Muster",
+      "▣ MODELLVORLAGE"
+    ],
+    "material": "Musterwand-Vorlage. Vorlage: Musterwand (20 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
+    "rules": "1. Verteilt sechs Musterfelder. 2. Jede Person baut einen verdeckten Bereich. 3. Verbindet die Felder. 4. Vergleicht mit der Vorlage.",
+    "win": "Mindestens sechs Musterfelder stimmen in Farbe oder Lage.",
+    "chaos": "Ein Feld wird absichtlich verspiegelt.",
+    "templateSlug": "musterwand",
+    "templateVisibility": "hidden",
+    "templatePair": ""
   }
 ]

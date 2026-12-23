@@ -1,0 +1,22 @@
+QUELLEN UND LIZENZEN
+
+Set 10696 (484 Teile): https://www.lego.com/en-us/service/building-instructions/10696
+Offizielle Teileübersicht Heft 6517264, S. 57–59: https://assets.prod.dbix.i.lego.com/pdf/10696/6517264.pdf#page=57
+Katalogabgleich regulärer Einträge, BrickLink 10696-1: https://v2.bricklink.com/catalog/set/10696-1/inventory
+LDraw-Format und Maße: https://library.ldraw.org/documentation/ldraw-file-format/ldraw-file-format-specification
+LDraw-Farbcodes: https://library.ldraw.org/library/official/LDConfig.ldr
+LDraw-Teilebibliothek: https://library.ldraw.org/documentation/licenses-and-legal/ldraworg-contributor-agreement
+Bitte bei einer separat bezogenen Teilebibliothek die Lizenz der jeweiligen
+Datei beachten (offizielle verwendete Teile-Referenzen hier: CC BY 4.0).
+Das ZIP liefert keine fremden Geometrien, offiziellen Abbildungen oder
+Anleitungsseiten mit. Die Elementnummern, Mengen und Farbnamen sind
+Sachangaben der Teileübersicht, keine nachgebaute LEGO-Anleitung.
+
+Modelle und Illustrationen sind originale, deterministische Entwürfe
+für diesen Prototyp, keine offiziellen LEGO-Modelle oder Produktfotos.
+Frei zur Verwendung und Bearbeitung für dieses Projekt. LEGO® ist eine
+Marke der LEGO Gruppe. Keine Verbindung oder Unterstützung behauptet.
+Die RGB-Farben sind nur Näherungen.
+
+Digital geprüft: Element-ID, Farbe und reguläre Menge je Box; kollisionsfreie Körper auf Noppenraster; Noppenkontakt, endgültiger Verbund, Aufbau von unten nach oben und einfacher statischer Stand auf ebener Fläche über Schwerpunkt-Näherung.
+Grenzen: Nicht physisch gebaut. Keine Prüfung von Klemmkraft, Last, Stößen, Rollen, Gleiten, Schwimmen oder Beweglichkeit. Box-Kapazitäten gelten für vollständige Sets.

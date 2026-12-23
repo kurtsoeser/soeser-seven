@@ -1,0 +1,14 @@
+0 Kufenschlitten
+0 Name: kufen-schlitten.ldr
+0 Originalmodell fuer das 10696-Spielblatt
+0 // Kufen und Deck
+1 322 60 -8 10 1 0 0 0 1 0 0 0 1 3666.dat
+1 322 60 -8 70 1 0 0 0 1 0 0 0 1 3666.dat
+1 15 40 -16 40 0 0 -1 0 1 0 1 0 0 3020.dat
+1 71 80 -16 40 0 0 -1 0 1 0 1 0 0 3020.dat
+0 STEP
+0 // Sitz und Abschluss
+1 4 40 -24 40 1 0 0 0 1 0 0 0 1 3022.dat
+1 272 70 -24 40 0 0 -1 0 1 0 1 0 0 3710.dat
+1 191 60 -48 40 1 0 0 0 1 0 0 0 1 3001.dat
+1 25 80 -72 50 1 0 0 0 1 0 0 0 1 3004.dat

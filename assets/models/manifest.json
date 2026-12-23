@@ -1,0 +1,2990 @@
+{
+  "schemaVersion": 1,
+  "setNumber": "10696",
+  "modelCount": 22,
+  "imageSize": {
+    "width": 640,
+    "height": 480
+  },
+  "overview": "uebersicht.png",
+  "modelUse": "Ein Modell gleichzeitig pro berechnetem Teilesatz. Für Duo, Gedächtnis, Fehlerfinden und Taktik können zwei Teams oder Vergleichspaare genutzt werden. Nur Name, Alt-Text und gewünschte Ansicht an Spielende ausgeben; Teileliste, Vergleichsmetadaten und LDraw bleiben bei der Spielleitung.",
+  "verification": {
+    "method": "Element-ID, Farbe und reguläre Menge je Box; kollisionsfreie Körper auf Noppenraster; Noppenkontakt, endgültiger Verbund, Aufbau von unten nach oben und einfacher statischer Stand auf ebener Fläche über Schwerpunkt-Näherung.",
+    "limitations": "Nicht physisch gebaut. Keine Prüfung von Klemmkraft, Last, Stößen, Rollen, Gleiten, Schwimmen oder Beweglichkeit. Box-Kapazitäten gelten für vollständige Sets.",
+    "physicallyTested": false
+  },
+  "models": [
+    {
+      "slug": "leuchtturm",
+      "name": "Leuchtturm",
+      "alt": "Ein schmaler Leuchtturm auf blauem Sockel.",
+      "category": "TURM",
+      "difficulty": "medium",
+      "pieceCount": 11,
+      "image": "images/leuchtturm.webp",
+      "views": {
+        "front": "images/leuchtturm.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300324",
+          "designId": "3003",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Stein 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300401",
+          "designId": "3004",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Stein 1×2",
+          "quantity": 4,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 8,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "371024",
+          "designId": "3710",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Platte 1×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4243815",
+          "designId": "3031",
+          "color": "Blau",
+          "ldrawColorCode": 1,
+          "type": "Platte 4×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300401",
+            "302221",
+            "371024"
+          ],
+          "2": [
+            "300401",
+            "302221",
+            "371024"
+          ],
+          "3": [
+            "300401",
+            "302221",
+            "371024"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/leuchtturm.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "bogenbruecke",
+      "name": "Bogenbrücke",
+      "alt": "Eine kleine Brücke mit zwei Pfeilern.",
+      "category": "BRÜCKE",
+      "difficulty": "medium",
+      "pieceCount": 12,
+      "image": "images/bogenbruecke.webp",
+      "views": {
+        "front": "images/bogenbruecke.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302321",
+          "designId": "3023",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 1×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "303524",
+          "designId": "3035",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Platte 4×8",
+          "quantity": 1,
+          "availablePerBox": 1,
+          "availableInTwoBoxes": 2,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4153826",
+          "designId": "3002",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 2×3",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4211387",
+          "designId": "3003",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Stein 2×2",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4502089",
+          "designId": "3710",
+          "color": "Dunkelblau",
+          "ldrawColorCode": 272,
+          "type": "Platte 1×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "6037399",
+          "designId": "3007",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Stein 2×8",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300526",
+            "302321",
+            "303524",
+            "4153826",
+            "4211387",
+            "4502089"
+          ],
+          "2": [
+            "302321",
+            "303524",
+            "4153826",
+            "4502089"
+          ],
+          "3": [
+            "302321",
+            "303524",
+            "4153826",
+            "4502089"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/bogenbruecke.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "mini-roboter",
+      "name": "Mini-Roboter",
+      "alt": "Eine kleine Roboterfigur mit breiten Schultern.",
+      "category": "FIGUR",
+      "difficulty": "medium",
+      "pieceCount": 12,
+      "image": "images/mini-roboter.webp",
+      "views": {
+        "front": "images/mini-roboter.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300101",
+          "designId": "3001",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Stein 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302026",
+          "designId": "3020",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Platte 2×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "371024",
+          "designId": "3710",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Platte 1×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "379501",
+          "designId": "3795",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Platte 2×6",
+          "quantity": 1,
+          "availablePerBox": 1,
+          "availableInTwoBoxes": 2,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4158355",
+          "designId": "3020",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 1,
+          "availableInTwoBoxes": 2,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4173805",
+          "designId": "3005",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×1",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4655172",
+          "designId": "3001",
+          "color": "Dunkelazur",
+          "ldrawColorCode": 321,
+          "type": "Stein 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "6037887",
+          "designId": "3032",
+          "color": "Dunkelblau",
+          "ldrawColorCode": 272,
+          "type": "Platte 4×6",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300526",
+            "302026",
+            "379501",
+            "4158355",
+            "4173805"
+          ],
+          "2": [
+            "302026",
+            "379501",
+            "4158355"
+          ],
+          "3": [
+            "302026",
+            "379501",
+            "4158355"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/mini-roboter.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "frachtfloss",
+      "name": "Frachtfloß",
+      "alt": "Ein kompaktes Frachtfloß mit Kabine.",
+      "category": "FAHRZEUG",
+      "difficulty": "medium",
+      "pieceCount": 10,
+      "image": "images/frachtfloss.webp",
+      "views": {
+        "front": "images/frachtfloss.webp",
+        "rear": "images/frachtfloss-rear.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300324",
+          "designId": "3003",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Stein 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300401",
+          "designId": "3004",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300523",
+          "designId": "3005",
+          "color": "Blau",
+          "ldrawColorCode": 1,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4158355",
+          "designId": "3020",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 1,
+          "availableInTwoBoxes": 2,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4164022",
+          "designId": "3004",
+          "color": "Limettengrün",
+          "ldrawColorCode": 27,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4211201",
+          "designId": "3001",
+          "color": "Rotbraun",
+          "ldrawColorCode": 70,
+          "type": "Stein 2×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4211395",
+          "designId": "3020",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "4158355",
+            "4164022",
+            "4211201"
+          ],
+          "2": [
+            "4158355",
+            "4164022",
+            "4211201"
+          ],
+          "3": [
+            "4158355",
+            "4164022",
+            "4211201"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/frachtfloss.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "farbstufen",
+      "name": "Farbstufen",
+      "alt": "Ein Modell mit mehreren verschiedenfarbigen Stufen.",
+      "category": "TREPPE",
+      "difficulty": "medium",
+      "pieceCount": 11,
+      "image": "images/farbstufen.webp",
+      "views": {
+        "front": "images/farbstufen.webp"
+      },
+      "parts": [
+        {
+          "elementId": "301023",
+          "designId": "3010",
+          "color": "Blau",
+          "ldrawColorCode": 1,
+          "type": "Stein 1×4",
+          "quantity": 4,
+          "availablePerBox": 6,
+          "availableInTwoBoxes": 12,
+          "quantityForTwoCopies": 8,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4617799",
+          "designId": "3031",
+          "color": "Hellgrün",
+          "ldrawColorCode": 10,
+          "type": "Platte 4×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "6036238",
+          "designId": "3010",
+          "color": "Mittelazur",
+          "ldrawColorCode": 322,
+          "type": "Stein 1×4",
+          "quantity": 3,
+          "availablePerBox": 8,
+          "availableInTwoBoxes": 16,
+          "quantityForTwoCopies": 6,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "6056373",
+          "designId": "3010",
+          "color": "Magenta",
+          "ldrawColorCode": 26,
+          "type": "Stein 1×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "301023",
+            "6056373"
+          ],
+          "2": [
+            "6056373"
+          ],
+          "3": [
+            "6056373"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/farbstufen.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "baum-auf-wiese",
+      "name": "Baum auf der Wiese",
+      "alt": "Ein kleiner Baum auf einer grünen Grundplatte.",
+      "category": "NATUR",
+      "difficulty": "medium",
+      "pieceCount": 12,
+      "image": "images/baum-auf-wiese.webp",
+      "views": {
+        "front": "images/baum-auf-wiese.webp",
+        "rear": "images/baum-auf-wiese-rear.webp"
+      },
+      "parts": [
+        {
+          "elementId": "302321",
+          "designId": "3023",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 1×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4106356",
+          "designId": "3001",
+          "color": "Grün",
+          "ldrawColorCode": 2,
+          "type": "Stein 2×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4164022",
+          "designId": "3004",
+          "color": "Limettengrün",
+          "ldrawColorCode": 27,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4173805",
+          "designId": "3005",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×1",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4216668",
+          "designId": "3002",
+          "color": "Rotbraun",
+          "ldrawColorCode": 70,
+          "type": "Stein 2×3",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4245570",
+          "designId": "3004",
+          "color": "Dunkelgrün",
+          "ldrawColorCode": 288,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4617799",
+          "designId": "3031",
+          "color": "Hellgrün",
+          "ldrawColorCode": 10,
+          "type": "Platte 4×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "4106356",
+            "4164022",
+            "4173805",
+            "4216668",
+            "4245570"
+          ],
+          "2": [
+            "4106356",
+            "4164022",
+            "4216668",
+            "4245570"
+          ],
+          "3": [
+            "4106356",
+            "4164022",
+            "4216668",
+            "4245570"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/baum-auf-wiese.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "mini-hund",
+      "name": "Mini-Hund",
+      "alt": "Ein langgestreckter, stilisierter Hund.",
+      "category": "TIER",
+      "difficulty": "easy",
+      "pieceCount": 7,
+      "image": "images/mini-hund.webp",
+      "views": {
+        "front": "images/mini-hund.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300324",
+          "designId": "3003",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Stein 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4121739",
+          "designId": "3004",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×2",
+          "quantity": 1,
+          "availablePerBox": 7,
+          "availableInTwoBoxes": 14,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4153826",
+          "designId": "3002",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 2×3",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "6037399",
+          "designId": "3007",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Stein 2×8",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300526",
+            "4153826"
+          ],
+          "2": [
+            "4153826"
+          ],
+          "3": [
+            "4153826"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/mini-hund.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "mini-katze",
+      "name": "Mini-Katze",
+      "alt": "Eine kompakte Katze mit breitem Kopf.",
+      "category": "TIER",
+      "difficulty": "easy",
+      "pieceCount": 7,
+      "image": "images/mini-katze.webp",
+      "views": {
+        "front": "images/mini-katze.webp",
+        "rear": "images/mini-katze-rear.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4158355",
+          "designId": "3020",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 1,
+          "availableInTwoBoxes": 2,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4211201",
+          "designId": "3001",
+          "color": "Rotbraun",
+          "ldrawColorCode": 70,
+          "type": "Stein 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4216668",
+          "designId": "3002",
+          "color": "Rotbraun",
+          "ldrawColorCode": 70,
+          "type": "Stein 2×3",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "6056373",
+          "designId": "3010",
+          "color": "Magenta",
+          "ldrawColorCode": 26,
+          "type": "Stein 1×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300526",
+            "4158355",
+            "4216668"
+          ],
+          "2": [
+            "4158355",
+            "4216668"
+          ],
+          "3": [
+            "4158355",
+            "4216668"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/mini-katze.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "torhaus",
+      "name": "Torhaus",
+      "alt": "Ein kleines Torhaus mit offener Durchfahrt.",
+      "category": "GEBÄUDE",
+      "difficulty": "easy",
+      "pieceCount": 6,
+      "image": "images/torhaus.webp",
+      "views": {
+        "front": "images/torhaus.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302001",
+          "designId": "3020",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4211387",
+          "designId": "3003",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Stein 2×2",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4539104",
+          "designId": "3003",
+          "color": "Dunkelrot",
+          "ldrawColorCode": 320,
+          "type": "Stein 2×2",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "6037887",
+          "designId": "3032",
+          "color": "Dunkelblau",
+          "ldrawColorCode": 272,
+          "type": "Platte 4×6",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 2,
+          "2": 4,
+          "3": 6
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 2,
+          "2": 4,
+          "3": 6
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "302001",
+            "302221",
+            "6037887"
+          ],
+          "2": [
+            "302001",
+            "302221",
+            "6037887"
+          ],
+          "3": [
+            "302001",
+            "302221",
+            "6037887"
+          ]
+        },
+        "twoIdenticalFromOneBox": true,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 6
+      },
+      "ldraw": "ldraw/torhaus.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "signalbake",
+      "name": "Signalbake",
+      "alt": "Ein kleines, farbiges Signal auf einer niedrigen Plattform.",
+      "category": "TURM",
+      "difficulty": "easy",
+      "pieceCount": 5,
+      "image": "images/signalbake.webp",
+      "views": {
+        "front": "images/signalbake.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300101",
+          "designId": "3001",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Stein 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300123",
+          "designId": "3001",
+          "color": "Blau",
+          "ldrawColorCode": 1,
+          "type": "Stein 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302321",
+          "designId": "3023",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 1×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "6037887",
+          "designId": "3032",
+          "color": "Dunkelblau",
+          "ldrawColorCode": 272,
+          "type": "Platte 4×6",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 2,
+          "2": 4,
+          "3": 6
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 2,
+          "2": 4,
+          "3": 6
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300101",
+            "300123",
+            "302321",
+            "6037887"
+          ],
+          "2": [
+            "300101",
+            "300123",
+            "302321",
+            "6037887"
+          ],
+          "3": [
+            "300101",
+            "300123",
+            "302321",
+            "6037887"
+          ]
+        },
+        "twoIdenticalFromOneBox": true,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 6
+      },
+      "ldraw": "ldraw/signalbake.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "kufen-schlitten",
+      "name": "Kufenschlitten",
+      "alt": "Ein niedriger Schlitten mit zwei Kufen.",
+      "category": "FAHRZEUG",
+      "difficulty": "easy",
+      "pieceCount": 8,
+      "image": "images/kufen-schlitten.webp",
+      "views": {
+        "front": "images/kufen-schlitten.webp"
+      },
+      "parts": [
+        {
+          "elementId": "302001",
+          "designId": "3020",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4121739",
+          "designId": "3004",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×2",
+          "quantity": 1,
+          "availablePerBox": 7,
+          "availableInTwoBoxes": 14,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4211395",
+          "designId": "3020",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4502089",
+          "designId": "3710",
+          "color": "Dunkelblau",
+          "ldrawColorCode": 272,
+          "type": "Platte 1×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4625036",
+          "designId": "3666",
+          "color": "Mittelazur",
+          "ldrawColorCode": 322,
+          "type": "Platte 1×6",
+          "quantity": 2,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "6100027",
+          "designId": "3001",
+          "color": "Hellorange",
+          "ldrawColorCode": 191,
+          "type": "Stein 2×4",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 2,
+          "2": 4,
+          "3": 6
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 2,
+          "2": 4,
+          "3": 6
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "302001",
+            "302221",
+            "4211395",
+            "4502089",
+            "4625036"
+          ],
+          "2": [
+            "302001",
+            "302221",
+            "4211395",
+            "4502089",
+            "4625036"
+          ],
+          "3": [
+            "302001",
+            "302221",
+            "4211395",
+            "4502089",
+            "4625036"
+          ]
+        },
+        "twoIdenticalFromOneBox": true,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 6
+      },
+      "ldraw": "ldraw/kufen-schlitten.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "farbkreuz",
+      "name": "Farbkreuz",
+      "alt": "Ein geschichtetes, farbiges Kreuz.",
+      "category": "MUSTER",
+      "difficulty": "easy",
+      "pieceCount": 6,
+      "image": "images/farbkreuz.webp",
+      "views": {
+        "front": "images/farbkreuz.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302001",
+          "designId": "3020",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4173805",
+          "designId": "3005",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4211395",
+          "designId": "3020",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4617799",
+          "designId": "3031",
+          "color": "Hellgrün",
+          "ldrawColorCode": 10,
+          "type": "Platte 4×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 2,
+          "2": 4,
+          "3": 6
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 2,
+          "2": 4,
+          "3": 6
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "302001",
+            "302221",
+            "4211395",
+            "4617799"
+          ],
+          "2": [
+            "302001",
+            "302221",
+            "4211395",
+            "4617799"
+          ],
+          "3": [
+            "302001",
+            "302221",
+            "4211395",
+            "4617799"
+          ]
+        },
+        "twoIdenticalFromOneBox": true,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 6
+      },
+      "ldraw": "ldraw/farbkreuz.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "farbenfenster",
+      "name": "Farbenfenster A",
+      "alt": "Ein kleines offenes Tor mit farbigen Akzenten.",
+      "category": "GEBÄUDE",
+      "difficulty": "medium",
+      "pieceCount": 10,
+      "image": "images/farbenfenster.webp",
+      "views": {
+        "front": "images/farbenfenster.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300401",
+          "designId": "3004",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Stein 1×2",
+          "quantity": 4,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 8,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302001",
+          "designId": "3020",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4121739",
+          "designId": "3004",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×2",
+          "quantity": 1,
+          "availablePerBox": 7,
+          "availableInTwoBoxes": 14,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4164022",
+          "designId": "3004",
+          "color": "Limettengrün",
+          "ldrawColorCode": 27,
+          "type": "Stein 1×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4211387",
+          "designId": "3003",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Stein 2×2",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4617799",
+          "designId": "3031",
+          "color": "Hellgrün",
+          "ldrawColorCode": 10,
+          "type": "Platte 4×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300401"
+          ],
+          "2": [
+            "300401"
+          ],
+          "3": [
+            "300401"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/farbenfenster.ldr",
+      "verificationStatus": "digital-only",
+      "comparisonGroup": "farbenfenster-paar"
+    },
+    {
+      "slug": "farbenfenster-versatz",
+      "name": "Farbenfenster B",
+      "alt": "Ein kleines offenes Tor mit farbigen Akzenten.",
+      "category": "GEBÄUDE",
+      "difficulty": "medium",
+      "pieceCount": 10,
+      "image": "images/farbenfenster-versatz.webp",
+      "views": {
+        "front": "images/farbenfenster-versatz.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300401",
+          "designId": "3004",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Stein 1×2",
+          "quantity": 4,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 8,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302001",
+          "designId": "3020",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4121739",
+          "designId": "3004",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×2",
+          "quantity": 1,
+          "availablePerBox": 7,
+          "availableInTwoBoxes": 14,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4164022",
+          "designId": "3004",
+          "color": "Limettengrün",
+          "ldrawColorCode": 27,
+          "type": "Stein 1×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4211387",
+          "designId": "3003",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Stein 2×2",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4617799",
+          "designId": "3031",
+          "color": "Hellgrün",
+          "ldrawColorCode": 10,
+          "type": "Platte 4×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300401"
+          ],
+          "2": [
+            "300401"
+          ],
+          "3": [
+            "300401"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/farbenfenster-versatz.ldr",
+      "verificationStatus": "digital-only",
+      "comparisonGroup": "farbenfenster-paar"
+    },
+    {
+      "slug": "frachter-links",
+      "name": "Frachtboot A",
+      "alt": "Ein kleines Frachtboot mit Kabine und Signallicht.",
+      "category": "FAHRZEUG",
+      "difficulty": "medium",
+      "pieceCount": 11,
+      "image": "images/frachter-links.webp",
+      "views": {
+        "front": "images/frachter-links.webp",
+        "rear": "images/frachter-links-rear.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300401",
+          "designId": "3004",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300523",
+          "designId": "3005",
+          "color": "Blau",
+          "ldrawColorCode": 1,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4121739",
+          "designId": "3004",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 7,
+          "availableInTwoBoxes": 14,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4164022",
+          "designId": "3004",
+          "color": "Limettengrün",
+          "ldrawColorCode": 27,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4211201",
+          "designId": "3001",
+          "color": "Rotbraun",
+          "ldrawColorCode": 70,
+          "type": "Stein 2×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4617799",
+          "designId": "3031",
+          "color": "Hellgrün",
+          "ldrawColorCode": 10,
+          "type": "Platte 4×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "4164022",
+            "4211201"
+          ],
+          "2": [
+            "4164022",
+            "4211201"
+          ],
+          "3": [
+            "4164022",
+            "4211201"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/frachter-links.ldr",
+      "verificationStatus": "digital-only",
+      "comparisonGroup": "frachtboot-paar"
+    },
+    {
+      "slug": "frachter-rechts",
+      "name": "Frachtboot B",
+      "alt": "Ein kleines Frachtboot mit Kabine und Signallicht.",
+      "category": "FAHRZEUG",
+      "difficulty": "medium",
+      "pieceCount": 11,
+      "image": "images/frachter-rechts.webp",
+      "views": {
+        "front": "images/frachter-rechts.webp",
+        "rear": "images/frachter-rechts-rear.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300401",
+          "designId": "3004",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300523",
+          "designId": "3005",
+          "color": "Blau",
+          "ldrawColorCode": 1,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4121739",
+          "designId": "3004",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 7,
+          "availableInTwoBoxes": 14,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4164022",
+          "designId": "3004",
+          "color": "Limettengrün",
+          "ldrawColorCode": 27,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4211201",
+          "designId": "3001",
+          "color": "Rotbraun",
+          "ldrawColorCode": 70,
+          "type": "Stein 2×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4617799",
+          "designId": "3031",
+          "color": "Hellgrün",
+          "ldrawColorCode": 10,
+          "type": "Platte 4×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "4164022",
+            "4211201"
+          ],
+          "2": [
+            "4164022",
+            "4211201"
+          ],
+          "3": [
+            "4164022",
+            "4211201"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/frachter-rechts.ldr",
+      "verificationStatus": "digital-only",
+      "comparisonGroup": "frachtboot-paar"
+    },
+    {
+      "slug": "gartenpavillon",
+      "name": "Gartenpavillon",
+      "alt": "Ein offener Pavillon mit farbigem Flachdach.",
+      "category": "GEBÄUDE",
+      "difficulty": "medium",
+      "pieceCount": 12,
+      "image": "images/gartenpavillon.webp",
+      "views": {
+        "front": "images/gartenpavillon.webp",
+        "rear": "images/gartenpavillon-rear.webp"
+      },
+      "parts": [
+        {
+          "elementId": "302001",
+          "designId": "3020",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Platte 2×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "371024",
+          "designId": "3710",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Platte 1×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4164022",
+          "designId": "3004",
+          "color": "Limettengrün",
+          "ldrawColorCode": 27,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "6004943",
+          "designId": "3004",
+          "color": "Dunkelazur",
+          "ldrawColorCode": 321,
+          "type": "Stein 1×2",
+          "quantity": 4,
+          "availablePerBox": 16,
+          "availableInTwoBoxes": 32,
+          "quantityForTwoCopies": 8,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "6037887",
+          "designId": "3032",
+          "color": "Dunkelblau",
+          "ldrawColorCode": 272,
+          "type": "Platte 4×6",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "302001",
+            "371024",
+            "4164022"
+          ],
+          "2": [
+            "302001",
+            "371024",
+            "4164022"
+          ],
+          "3": [
+            "302001",
+            "371024",
+            "4164022"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/gartenpavillon.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "mini-giraffe",
+      "name": "Mini-Giraffe",
+      "alt": "Eine stilisierte Giraffe mit langem Hals.",
+      "category": "TIER",
+      "difficulty": "medium",
+      "pieceCount": 12,
+      "image": "images/mini-giraffe.webp",
+      "views": {
+        "front": "images/mini-giraffe.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300324",
+          "designId": "3003",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Stein 2×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "303524",
+          "designId": "3035",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Platte 4×8",
+          "quantity": 1,
+          "availablePerBox": 1,
+          "availableInTwoBoxes": 2,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4121739",
+          "designId": "3004",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×2",
+          "quantity": 4,
+          "availablePerBox": 7,
+          "availableInTwoBoxes": 14,
+          "quantityForTwoCopies": 8,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4153826",
+          "designId": "3002",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 2×3",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4158355",
+          "designId": "3020",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Platte 2×4",
+          "quantity": 1,
+          "availablePerBox": 1,
+          "availableInTwoBoxes": 2,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "6100027",
+          "designId": "3001",
+          "color": "Hellorange",
+          "ldrawColorCode": 191,
+          "type": "Stein 2×4",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300324",
+            "300526",
+            "303524",
+            "4121739",
+            "4158355"
+          ],
+          "2": [
+            "300324",
+            "303524",
+            "4158355"
+          ],
+          "3": [
+            "300324",
+            "303524",
+            "4158355"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/mini-giraffe.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "doppeltor",
+      "name": "Doppeltor",
+      "alt": "Ein breites Tor mit zwei Durchgängen.",
+      "category": "GEBÄUDE",
+      "difficulty": "hard",
+      "pieceCount": 15,
+      "image": "images/doppeltor.webp",
+      "views": {
+        "front": "images/doppeltor.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300401",
+          "designId": "3004",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302321",
+          "designId": "3023",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 1×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "303524",
+          "designId": "3035",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Platte 4×8",
+          "quantity": 1,
+          "availablePerBox": 1,
+          "availableInTwoBoxes": 2,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4211387",
+          "designId": "3003",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Stein 2×2",
+          "quantity": 3,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 6,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4502089",
+          "designId": "3710",
+          "color": "Dunkelblau",
+          "ldrawColorCode": 272,
+          "type": "Platte 1×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4539104",
+          "designId": "3003",
+          "color": "Dunkelrot",
+          "ldrawColorCode": 320,
+          "type": "Stein 2×2",
+          "quantity": 3,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 6,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "6037399",
+          "designId": "3007",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Stein 2×8",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300526",
+            "303524",
+            "4211387",
+            "4502089",
+            "4539104"
+          ],
+          "2": [
+            "303524",
+            "4211387",
+            "4502089",
+            "4539104"
+          ],
+          "3": [
+            "303524",
+            "4211387",
+            "4502089",
+            "4539104"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/doppeltor.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "aussichtsturm",
+      "name": "Aussichtsturm",
+      "alt": "Ein hoher Turm mit breiter Aussichtsplattform.",
+      "category": "TURM",
+      "difficulty": "hard",
+      "pieceCount": 16,
+      "image": "images/aussichtsturm.webp",
+      "views": {
+        "front": "images/aussichtsturm.webp",
+        "rear": "images/aussichtsturm-rear.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300401",
+          "designId": "3004",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302321",
+          "designId": "3023",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 1×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4113916",
+          "designId": "3010",
+          "color": "Beige",
+          "ldrawColorCode": 19,
+          "type": "Stein 1×4",
+          "quantity": 2,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4121739",
+          "designId": "3004",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×2",
+          "quantity": 4,
+          "availablePerBox": 7,
+          "availableInTwoBoxes": 14,
+          "quantityForTwoCopies": 8,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4216668",
+          "designId": "3002",
+          "color": "Rotbraun",
+          "ldrawColorCode": 70,
+          "type": "Stein 2×3",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4243815",
+          "designId": "3031",
+          "color": "Blau",
+          "ldrawColorCode": 1,
+          "type": "Platte 4×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4617799",
+          "designId": "3031",
+          "color": "Hellgrün",
+          "ldrawColorCode": 10,
+          "type": "Platte 4×4",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "302321",
+            "4121739",
+            "4216668"
+          ],
+          "2": [
+            "302321",
+            "4216668"
+          ],
+          "3": [
+            "302321",
+            "4216668"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/aussichtsturm.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "stadtzeile",
+      "name": "Stadtzeile",
+      "alt": "Drei kleine Bauten bilden eine Stadtzeile.",
+      "category": "GEBÄUDE",
+      "difficulty": "hard",
+      "pieceCount": 18,
+      "image": "images/stadtzeile.webp",
+      "views": {
+        "front": "images/stadtzeile.webp",
+        "rear": "images/stadtzeile-rear.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300324",
+          "designId": "3003",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Stein 2×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300328",
+          "designId": "3003",
+          "color": "Grün",
+          "ldrawColorCode": 2,
+          "type": "Stein 2×2",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "300523",
+          "designId": "3005",
+          "color": "Blau",
+          "ldrawColorCode": 1,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "302221",
+          "designId": "3022",
+          "color": "Rot",
+          "ldrawColorCode": 4,
+          "type": "Platte 2×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "303524",
+          "designId": "3035",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Platte 4×8",
+          "quantity": 1,
+          "availablePerBox": 1,
+          "availableInTwoBoxes": 2,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4164022",
+          "designId": "3004",
+          "color": "Limettengrün",
+          "ldrawColorCode": 27,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4173805",
+          "designId": "3005",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×1",
+          "quantity": 1,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4211387",
+          "designId": "3003",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Stein 2×2",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4502089",
+          "designId": "3710",
+          "color": "Dunkelblau",
+          "ldrawColorCode": 272,
+          "type": "Platte 1×4",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4539104",
+          "designId": "3003",
+          "color": "Dunkelrot",
+          "ldrawColorCode": 320,
+          "type": "Stein 2×2",
+          "quantity": 3,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 6,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300324",
+            "302221",
+            "303524",
+            "4164022",
+            "4211387",
+            "4502089",
+            "4539104"
+          ],
+          "2": [
+            "300324",
+            "302221",
+            "303524",
+            "4164022",
+            "4502089",
+            "4539104"
+          ],
+          "3": [
+            "300324",
+            "302221",
+            "303524",
+            "4164022",
+            "4502089",
+            "4539104"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/stadtzeile.ldr",
+      "verificationStatus": "digital-only"
+    },
+    {
+      "slug": "musterwand",
+      "name": "Musterwand",
+      "alt": "Eine freistehende Wand mit farbigen Reihen und seitlichen Sockeln.",
+      "category": "MUSTER",
+      "difficulty": "hard",
+      "pieceCount": 20,
+      "image": "images/musterwand.webp",
+      "views": {
+        "front": "images/musterwand.webp",
+        "rear": "images/musterwand-rear.webp"
+      },
+      "parts": [
+        {
+          "elementId": "300401",
+          "designId": "3004",
+          "color": "Weiß",
+          "ldrawColorCode": 15,
+          "type": "Stein 1×2",
+          "quantity": 2,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "300526",
+          "designId": "3005",
+          "color": "Schwarz",
+          "ldrawColorCode": 0,
+          "type": "Stein 1×1",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "303524",
+          "designId": "3035",
+          "color": "Gelb",
+          "ldrawColorCode": 14,
+          "type": "Platte 4×8",
+          "quantity": 1,
+          "availablePerBox": 1,
+          "availableInTwoBoxes": 2,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 57
+        },
+        {
+          "elementId": "4121739",
+          "designId": "3004",
+          "color": "Orange",
+          "ldrawColorCode": 25,
+          "type": "Stein 1×2",
+          "quantity": 4,
+          "availablePerBox": 7,
+          "availableInTwoBoxes": 14,
+          "quantityForTwoCopies": 8,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "4211387",
+          "designId": "3003",
+          "color": "Hellgrau",
+          "ldrawColorCode": 71,
+          "type": "Stein 2×2",
+          "quantity": 2,
+          "availablePerBox": 3,
+          "availableInTwoBoxes": 6,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "4619653",
+          "designId": "3009",
+          "color": "Mittelazur",
+          "ldrawColorCode": 322,
+          "type": "Stein 1×6",
+          "quantity": 2,
+          "availablePerBox": 2,
+          "availableInTwoBoxes": 4,
+          "quantityForTwoCopies": 4,
+          "inventoryPage": 58
+        },
+        {
+          "elementId": "6004943",
+          "designId": "3004",
+          "color": "Dunkelazur",
+          "ldrawColorCode": 321,
+          "type": "Stein 1×2",
+          "quantity": 6,
+          "availablePerBox": 16,
+          "availableInTwoBoxes": 32,
+          "quantityForTwoCopies": 12,
+          "inventoryPage": 59
+        },
+        {
+          "elementId": "6022083",
+          "designId": "3004",
+          "color": "Hellgelb",
+          "ldrawColorCode": 226,
+          "type": "Stein 1×2",
+          "quantity": 1,
+          "availablePerBox": 4,
+          "availableInTwoBoxes": 8,
+          "quantityForTwoCopies": 2,
+          "inventoryPage": 59
+        }
+      ],
+      "capacity": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300526",
+            "303524",
+            "4121739",
+            "4211387",
+            "4619653"
+          ],
+          "2": [
+            "303524",
+            "4619653"
+          ],
+          "3": [
+            "303524",
+            "4619653"
+          ]
+        },
+        "twoIdenticalFromOneBox": false,
+        "twoIdenticalFromTwoBoxes": true,
+        "maxIdenticalFromThreeBoxesPooled": 3
+      },
+      "ldraw": "ldraw/musterwand.ldr",
+      "verificationStatus": "digital-only"
+    }
+  ],
+  "comparisonPairs": [
+    {
+      "id": "farbenfenster-paar",
+      "modelSlugs": [
+        "farbenfenster",
+        "farbenfenster-versatz"
+      ],
+      "sameParts": true,
+      "differenceKind": "swapped-colors",
+      "changedPiecePlacements": 2,
+      "capacityForOneOfEach": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 0,
+          "2": 1,
+          "3": 1
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "300401"
+          ],
+          "2": [
+            "300401"
+          ],
+          "3": [
+            "300401"
+          ]
+        }
+      }
+    },
+    {
+      "id": "frachtboot-paar",
+      "modelSlugs": [
+        "frachter-links",
+        "frachter-rechts"
+      ],
+      "sameParts": true,
+      "differenceKind": "moved-part",
+      "changedPiecePlacements": 1,
+      "capacityForOneOfEach": {
+        "maxCopiesPooledByBoxCount": {
+          "1": 0,
+          "2": 1,
+          "3": 1
+        },
+        "maxCopiesSeparatedByBoxCount": {
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "limitingElementIdsByBoxCount": {
+          "1": [
+            "4164022",
+            "4211201"
+          ],
+          "2": [
+            "4164022",
+            "4211201"
+          ],
+          "3": [
+            "4164022",
+            "4211201"
+          ]
+        }
+      }
+    }
+  ],
+  "sourcesAndLicense": "QUELLEN-UND-LIZENZEN.txt"
+}

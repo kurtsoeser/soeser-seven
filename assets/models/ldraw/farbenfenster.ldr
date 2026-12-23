@@ -1,0 +1,18 @@
+0 Farbenfenster A
+0 Name: farbenfenster.ldr
+0 Originalmodell fuer das 10696-Spielblatt
+0 // Boden und Pfosten
+1 10 40 -8 40 1 0 0 0 1 0 0 0 1 3031.dat
+1 4 40 -16 20 1 0 0 0 1 0 0 0 1 3022.dat
+1 15 10 -32 40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 70 -32 40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 10 -56 40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 15 70 -56 40 0 0 -1 0 1 0 1 0 0 3004.dat
+0 STEP
+0 // Dachplatte
+1 15 40 -64 40 1 0 0 0 1 0 0 0 1 3020.dat
+0 STEP
+0 // Dachakzente
+1 71 40 -88 40 1 0 0 0 1 0 0 0 1 3003.dat
+1 27 10 -88 40 0 0 -1 0 1 0 1 0 0 3004.dat
+1 25 70 -88 40 0 0 -1 0 1 0 1 0 0 3004.dat
