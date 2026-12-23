@@ -335,9 +335,9 @@
       "▣ 1 Box bei 7 Pers."
     ],
     "material": "Beutel mit je sechs roten, blauen, gelben und grünen Teilen; Punktepapier",
-    "rules": "Alle schreiben vor dem ersten Zug verdeckt eine Farbe auf. Zieht einen Stein und legt ihn zurück. Wer getroffen hat, bekommt einen Punkt und muss in der nächsten Runde eine andere Farbe wählen. Wer nicht getroffen hat, darf wechseln oder bleiben. Schreibt vor jedem Zug den aktuellen Tipp verdeckt auf und zeigt ihn gleichzeitig. Acht Runden.",
-    "win": "Die meisten Punkte gewinnen.",
-    "chaos": "Nach einem Treffer ist die Farbe für zwei Runden gesperrt."
+    "rules": "1. Alle schreiben eine geheime Farbe auf. 2. Eine Person zieht einen Teil aus dem Beutel und legt ihn sichtbar zurück. 3. Jeder Spieler zeigt gleichzeitig seinen Tipp. 4. Jeder Treffer bringt einen Punkt; acht Runden werden gespielt.",
+    "win": "Die meisten Trefferpunkte nach acht Runden gewinnen. Bei Gleichstand gewinnt der Spieler mit den meisten unterschiedlichen richtigen Farben.",
+    "chaos": "In jeder Runde muss eine andere Farbe gewählt werden."
   },
   {
     "id": "B-114",
@@ -657,10 +657,10 @@
       "✧ Geheim",
       "▣ STANDARD"
     ],
-    "material": "40 Steine je Team",
-    "rules": "Jedes Team erhält 40 Steine. Nur Person A kennt die geheime Aufgabe „Fahrzeug mit Dach und Ladefläche“. A darf 30 Sekunden schweigend maximal 10 Steine vorbauen. Danach bauen B und C fünf Minuten weiter; A darf nur zusehen.",
-    "win": "Das Team gewinnt, dessen Fahrzeug frei rollt und Dach sowie Ladefläche besitzt. Schaffen es beide, gewinnt das Fahrzeug mit weniger verbauten Steinen.",
-    "chaos": "A darf nur 5 Steine vorbauen."
+    "material": "40 Bausteine je Team; eine Fahrzeuggrundplatte, zwei Zettel, Räder",
+    "rules": "1. Zieht einen Zettel mit „Fahrzeug mit Dach und Ladefläche“. 2. Person A baut 30 Sekunden bis zu zehn Steine als sichtbaren Hinweis. 3. Die anderen bauen vier Minuten weiter; Person A bleibt nur Beobachter. 4. Fügt am Ende Räder und beide Merkmale sichtbar hinzu.",
+    "win": "Das Team hat ein freistehendes Fahrzeug mit Dach und einer erkennbaren Ladefläche. Wenn beide Teams erfolgreich sind, gewinnt das Fahrzeug mit weniger Bausteinen.",
+    "chaos": "Person A darf höchstens fünf Steine vorbauen."
   },
   {
     "id": "D-306",
@@ -725,10 +725,10 @@
       "✧ Reparatur · Zusammenarbeit",
       "▣ 1 Box bei 6 Pers."
     ],
-    "material": "Je Dreierteam 35 Bausteine, zwei gleich hohe Bücher, Lineal, Würfel, Timer",
-    "rules": "Baut drei Minuten eine Brücke. Würfelt: 1–2 entfernt einen Stein am Ende, 3–4 in der Mitte, 5–6 an einer Stütze. Ist dort keiner erreichbar, nehmt einen frei erreichbaren Brückenstein. Repariert zwei Minuten.",
-    "win": "Größte freie Spannweite, die auf denselben Büchern zehn Sekunden hält. Ohne gültige Brücke: 0 cm.",
-    "chaos": "Nur eine Person darf während der Reparatur sprechen."
+    "material": "Je Dreierteam 35 Bausteine, zwei gleich hohe Bücher, Lineal, Würfel und Timer",
+    "rules": "1. Baut drei Minuten eine Brücke zwischen den beiden gleich hohen Bücherenden. 2. Würfelt einmal: 1–2 entfernt einen Stein am Ende, 3–4 aus der Mitte, 5–6 an einer Stütze. 3. Entfernt nur den gewürfelten Stein und repariert die Brücke zwei Minuten.",
+    "win": "Erfolg, wenn die reparierte Brücke beide Bücher verbindet und zehn Sekunden ohne Einsturz hält.",
+    "chaos": "Während der Reparatur darf nur eine Person sprechen."
   },
   {
     "id": "D-310",
@@ -1712,7 +1712,7 @@
       "▣ 1 Box bei 1 Pers."
     ],
     "material": "Gemischte Steine; drei Becher",
-    "rules": "Ziehe geheim einen Becher mit einer verbotenen Farbe. Baue daraus in fünf Minuten ein kleines Fahrzeug. Keine sichtbaren Teile der gezogenen Farbe dürfen verwendet werden.",
+    "rules": "1. Zieht verdeckt eine verbotene Farbe. 2. Baut fünf Minuten ein kleines Fahrzeug. 3. Verwendet keine sichtbaren Teile der gezogenen Farbe. 4. Prüft nach dem Bau das Fahrzeug auf Sichtbarkeit der Farbe.",
     "win": "Das Fahrzeug steht frei und enthält keine sichtbare Teilfläche der verbotenen Farbe.",
     "chaos": "Die verbotene Farbe wird zufällig in der letzten Minute gewechselt."
   },
@@ -1729,7 +1729,7 @@
       "▣ STANDARD"
     ],
     "material": "Vier Paare gleich geformter Teile",
-    "rules": "Baue aus einem freien Satz einen kleinen Turm. Du hast 20 Sekunden Zeit, ihn zu betrachten. Baue danach aus dem zweiten Satz eine Kopie, ohne ein sichtbares Original anzusehen.",
+    "rules": "1. Baut mit einem Satz vier bis sechs Teile zu einem kleinen Turm. 2. Betrachtet ihn 20 Sekunden. 3. Baut mit einem zweiten Satz eine Kopie, ohne das Original anzusehen. 4. Vergleicht Form und Lage.",
     "win": "Mindestens acht Steine stimmen in Form, Lage oder Ausrichtung überein.",
     "chaos": "Nur mit einer Hand bauen."
   },
@@ -1746,9 +1746,9 @@
       "▣ 1 Box bei 1 Pers."
     ],
     "material": "Gemischte Bausteine",
-    "rules": "Baue in acht Minuten eine Landschaft. Ein rechtwinkliges Gebäude darf keine Ecke bilden. Vermeide außerdem lange gerade Mauern.",
-    "win": "Die Landschaft enthält drei erkennbare Bereiche und kein klassisches Eckgebäude.",
-    "chaos": "Mindestens ein Bereich muss über dem Boden schweben."
+    "rules": "1. Baut acht Minuten eine Landschaft aus gemischten Steinen. 2. Vermeidet ein rechtwinkliges Gebäude. 3. Baut keine lange gerade Mauer. 4. Teilt die Landschaft in drei erkennbare Bereiche.",
+    "win": "Die Landschaft hat drei Bereiche und kein klassisches Eckgebäude.",
+    "chaos": "Mindestens ein Bereich steht auf einer nicht tragenden, optisch schwebenden Fläche."
   },
   {
     "id": "A-011",
@@ -1763,8 +1763,8 @@
       "▣ STANDARD"
     ],
     "material": "Gemischte Steine",
-    "rules": "Erfinde zuerst einen Zielnamen und eine ungewöhnliche Eigenschaft, ohne das Modell zu bauen. Teile erst danach in fünf Minuten das passende Miniaturmodell.",
-    "win": "Name, ungewöhnliche Eigenschaft und Modell sind widerspruchsfrei verbunden.",
+    "rules": "1. Erfinde zuerst einen Namen und eine ungewöhnliche Eigenschaft. 2. Baue fünf Minuten das passende Miniaturmodell. 3. Stelle das Modell mit dem Namen vor.",
+    "win": "Name, Eigenschaft und Modell passen widerspruchsfrei zusammen.",
     "chaos": "Der Name muss auf ein Geräusch enden."
   },
   {
@@ -1780,8 +1780,8 @@
       "▣ STANDARD"
     ],
     "material": "Sechs bis zehn gemischte Teile",
-    "rules": "Ziehe eine Karte oder würfle für einen absichtlichen Mangel: ohne Rad, Dach, Spitze oder Tür. Baue in vier Minuten etwas Nützliches trotz des Mangels.",
-    "win": "Das Modell erfüllt seinen gedachten Zweck und zeigt den gezogenen Mangel deutlich.",
+    "rules": "1. Würfelt einen absichtlichen Mangel: Rad, Dach, Spitze oder Tür. 2. Baut vier Minuten etwas Nützliches. 3. Zeigt den gezogenen Mangel deutlich.",
+    "win": "Das Modell erfüllt seinen Zweck trotz des sichtbaren Mangels.",
     "chaos": "Der Mangel wird erst nach 60 Sekunden Bauzeit bekannt."
   },
   {
@@ -1797,9 +1797,9 @@
       "▣ 2 Boxen bei 2 Pers."
     ],
     "material": "Je 15 Teile pro Person; eine verbotene Farbe",
-    "rules": "Jede Person baut separat. Die gewürfelte Farbe darf nur eine Person verwenden. Nach vier Minuten werden beide Teile zu einer gemeinsamen Szene verbunden.",
-    "win": "Die Szene wirkt zusammenhängend und die verbotene Farbe ist nur bei einer Person sichtbar.",
-    "chaos": "Beide Personen tauschen nach zwei Minuten ihre Hälfte."
+    "rules": "1. Jede Person zieht eine verbotene Farbe. 2. Baut vier Minuten eine eigene Szene. 3. Verbindet beide Szenen in der Mitte. 4. Prüft, ob die verbotene Farbe sichtbar richtig verwendet wurde.",
+    "win": "Die Szene wirkt zusammenhängend und die verbotene Farbe erscheint nur in der zugewiesenen Hälfte.",
+    "chaos": "Nach zwei Minuten tauschen beide Personen ihre Hälfte."
   },
   {
     "id": "B-118",
@@ -1814,8 +1814,8 @@
       "▣ 2 Boxen bei 4 Pers."
     ],
     "material": "Gemeinsame Baufläche; gemischte Steine",
-    "rules": "Das Team erhält nur drei Minuten zum freien Planen. Danach darf jede Person ausschließlich auf dem von ihr gewürfelten Viertel der Baufläche bauen. Am Ende wird alles zur Mitte ergänzt.",
-    "win": "Die Mitte enthält mindestens drei erkennbare Verbindungen und kein Randfeld bleibt leer.",
+    "rules": "1. Teilt die Baufläche in vier Bereiche. 2. Plant drei Minuten gemeinsam. 3. Jede Person baut in ihrem zugewürfelten Bereich. 4. Verbindet alle Viertel in der Mitte.",
+    "win": "Die Mitte enthält mindestens drei sichtbare Verbindungen und kein Randfeld bleibt leer.",
     "chaos": "Eine Person darf nur eine Hand benutzen."
   },
   {
@@ -1831,8 +1831,8 @@
       "▣ 1 Box bei 2 Pers."
     ],
     "material": "Gemischte Steine; zwei kleine Zettel",
-    "rules": "Jede Person schreibt heimlich einen Auftrag auf einen Zettel. Beide bauen fünf Minuten gleichzeitig nebeneinander. Danach darf keine Person ihren Auftrag laut nennen, die Aufgaben werden erraten.",
-    "win": "Mindestens einer der beiden Aufträge wird am Modell korrekt erraten.",
+    "rules": "1. Jede Person schreibt einen heimlichen Auftrag auf einen Zettel. 2. Baut fünf Minuten nebeneinander. 3. Nennt den Auftrag nicht laut. 4. Ratet beide Aufträge getrennt.",
+    "win": "Mindestens einer der beiden Aufträge wird am Modell richtig erraten.",
     "chaos": "Der Auftrag darf keine Form oder Farbe nennen."
   },
   {
@@ -1848,9 +1848,9 @@
       "▣ 1 Box bei 2 Pers."
     ],
     "material": "Gemischte Steine; zwei Bauflächen",
-    "rules": "Person A baut zwei Minuten ein Startmodell. Person B zerstört es in einer Minute nur nach vereinbarten Regeln und baut aus den Teilen in drei Minuten etwas Neues.",
-    "win": "Das neue Modell ist sichtbar anders und bleibt zehn Sekunden stehen.",
-    "chaos": "Person B muss den letzten entnommenen Stein zuerst wiederverwenden."
+    "rules": "1. Person A baut zwei Minuten ein Startmodell. 2. Person B entfernt drei Minuten lang nur vereinbarte Teile und legt sie zur Seite. 3. Person B baut mit diesen Teilen drei Minuten etwas Neues.",
+    "win": "Das neue Modell ist sichtbar anders und steht zehn Sekunden.",
+    "chaos": "Person B muss den zuletzt entfernten Stein zuerst wiederverwenden."
   },
   {
     "id": "B-121",
@@ -1865,9 +1865,9 @@
       "▣ 2 Boxen bei 4 Pers."
     ],
     "material": "Eine große Teilmenge; Timer",
-    "rules": "In jeder Minute darf jede Person genau einen Stein ans Modell setzen. Zwischen den Minuten dürfen Steine nur betrachtet, nicht bewegt werden.",
-    "win": "Nach zwölf Minuten steht ein zusammenhängendes Modell mit mindestens vier Spieldetails.",
-    "chaos": "Würfle in Minute vier eine verbotene Steingröße aus."
+    "rules": "1. Baut zwölf Minuten an einem gemeinsamen Modell. 2. Jede Minute darf jede Person genau einen Stein setzen. 3. Zwischen den Minuten werden keine Steine bewegt.",
+    "win": "Das Modell ist zusammenhängend und zeigt mindestens vier erkennbare Details.",
+    "chaos": "In Minute vier wird eine verbotene Steingröße ausgelost."
   },
   {
     "id": "C-212",
@@ -1882,9 +1882,9 @@
       "▣ 1 Box bei 2 Pers."
     ],
     "material": "Eine gemeinsame Baufläche; je 20 Teile",
-    "rules": "Linke und rechte Hälfte bilden getrennte Teams oder Spieler. Beide bauen drei Minuten eine Seite eines gemeinsamen Wagens. Danach wird die Mitte verbunden.",
-    "win": "Der Wagen hält die Trennlinie und steht ohne Umfallen zehn Sekunden.",
-    "chaos": "Die linke Seite darf keinen roten Stein verwenden."
+    "rules": "1. Teilt eine gemeinsame Baufläche in links und rechts. 2. Beide Seiten bauen drei Minuten eine Fahrzeughälfte. 3. Verbindet die Hälften in der Mitte. 4. Prüft das Freistehen.",
+    "win": "Das Fahrzeug steht zehn Sekunden und beide Hälften sind stabil verbunden.",
+    "chaos": "Die linke Seite darf keine rote Farbe verwenden."
   },
   {
     "id": "C-213",
@@ -1899,9 +1899,9 @@
       "▣ 1 Box bei 2 Pers."
     ],
     "material": "Gemischte Steine; Sichtschutz",
-    "rules": "Beide bauen zeitgleich ein Tier. Jeder darf sich nur einmal pro Minute äußern. Nach sechs Minuten wird ein gemeinsamer Name gefunden.",
-    "win": "Beide Tiere sind erkennbar und das gemeinsame Namenwort passt zu beiden.",
-    "chaos": "Die Lautstärkeregel gilt nur für die letzte Minute."
+    "rules": "1. Baut zeitgleich sechs Minuten je ein Tier. 2. Jede Person darf pro Minute höchstens einmal sprechen. 3. Findet am Ende einen gemeinsamen Namen.",
+    "win": "Beide Tiere sind erkennbar und der gemeinsame Name passt zu beiden.",
+    "chaos": "Die Lautstärkeregel gilt nur in der letzten Minute."
   },
   {
     "id": "C-214",
@@ -1916,9 +1916,9 @@
       "▣ 2 Boxen bei 2 Pers."
     ],
     "material": "Zwei getrennte Steinmengen",
-    "rules": "Jeder bekommt eine eigene Box und darf keine fremden Teile nehmen. Nach vier Minuten darf nur einmal eine Farbe gegen die gleiche Menge getauscht werden.",
-    "win": "Jeder baut ein freistehendes Modell und erfüllt sein zugewürfeltes Thema.",
-    "chaos": "Der Tausch muss genau zehn Teile umfassen."
+    "rules": "1. Jede Person bekommt eine eigene Box. 2. Baut vier Minuten ein eigenes Modell. 3. Tauscht einmal genau gleich viele Teile. 4. Baut drei Minuten weiter.",
+    "win": "Beide Modelle stehen frei und erfüllen ihr zugelostes Thema.",
+    "chaos": "Der einmalige Tausch umfasst genau zehn Teile."
   },
   {
     "id": "C-215",
@@ -1933,9 +1933,9 @@
       "▣ STANDARD"
     ],
     "material": "Gemischte Steine; zwei Auftragskarten",
-    "rules": "Jeder erhält einen Auftrag, der einen scheinbaren Widerspruch enthält, zum Beispiel klein aber schwer oder schnell aber steht still. Baue das Modell in sechs Minuten.",
-    "win": "Der Widerspruch wird als kreative Funktion oder optische Täuschung erklärt.",
-    "chaos": "Die Erklärung muss in genau zehn Worten erfolgen."
+    "rules": "1. Jeder Spieler zieht eine Karte mit einem scheinbaren Widerspruch, zum Beispiel klein aber schwer. 2. Baut jeweils sechs Minuten ein passendes Modell. 3. Erklärt zum Schluss in höchstens zehn Worten, wie der Widerspruch funktioniert.",
+    "win": "Der Widerspruch wird als sichtbare Funktion oder optische Täuschung klar erklärt.",
+    "chaos": "Die Erklärung darf nur aus zehn Worten bestehen."
   },
   {
     "id": "C-216",
@@ -1950,9 +1950,9 @@
       "▣ 1 Box bei 2 Pers."
     ],
     "material": "Gemischte Steine; zwei Bauflächen",
-    "rules": "Person A beginnt mit einem kleinen Modell. Person B darf fünf Minuten lang kein sichtbares Teilmotiv oder keine Farbe kopieren. Beide vergleichen die Wirkung.",
-    "win": "Die Modelle sind erkennbar verschieden, aber bestehen aus derselben Grundmenge.",
-    "chaos": "Person B muss eine Farbe verdoppeln."
+    "rules": "1. Person A baut zwei Minuten ein kleines Modell. 2. Person B baut fünf Minuten ein anderes Modell, ohne dieselben sichtbaren Teilformen oder dieselbe Hauptfarbe zu kopieren. 3. Beide Modelle werden nebeneinander verglichen.",
+    "win": "Die Modelle sind erkennbar verschieden und bestehen aus derselben Grundmenge.",
+    "chaos": "Person B muss eine Hauptfarbe verdoppeln."
   },
   {
     "id": "D-312",
@@ -1967,13 +1967,13 @@
       "▣ 2 Boxen bei 6 Pers."
     ],
     "material": "Gemeinsame Box; eine Bauplatte",
-    "rules": "Niemand darf fünf Minuten lang die Rolle des Gruppenleiters übernehmen. Jeder entscheidet nur für seinen eigenen Bereich. Erst danach dürfen alle gemeinsam verbinden.",
-    "win": "Das Modell steht frei und alle Bereiche sind verbunden.",
+    "rules": "1. Teilt das Modell in gleich große Bereiche auf. 2. Baut vier Minuten, ohne eine Gruppenleitung zu bestimmen. 3. Jeder baut nur in seinem Bereich. 4. Verbindet alle Bereiche in einer gemeinsamen Minute.",
+    "win": "Das Modell steht frei und alle Bereiche sind stabil verbunden.",
     "chaos": "Eine Person darf nur gerade Bauteile hinzufügen."
   },
   {
     "id": "D-313",
-    "title": "Drei Hände, ein Modell",
+    "title": "Nur drei bauen",
     "chapter": "D",
     "mode": "Team",
     "minutes": 8,
@@ -1983,14 +1983,14 @@
       "✧ Team · Tempo",
       "▣ 2 Boxen bei 6 Pers."
     ],
-    "material": "Gemeinsame Steine",
-    "rules": "Nur drei würfelnde Personen dürfen gleichzeitig bauen. Andere Personen geben eine klare Ein-Satz-Anweisung pro Minute, dürfen aber nicht anfassen.",
-    "win": "Das Modell erfüllt alle drei aufgegebenen Hinweise.",
-    "chaos": "Die Hinweise dürfen nur Fragen enthalten."
+    "material": "Gemeinsame Steine auf einer Bauplatte; drei Rollen- oder Zettelkarten",
+    "rules": "1. Würfelt drei Bauende aus dem Team aus. 2. Die drei Bauenden bauen fünf Minuten gemeinsam. 3. Die übrigen Personen geben pro Minute genau eine kurze Anweisung. 4. Nach fünf Minuten werden die Hände weggenommen.",
+    "win": "Das Modell steht frei und setzt mindestens drei gegebene Anweisungen sichtbar um.",
+    "chaos": "Eine Anweisung darf nur aus Fragen bestehen."
   },
   {
     "id": "D-314",
-    "title": "Die Lückenfüller",
+    "title": "Die fünf Lücken",
     "chapter": "D",
     "mode": "Team",
     "minutes": 9,
@@ -2000,10 +2000,10 @@
       "✧ Team · Ergänzung",
       "▣ 2 Boxen bei 6 Pers."
     ],
-    "material": "Gemeinsame Steine; fünf geschlossene Abschnitte",
-    "rules": "Eine Person beginnt ein Modell mit fünf sichtbaren Lücken. Das Team zieht der Reihe nach jeweils eine Rolle: Dach, Tür, Rad, Farbe oder Humor. Jede Rolle ergänzt genau eine Lücke.",
-    "win": "Alle fünf Lücken sind sinnvoll gefüllt und das Modell steht.",
-    "chaos": "Eine Rolle darf eine Lücke absichtlich noch größer machen."
+    "material": "Eine Bauplatte, etwa 40 gemischte Steine und fünf Zettel",
+    "rules": "1. Baut drei Minuten einen Rahmen mit genau fünf sichtbaren Lücken. 2. Zieht der Reihe nach fünf Rollen: Dach, Tür, Rad, Farbe und Humor. 3. Jede Rolle schließt genau eine eigene Lücke. 4. Das Team verbindet alle Teile eine Minute lang.",
+    "win": "Erfolg, wenn alle fünf Lücken geschlossen sind und das Gesamtmodell frei steht.",
+    "chaos": "Eine Rolle darf eine Lücke absichtlich größer gestalten."
   },
   {
     "id": "D-315",
@@ -2018,8 +2018,8 @@
       "▣ 1 Box bei 6 Pers."
     ],
     "material": "Gemischte Steine",
-    "rules": "Das Team baut einen Turm, der von vorne wie ein Gebäude aussieht, von der Seite aber wie ein Tier oder Fahrzeug. Beide Seiten müssen gleichzeitig erkennbar sein.",
-    "win": "Zwei Personen erkennen unabhängig voneinander verschiedene Hauptformen.",
+    "rules": "1. Baut gemeinsam einen Turm. 2. Von vorne muss der Turm wie ein Gebäude wirken; von der Seite muss ein Tier oder Fahrzeug erkennbar sein. 3. Zwei Personen prüfen beide Ansichten getrennt.",
+    "win": "Zwei Prüfer erkennen unabhängig voneinander jeweils eine andere Hauptform.",
     "chaos": "Der Turm darf nicht mehr als 15 sichtbare Teile hoch sein."
   },
   {
@@ -2035,8 +2035,8 @@
       "▣ 2 Boxen bei 6 Pers."
     ],
     "material": "Zwei gemeinsame Bauflächen",
-    "rules": "Jedes Teammitglied baut drei Minuten an einem Bereich. Danach tauscht jede Person einmal Platz und Aufgabe mit der Nachbarperson.",
-    "win": "Das neue Modell bleibt zusammenhängend und enthält zwei fremde Ideen.",
+    "rules": "1. Teilt zwei Bauflächen auf. 2. Jedes Teammitglied baut drei Minuten an einer Aufgabe. 3. Danach tauscht jede Person einmal Platz und Aufgabe mit der Nachbarperson. 4. Verbindet das Modell in der letzten Minute.",
+    "win": "Das Modell bleibt zusammenhängend und enthält mindestens zwei Ideen aus anderen Bereichen.",
     "chaos": "Beim Platzwechsel darf nur eine Hand mitgenommen werden."
   },
   {
@@ -2052,8 +2052,8 @@
       "▣ 2 Boxen bei 6 Pers."
     ],
     "material": "Gemischte Steine; Bauplatte",
-    "rules": "Alle bauen gemeinsam einen Turm. In der Mitte muss ein sichtbares Loch bleiben. Das Loch darf nicht zufällig entstehen, sondern muss als Architektur-Element geplant werden.",
-    "win": "Der Turm steht zehn Sekunden und das Loch bleibt offen.",
+    "rules": "1. Baut gemeinsam einen Turm auf einer Bauplatte. 2. Lasst in der Mitte ein sichtbares Loch frei. 3. Achtet darauf, dass das Loch geplant und stabil begrenzt ist. 4. Lasst den Turm zehn Sekunden stehen.",
+    "win": "Der Turm steht zehn Sekunden und das mittige Loch bleibt offen.",
     "chaos": "Das Loch muss groß genug für einen Schlüsselstein sein."
   },
   {
@@ -2069,9 +2069,9 @@
       "▣ 2 Boxen bei 6 Pers."
     ],
     "material": "Gemischte Steine; zwei markierte Tischpunkte",
-    "rules": "Baue eine freie Brücke zwischen zwei markierten Punkten. Unter der Mitte darf in der ersten Minute kein tragender Stein liegen. Nach dem Bau wird das Hindernis entfernt.",
-    "win": "Die Brücke überbrückt den Abstand zehn Sekunden und bleibt ungestützt.",
-    "chaos": "Mindestens eine Hälfte muss in einer anderen Farbe gebaut werden."
+    "rules": "1. Markiert zwei Punkte auf dem Tisch. 2. Baut acht Minuten eine Brücke zwischen ihnen. 3. Entfernt vor dem Test jede Stütze unter der Mitte. 4. Prüft die freie Spannweite zehn Sekunden.",
+    "win": "Die Brücke hält zwischen den Punkten ohne mittlere Stütze zehn Sekunden.",
+    "chaos": "Die beiden Brückenhälften müssen unterschiedliche Hauptfarben haben."
   },
   {
     "id": "E-416",
@@ -2086,8 +2086,8 @@
       "▣ 2 Boxen bei 6 Pers."
     ],
     "material": "Gemeinsame Baufläche; zwei Farben",
-    "rules": "Das Team baut eine Landschaft mit einer klar sichtbaren Grenze. Jede Hälfte muss aus einer eigenen Idee entstehen. Erst am Ende wird die gemeinsame Mitte verbunden.",
-    "win": "Die Grenze ist erkennbar und beide Landschaften greifen ineinander.",
+    "rules": "1. Teilt die Baufläche mit einer sichtbaren Grenze. 2. Jede Seite baut vier Minuten eine eigene Landschaft. 3. Baut die gemeinsame Mitte in der letzten Minute. 4. Achtet darauf, dass beide Seiten ineinander greifen.",
+    "win": "Die Grenze bleibt erkennbar und beide Landschaften greifen in der Mitte ineinander.",
     "chaos": "Die Grenze darf nur aus Teilen einer dritten Farbe bestehen."
   },
   {
@@ -2103,8 +2103,8 @@
       "▣ 2 Boxen bei 6 Pers."
     ],
     "material": "Drei farbliche Teilmengen",
-    "rules": "Jede Gruppe bekommt eine andere Farbe. Gemeinsam baut ihr eine Kreatur mit Kopf, Körper und mindestens zwei Gliedmaßen. Jede Farbe muss mindestens einmal sichtbar sein.",
-    "win": "Alle drei Farben sind erkennbar und die Kreatur steht frei.",
+    "rules": "1. Jede Gruppe bekommt eine Farbe. 2. Baut gemeinsam zehn Minuten eine Kreatur mit Kopf, Körper und mindestens zwei Gliedmaßen. 3. Jede Farbe muss sichtbar eingebaut werden.",
+    "win": "Alle drei Farben sind sichtbar und die Kreatur steht frei.",
     "chaos": "Eine Farbe darf nur in der Mitte sichtbar sein."
   },
   {
@@ -2120,8 +2120,8 @@
       "▣ 2 Boxen bei 6 Pers."
     ],
     "material": "Gemeinsame Steine; drei kleine Zettel",
-    "rules": "Das Team verteilt drei geheime Bauhinweise. Jeder Hinweis wird eingebaut, aber nicht laut erklärt. Die anderen Teams oder Mitspieler erraten nach dem Bau alle Hinweise.",
-    "win": "Mindestens zwei Geheimnisse werden korrekt erraten.",
+    "rules": "1. Verteilt drei geheime Zettel mit Bauhinweisen. 2. Baut zwölf Minuten ein gemeinsames Bauwerk. 3. Nennt die Hinweise nicht laut. 4. Die Mitspieler erraten nach dem Bau alle drei Hinweise.",
+    "win": "Mindestens zwei Geheimhinweise werden korrekt erraten.",
     "chaos": "Ein Geheimnis darf sich nur durch Bewegung zeigen."
   },
   {
@@ -2137,9 +2137,9 @@
       "▣ STANDARD"
     ],
     "material": "Gemischte Steine; Würfel",
-    "rules": "Wirf vor jedem Bauabschnitt. 1–2: nur kleine Teile, 3–4: nur große Teile, 5–6: beliebig. Baue in sechs Minuten ein Gefährt.",
-    "win": "Das Gefährt passt zu allen drei Würfelabschnitten und besitzt Räder.",
-    "chaos": "Der letzte Abschnitt muss mit geschlossenen Augen gebaut werden."
+    "rules": "1. Teilt das Modell in drei Bauabschnitte. 2. Vor jedem Abschnitt würfelt ihr: 1–2 nur kleine Teile, 3–4 nur große Teile, 5–6 beliebige Teile. 3. Baut sechs Minuten ein rollendes Gefährt.",
+    "win": "Das Gefährt hat mindestens zwei Räder und erfüllt alle drei Würfelabschnitte.",
+    "chaos": "Der letzte Abschnitt wird mit geschlossenen Augen gebaut."
   },
   {
     "id": "F-522",
@@ -2154,8 +2154,8 @@
       "▣ 1 Box bei 2 Pers."
     ],
     "material": "Gemischte Steine; Becher",
-    "rules": "Jede Person zieht drei Farbchips. Beide bauen gemeinsam ein Modell, das nur die gezogenen Farben zeigt. Jede Farbe muss aufgeteilt oder gemeinsam verwendet werden.",
-    "win": "Alle sechs gezogenen Farben sind sichtbar und kein fremder Farbton wurde verwendet.",
+    "rules": "1. Jede Person zieht drei Farbchips. 2. Baut gemeinsam acht Minuten ein Modell. 3. Alle gezogenen Farben müssen sichtbar werden. 4. Fremde Farben dürfen nicht verwendet werden.",
+    "win": "Alle gezogenen Farben sind sichtbar und keine fremde Farbe wurde verbaut.",
     "chaos": "Eine gezogene Farbe wird erst in der letzten Minute sichtbar."
   },
   {
@@ -2171,9 +2171,9 @@
       "▣ STANDARD"
     ],
     "material": "Gemischte Steine; Würfel",
-    "rules": "Wirft eine Person ungerade, darf in dieser Minute nur gerade Bauteilformen einsetzen. Wirft sie gerade, darf in dieser Minute nur ungerade Formen verwendet werden. Zusammen entsteht ein Modell.",
-    "win": "Mindestens fünf Minuten folgen den Regeln und das Modell steht.",
-    "chaos": "Einmal darf ein Wurf wiederholt werden."
+    "rules": "1. Würfelt in jeder Runde. 2. Bei ungerader Zahl dürfen nur gerade Formen verwendet werden, bei gerader Zahl nur ungerade Formen. 3. Baut gemeinsam sieben Minuten ein Modell.",
+    "win": "Das Modell steht und mindestens fünf Würfelrunden wurden korrekt umgesetzt.",
+    "chaos": "Ein unpassender Wurf darf einmal wiederholt werden."
   },
   {
     "id": "F-524",
@@ -2188,8 +2188,8 @@
       "▣ 1 Box bei 6 Pers."
     ],
     "material": "Kleine gemeinsame Box",
-    "rules": "Das Team legt einen geheimen letzten Stein fest. Das Modell wird gebaut, ohne diesen Stein zu verwenden. Bei der Enthüllung darf nur der letzte Stein und höchstens zwei weitere ersetzt werden.",
-    "win": "Das Modell wirkt mit dem letzten Stein vollständiger als vorher.",
+    "rules": "1. Das Team wählt heimlich einen letzten Stein aus. 2. Baut zehn Minuten ein Modell, ohne diesen Stein zu verwenden. 3. Enthüllt den Stein und tauscht höchstens zwei weitere Teile aus. 4. Testet die Wirkung.",
+    "win": "Das Modell wirkt mit dem enthüllten Stein vollständiger und bleibt frei stehen.",
     "chaos": "Der letzte Stein muss mitten in das Modell passen."
   },
   {
@@ -2205,9 +2205,9 @@
       "▣ 2 Boxen bei 6 Pers."
     ],
     "material": "Gemischte Steine; Würfel",
-    "rules": "Jede Minute würfelt eine andere Person für eine neue Bauregel: Farbe, Teilgröße, Seite oder Hand. Das Team baut an einem gemeinsamen Modell weiter.",
-    "win": "Nach neun Minuten erfüllt das Modell mindestens sechs der neun Regeln.",
-    "chaos": "In Minute neun dürfen alle Regeln gleichzeitig gelten."
+    "rules": "1. Eine neue Person würfelt jede Minute eine Regel aus: Farbe, Teilgröße, Seite oder Hand. 2. Baut neun Minuten an einem gemeinsamen Modell weiter. 3. Prüft am Ende alle neun Minuten.",
+    "win": "Mindestens sechs der neun ausgelosten Regeln sind sichtbar umgesetzt.",
+    "chaos": "In Minute neun gelten alle Regeln gleichzeitig."
   },
   {
     "id": "G-623",
@@ -2222,9 +2222,9 @@
       "▣ 1 Box bei 2 Pers."
     ],
     "material": "Gemischte Steine; Zettel",
-    "rules": "Jede Person erhält einen geheimen Auftrag. Beide bauen gemeinsam oder nebeneinander und versuchen, den Auftrag der anderen Person nicht zu verraten. Danach werden die Aufträge erraten.",
-    "win": "Mindestens einer der beiden Aufträge wird richtig erraten.",
-    "chaos": "Der Auftrag darf nur über eine fehlende Farbe funktionieren."
+    "rules": "1. Jede Person erhält einen verdeckten Auftrag. 2. Baut gemeinsam oder nebeneinander acht Minuten. 3. Zeigt das fertige Modell. 4. Jede Person tippt jetzt verdeckt auf den Auftrag der anderen.",
+    "win": "Mindestens einer der beiden Aufträge wird korrekt erraten.",
+    "chaos": "Ein Auftrag darf nur über eine fehlende Farbe funktionieren."
   },
   {
     "id": "G-624",
@@ -2239,8 +2239,8 @@
       "▣ STANDARD"
     ],
     "material": "Gemischte Steine",
-    "rules": "Jeder baut absichtlich ein Modell, das eine andere Aufgabe vortäuscht. Die Gegner haben eine Minute, um die echte Absicht zu erraten.",
-    "win": "Mindestens eine getarnte Absicht wird falsch erraten.",
+    "rules": "1. Baut in sieben Minuten absichtlich ein Modell, das eine andere Aufgabe vortäuscht. 2. Die Gegner haben eine Minute zum Erraten der echten Absicht. 3. Die Absicht wird erst danach enthüllt.",
+    "win": "Mindestens eine Absicht wird falsch oder richtig erraten; die echte Absicht muss als Bauentscheidung sichtbar sein.",
     "chaos": "Die Erklärung darf keine Bildsprache enthalten."
   },
   {
@@ -2256,9 +2256,9 @@
       "▣ 2 Boxen bei 6 Pers."
     ],
     "material": "Gemeinsame Steine",
-    "rules": "Eine Person nennt eine Regel, die das Team befolgt oder absichtlich bricht. Die anderen müssen erraten, ob die Regel echt oder Bluff ist. Danach wird das Modell bewertet.",
-    "win": "Die Bluff-Runde endet mit mindestens drei richtigen Einschätzungen.",
-    "chaos": "Die echte Regel darf erst nach der Hälfte genannt werden."
+    "rules": "1. Eine Person nennt eine neue Regel oder erklärt absichtlich einen Bluff. 2. Das Team baut neun Minuten. 3. Die anderen Personen entscheiden getrennt, ob die Regel echt oder Bluff war. 4. Danach wird die Regel aufgelöst.",
+    "win": "Mindestens drei Einschätzungen sind richtig.",
+    "chaos": "Eine echte Regel darf erst nach der Hälfte der Bauzeit gelten."
   },
   {
     "id": "G-626",
@@ -2273,9 +2273,9 @@
       "▣ 1 Box bei 2 Pers."
     ],
     "material": "Gemischte Steine; drei Farbchips",
-    "rules": "Jede Person wählt heimlich eine Geheimfarbe aus. Beide bauen gemeinsam ein Modell, das alle nicht-geheimen Farben nutzt und die Geheimfarben nur einmal verdeckt.",
-    "win": "Beide Geheimfarben werden unabhängig erraten.",
-    "chaos": "Die Geheimfarbe darf nur in der Mitte sichtbar sein."
+    "rules": "1. Jede Person wählt heimlich eine Geheimfarbe. 2. Baut gemeinsam ein Modell mit allen sichtbaren Nicht-Geheimfarben. 3. Die Geheimfarben erscheinen nur einmal verdeckt. 4. Beide Geheimfarben werden getrennt erraten.",
+    "win": "Beide Geheimfarben werden unabhängig voneinander richtig erraten.",
+    "chaos": "Eine Geheimfarbe darf nur in der Mitte sichtbar sein."
   },
   {
     "id": "G-627",
@@ -2290,8 +2290,8 @@
       "▣ 2 Boxen bei 6 Pers."
     ],
     "material": "Gemeinsame Steine",
-    "rules": "Das Team baut absichtlich ein unvollständiges oder schräges Modell. Danach verteidigt jede Person in einem Satz einen sichtbaren Fehler als innovative Designentscheidung.",
-    "win": "Mindestens drei Verteidigungen werden vom Rest des Teams als kreativ akzeptiert.",
-    "chaos": "Eine Verteidigung muss genau aus einem Wort bestehen."
+    "rules": "1. Baut zehn Minuten absichtlich ein unvollständiges oder schräges Modell. 2. Jede Person verteidigt einen sichtbaren Fehler in einem Satz als kreative Designentscheidung. 3. Die anderen entscheiden, ob die Verteidigung akzeptabel ist.",
+    "win": "Mindestens drei Verteidigungen werden vom Team als kreative Entscheidung akzeptiert.",
+    "chaos": "Eine Verteidigung darf aus genau einem Wort bestehen."
   }
 ]
