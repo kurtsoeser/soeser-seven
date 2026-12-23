@@ -123,70 +123,76 @@ if(playerFilter){
 })();
 
 (() => {
-const topLayoutMedia=window.matchMedia('(min-width:320px)');
 const wrap=document.querySelector('.wrap');
 const header=wrap?.querySelector('header');
 const intro=wrap?.querySelector('.intro');
 const people=wrap?.querySelector('#peoplePanel');
 const finder=wrap?.querySelector('#search-panel');
-const playHint=wrap?.querySelector('#playHint');
 const catalog=wrap?.querySelector('#catalog');
-if(!wrap||!header||!intro||!people||!finder||!playHint||!catalog)return;
-const panels=[...intro.querySelectorAll(':scope>.panel')];
-if(panels.length<3)return;
-const [start,christmas,inventory]=panels;
-let topLayout=null;
-function enterTopLayout(){
- if(topLayout||!topLayoutMedia.matches)return;
- topLayout=document.createElement('section');
- topLayout.className='top-workflow-layout';
- people.open=false;
- const nav=document.createElement('nav');
- nav.className='top-workflow-nav';
- nav.setAttribute('aria-label','Arbeitsnavigation');
- nav.append(people);
- nav.insertAdjacentHTML('beforeend','<a href="#"><strong>Start Here</strong></a><a href="#search-panel"><strong>Mission finden</strong></a><a href="#catalog"><strong>Kapitel starten</strong></a><a href="#B-110"><strong>Christmas Run</strong></a><a href="https://www.bricklink.com/catalogItemInv.asp?S=10696-1&amp;v=0&amp;bt=0&amp;sortBy=0&amp;sortAsc=A" target="_blank" rel="noopener noreferrer"><strong>LEGO-Inventar</strong></a>');
- nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',event=>{
-  const href=link.getAttribute('href');
-  if(href==='#'){
-   event.preventDefault();
-   header.scrollIntoView({behavior:'smooth',block:'start'});
-   return;
-  }
-  if(href.startsWith('#')){
-   const target=document.querySelector(href);
-   if(!target)return;
-   event.preventDefault();
-   if(target.id==='search-panel')finder.open=true;
-   if(target.classList?.contains('chapter-group'))target.open=true;
-   if(href==='#B-110'){
-    const card=document.getElementById('B-110');
-    const group=card?.closest('.chapter-group');
-    if(group)group.open=true;
-    card?.scrollIntoView({behavior:'smooth',block:'start'});
-    return;
-   }
-   target.scrollIntoView({behavior:'smooth',block:'start'});
-  }
- }));
- topLayout.append(nav,finder);
- wrap.insertBefore(topLayout,header.nextSibling);
- wrap.insertBefore(catalog,topLayout.nextSibling);
+if(!wrap||!header||!intro||!people||!finder||!catalog)return;
+
+const peopleControl=document.createElement('div');
+peopleControl.className='player-control';
+peopleControl.innerHTML='<button type="button" id="openPlayers" aria-haspopup="dialog" aria-controls="playersDialog"><span>Wer spielt mit?</span><span id="headerPeopleCount">0 Personen ausgewählt</span></button>';
+
+const dialog=document.createElement('dialog');
+dialog.className='players-dialog';
+dialog.id='playersDialog';
+dialog.setAttribute('aria-labelledby','playersDialogTitle');
+dialog.innerHTML='<div class="players-dialog-shell"><div class="players-dialog-head"><h2 id="playersDialogTitle">Wer spielt mit?</h2><button type="button" id="closePlayers" aria-label="Spielerauswahl schließen">×</button></div><div class="players-dialog-body"></div></div>';
+const dialogBody=dialog.querySelector('.players-dialog-body');
+dialogBody.append(people.querySelector('.team-panel'));
+
+people.remove();
+header.insertAdjacentElement('afterend',peopleControl);
+peopleControl.insertAdjacentElement('afterend',dialog);
+const desktopMedia=window.matchMedia('(min-width:768px)');
+if(desktopMedia.matches){
+ const overview=document.createElement('section');
+ overview.className='desktop-overview';
+ const panels=[...intro.querySelectorAll(':scope>.panel')];
+ panels.forEach(panel=>overview.append(panel));
+ peopleControl.insertAdjacentElement('afterend',overview);
+ overview.insertAdjacentElement('afterend',finder);
+ finder.insertAdjacentElement('afterend',catalog);
  intro.remove();
- [...catalog.querySelectorAll('.chapter-group')].forEach(group=>group.open=true);
+}else{
+ peopleControl.insertAdjacentElement('afterend',finder);
+ finder.insertAdjacentElement('afterend',catalog);
 }
-function leaveTopLayout(){
- if(!topLayout)return;
- wrap.insertBefore(intro,topLayout);
- intro.append(start,christmas,inventory,people,finder);
- wrap.insertBefore(playHint,catalog);
- topLayout.remove();
- topLayout=null;
+
+const openButton=peopleControl.querySelector('#openPlayers');
+const closeButton=dialog.querySelector('#closePlayers');
+let restoreFocus=null;
+function updateHeaderCount(){
+ const countText=document.querySelector('#attendanceCount')?.textContent||'0 ausgewählt';
+ const n=Number.parseInt(countText,10)||0;
+ document.querySelector('#headerPeopleCount').textContent=n+' Person'+(n===1?'':'en')+' ausgewählt';
 }
-function syncTopLayout(){
- if(topLayoutMedia.matches)enterTopLayout();
- else leaveTopLayout();
+openButton.addEventListener('click',()=>{
+ restoreFocus=document.activeElement;
+ updateHeaderCount();
+ dialog.showModal();
+ document.body.classList.add('players-open');
+ closeButton.focus();
+});
+function closeDialog(){
+ if(!dialog.open)return;
+ dialog.close();
+ document.body.classList.remove('players-open');
+ restoreFocus?.focus();
 }
-syncTopLayout();
-topLayoutMedia.addEventListener?.('change',syncTopLayout);
+closeButton.addEventListener('click',closeDialog);
+dialog.addEventListener('click',event=>{if(event.target===dialog)closeDialog()});
+dialog.addEventListener('cancel',event=>{event.preventDefault();closeDialog()});
+dialog.addEventListener('close',()=>document.body.classList.remove('players-open'));
+
+const teamRoot=document.querySelector('#teamPeople');
+teamRoot?.addEventListener('change',()=>updateHeaderCount());
+document.querySelector('#teamSelectAll')?.addEventListener('click',()=>setTimeout(updateHeaderCount,0));
+document.querySelector('#teamClearAll')?.addEventListener('click',()=>setTimeout(updateHeaderCount,0));
+document.querySelector('#addPlayerForm')?.addEventListener('submit',()=>setTimeout(updateHeaderCount,0));
+teamRoot?.addEventListener('click',()=>setTimeout(updateHeaderCount,0));
+updateHeaderCount();
+[...catalog.querySelectorAll('.chapter-group')].forEach(group=>group.open=true);
 })();
