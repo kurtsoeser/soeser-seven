@@ -20,7 +20,7 @@ document.querySelectorAll('.christmas-links a').forEach(link=>link.addEventListe
 
 
 (()=>{
-const defaults=['Spieler 1','Spieler 2','Spieler 3','Spieler 4','Spieler 5','Spieler 6','Spieler 7','Spieler 8','Spieler 9','Spieler 10','Spieler 11','Spieler 12','Spieler 13','Spieler 14'];
+const defaults=['Paul','Martin','Elias','Tobias','Emilia','Clemens','Simon'];
 const root=document.getElementById('teamPeople'),result=document.getElementById('teamResult'),playResult=document.getElementById('playTeamResult'),form=document.getElementById('addPlayerForm'),input=document.getElementById('newPlayerName'),message=document.getElementById('addPlayerMessage');
 let extras=[];try{const saved=JSON.parse(localStorage.getItem('soeser-seven-extra-players-v1')||'[]');if(Array.isArray(saved))extras=saved.filter(x=>typeof x==='string'&&x.trim().length>0&&x.length<=40).slice(0,50)}catch(e){}
 const normalized=x=>x.trim().replace(/\s+/g,' ');const key=x=>normalized(x).toLocaleLowerCase('de-AT');extras=[...new Map(extras.filter(x=>!defaults.some(y=>key(y)===key(x))).map(x=>[key(x),normalized(x)])).values()];
@@ -120,4 +120,79 @@ if(playerFilter){
  playerFilter.addEventListener('change',()=>show(true));
  show();
 }
+})();
+
+(() => {
+const wrap=document.querySelector('.wrap');
+const header=wrap?.querySelector('header');
+const intro=wrap?.querySelector('.intro');
+const people=wrap?.querySelector('#peoplePanel');
+const finder=wrap?.querySelector('#search-panel');
+const catalog=wrap?.querySelector('#catalog');
+if(!wrap||!header||!intro||!people||!finder||!catalog)return;
+
+const peopleControl=document.createElement('div');
+peopleControl.className='player-control';
+peopleControl.innerHTML='<button type="button" id="openPlayers" aria-haspopup="dialog" aria-controls="playersDialog"><span>Wer spielt mit?</span><span id="headerPeopleCount">0 Personen ausgewählt</span></button>';
+
+const dialog=document.createElement('dialog');
+dialog.className='players-dialog';
+dialog.id='playersDialog';
+dialog.setAttribute('aria-labelledby','playersDialogTitle');
+dialog.innerHTML='<div class="players-dialog-shell"><div class="players-dialog-head"><h2 id="playersDialogTitle">Wer spielt mit?</h2><button type="button" id="closePlayers" aria-label="Spielerauswahl schließen">×</button></div><div class="players-dialog-body"></div></div>';
+const dialogBody=dialog.querySelector('.players-dialog-body');
+dialogBody.append(people.querySelector('.team-panel'));
+
+people.remove();
+header.insertAdjacentElement('afterend',peopleControl);
+peopleControl.insertAdjacentElement('afterend',dialog);
+const desktopMedia=window.matchMedia('(min-width:768px)');
+if(desktopMedia.matches){
+ const overview=document.createElement('section');
+ overview.className='desktop-overview';
+ const panels=[...intro.querySelectorAll(':scope>.panel')];
+ panels.forEach(panel=>overview.append(panel));
+ peopleControl.insertAdjacentElement('afterend',overview);
+ overview.insertAdjacentElement('afterend',finder);
+ finder.insertAdjacentElement('afterend',catalog);
+ intro.remove();
+}else{
+ peopleControl.insertAdjacentElement('afterend',finder);
+ finder.insertAdjacentElement('afterend',catalog);
+}
+
+const openButton=peopleControl.querySelector('#openPlayers');
+const closeButton=dialog.querySelector('#closePlayers');
+let restoreFocus=null;
+function updateHeaderCount(){
+ const countText=document.querySelector('#attendanceCount')?.textContent||'0 ausgewählt';
+ const n=Number.parseInt(countText,10)||0;
+ document.querySelector('#headerPeopleCount').textContent=n+' Person'+(n===1?'':'en')+' ausgewählt';
+}
+openButton.addEventListener('click',()=>{
+ restoreFocus=document.activeElement;
+ updateHeaderCount();
+ dialog.showModal();
+ document.body.classList.add('players-open');
+ closeButton.focus();
+});
+function closeDialog(){
+ if(!dialog.open)return;
+ dialog.close();
+ document.body.classList.remove('players-open');
+ restoreFocus?.focus();
+}
+closeButton.addEventListener('click',closeDialog);
+dialog.addEventListener('click',event=>{if(event.target===dialog)closeDialog()});
+dialog.addEventListener('cancel',event=>{event.preventDefault();closeDialog()});
+dialog.addEventListener('close',()=>document.body.classList.remove('players-open'));
+
+const teamRoot=document.querySelector('#teamPeople');
+teamRoot?.addEventListener('change',()=>updateHeaderCount());
+document.querySelector('#teamSelectAll')?.addEventListener('click',()=>setTimeout(updateHeaderCount,0));
+document.querySelector('#teamClearAll')?.addEventListener('click',()=>setTimeout(updateHeaderCount,0));
+document.querySelector('#addPlayerForm')?.addEventListener('submit',()=>setTimeout(updateHeaderCount,0));
+teamRoot?.addEventListener('click',()=>setTimeout(updateHeaderCount,0));
+updateHeaderCount();
+[...catalog.querySelectorAll('.chapter-group')].forEach(group=>group.open=false);
 })();
