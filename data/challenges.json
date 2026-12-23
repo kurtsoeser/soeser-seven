@@ -596,7 +596,7 @@
       "▣ STANDARD"
     ],
     "material": "Je Team 40 Steine und ein Radsatz; drei Auftragszettel",
-    "rules": "Beide Dreierteams bekommen je 40 Steine und einen vergleichbaren Radsatz. Zieht geheim eine Zusatzaufgabe: Dach, abnehmbares Teil oder genau zwei sichtbare Farben. Baut sechs Minuten. Danach prüft ihr beide Fahrzeuge und erratet die gegnerische Zusatzaufgabe.",
+    "rules": "Beide Dreierteams bekommen je 40 Steine und einen vergleichbaren Radsatz. Zieht geheim eine Zusatzaufgabe: Dach, abnehmbares Teil oder genau zwei sichtbare Farben. Baut acht Minuten. Danach prüft ihr beide Fahrzeuge und erratet die gegnerische Zusatzaufgabe.",
     "win": "Je ein Punkt für rollendes Fahrzeug, erfüllten Geheimauftrag und korrekt erratenen gegnerischen Auftrag. Bei Gleichstand eine weitere Runde ohne Geheimauftrag.",
     "chaos": "Zusatzaufgabe erst nach 3 Minuten ziehen."
   },
@@ -766,7 +766,7 @@
       "▣ 1 Box bei 6 Pers."
     ],
     "material": "Je Dreierteam 35 Bausteine, vier Sonderteile, Timer",
-    "rules": "Baut sechs Minuten ein Haus mit Dach und Türöffnung. Bei Minute 1, 2, 3 und 4 wird je ein Sonderteil angeboten. Bietet verdeckt null bis drei unbenutzte Teile. Nur das höchste eindeutige Gebot über null gewinnt und wird bezahlt; sonst bleibt das Teil liegen. Pausiert den Bautimer für jedes Gebot kurz.",
+    "rules": "Baut acht Minuten ein Haus mit Dach und Türöffnung. Bei Minute 1, 2, 3 und 4 wird je ein Sonderteil angeboten. Bietet verdeckt null bis drei unbenutzte Teile. Nur das höchste eindeutige Gebot über null gewinnt und wird bezahlt; sonst bleibt das Teil liegen. Pausiert den Bautimer für jedes Gebot kurz.",
     "win": "Höchstes vollständiges Haus, das zehn Sekunden steht. Bei Gleichstand: weniger verbaute Teile.",
     "chaos": "Letztes Sonderteil erst nach dem Gebot zeigen."
   },
@@ -2143,7 +2143,7 @@
       "▣ STANDARD"
     ],
     "material": "Gemischte Steine; Würfel",
-    "rules": "1. Teilt das Modell in drei Bauabschnitte. 2. Vor jedem Abschnitt würfelt ihr: 1–2 nur kleine Teile, 3–4 nur große Teile, 5–6 beliebige Teile. 3. Baut sechs Minuten ein rollendes Gefährt.",
+    "rules": "1. Teilt das Modell in drei Bauabschnitte. 2. Vor jedem Abschnitt würfelt ihr: 1–2 nur kleine Teile, 3–4 nur große Teile, 5–6 beliebige Teile. 3. Baut acht Minuten ein rollendes Gefährt.",
     "win": "Das Gefährt hat mindestens zwei Räder und erfüllt alle drei Würfelabschnitte.",
     "chaos": "Der letzte Abschnitt wird mit geschlossenen Augen gebaut."
   },
@@ -2313,7 +2313,7 @@
       "▣ MODELLVORLAGE"
     ],
     "material": "Ein bereitgelegter Satz aus 10696 mit dem Leuchtturm-Bauteilbild. Vorlage: Leuchtturm (11 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
-    "rules": "1. Sieht euch die Vorlage für 30 Sekunden an. 2. Baut sechs Minuten den Leuchtturm. 3. Verwendet keine Fremdvorlage. 4. Lasst den Turm zehn Sekunden stehen.",
+    "rules": "1. Sieht euch die Vorlage für 30 Sekunden an. 2. Baut acht Minuten den Leuchtturm. 3. Verwendet keine Fremdvorlage. 4. Lasst den Turm zehn Sekunden stehen.",
     "win": "Der Turm steht frei und hat Sockel, Mast und sichtbare Spitze.",
     "chaos": "Nach vier Minuten wird die Vorlage für zehn Sekunden verdeckt.",
     "templateSlug": "leuchtturm",
@@ -2333,7 +2333,7 @@
       "▣ MODELLVORLAGE"
     ],
     "material": "Ein vollständiger 10696-Teilesatz für das Mini-Roboter-Modell. Vorlage: Mini-Roboter (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
-    "rules": "1. Baut sechs Minuten den Mini-Roboter. 2. Fügt anschließend einen beweglichen Arm hinzu. 3. Stellt den Roboter auf eine ebene Fläche. 4. Bewegt den Arm einmal vollständig.",
+    "rules": "1. Baut acht Minuten den Mini-Roboter. 2. Fügt anschließend einen beweglichen Arm hinzu. 3. Stellt den Roboter auf eine ebene Fläche. 4. Bewegt den Arm einmal vollständig.",
     "win": "Der Roboter steht frei und mindestens ein Arm bewegt sich sichtbar.",
     "chaos": "Der zweite Arm darf nur aus drei Teilen bestehen.",
     "templateSlug": "mini-roboter",
@@ -2373,7 +2373,7 @@
       "▣ MODELLVORLAGE"
     ],
     "material": "Baum-auf-Wiese-Vorlage für das offene 30-Sekunden-Fenster. Vorlage: Baum auf der Wiese (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
-    "rules": "1. Betrachtet die Vorlage 30 Sekunden. 2. Verdeckt das Bild. 3. Baut sechs Minuten Baum und Wiese aus Erinnerung. 4. Nennt jede sichtbare Figur.",
+    "rules": "1. Betrachtet die Vorlage 30 Sekunden. 2. Verdeckt das Bild. 3. Baut acht Minuten Baum und Wiese aus Erinnerung. 4. Nennt jede sichtbare Figur.",
     "win": "Baum, Wiese und mindestens zwei erkennbare Details stimmen mit der Vorlage überein.",
     "chaos": "Nur fünf Teile dürfen zweifarbig sein.",
     "templateSlug": "baum-auf-wiese",
@@ -2473,7 +2473,7 @@
       "▣ MODELLVORLAGE"
     ],
     "material": "Farbkreuz-Vorlage für 20 Sekunden. Vorlage: Farbkreuz (6 Teile); Kapazität laut Modellprüfung: 2/4/6 identische Kopien aus 1/2/3 Boxen.",
-    "rules": "1. Seht das Farbreuz 20 Sekunden. 2. Verdeckt die Vorlage. 3. Baut sechs Minuten ein spiegelgleiches Kreuz.",
+    "rules": "1. Seht das Farbreuz 20 Sekunden. 2. Verdeckt die Vorlage. 3. Baut acht Minuten ein spiegelgleiches Kreuz.",
     "win": "Mindestens vier Felder stimmen in Farbe und Lage überein.",
     "chaos": "Eine Achse wird vertauscht.",
     "templateSlug": "farbkreuz",
@@ -3113,7 +3113,7 @@
       "▣ MODELLVORLAGE"
     ],
     "material": "Mini-Roboter-Satz plus kleine Zusatzteile. Vorlage: Mini-Roboter (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
-    "rules": "1. Teilt Kopf, Körper, Arme und Beine. 2. Baut sechs Minuten. 3. Fügt eine sichtbare Bewegung hinzu.",
+    "rules": "1. Teilt Kopf, Körper, Arme und Beine. 2. Baut acht Minuten. 3. Fügt eine sichtbare Bewegung hinzu.",
     "win": "Der Roboter steht frei und mindestens ein bewegliches Bauteil funktioniert.",
     "chaos": "Nur vier Teile dürfen in einer Rolle liegen.",
     "templateSlug": "mini-roboter",
@@ -3133,7 +3133,7 @@
       "▣ MODELLVORLAGE"
     ],
     "material": "Frachtfloß-Satz und drei Ladegruppen. Vorlage: Frachtfloß (10 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
-    "rules": "1. Baut sechs Minuten das Floß. 2. Verteilt drei Ladungsgruppen. 3. Prüft Gleichgewicht auf ebener Fläche.",
+    "rules": "1. Baut acht Minuten das Floß. 2. Verteilt drei Ladungsgruppen. 3. Prüft Gleichgewicht auf ebener Fläche.",
     "win": "Das Floß steht frei und alle Ladungen bleiben zehn Sekunden liegen.",
     "chaos": "Eine Ladung darf über eine Seite ragen.",
     "templateSlug": "frachtfloss",
@@ -3193,7 +3193,7 @@
       "▣ MODELLVORLAGE"
     ],
     "material": "Mini-Giraffe-Satz. Vorlage: Mini-Giraffe (12 Teile); Kapazität laut Modellprüfung: 1/2/3 identische Kopien aus 1/2/3 Boxen.",
-    "rules": "1. Teilt Hals, Körper und Beine. 2. Baut sechs Minuten gemeinsam. 3. Prüft freien Stand.",
+    "rules": "1. Teilt Hals, Körper und Beine. 2. Baut acht Minuten gemeinsam. 3. Prüft freien Stand.",
     "win": "Die Giraffe steht frei und Hals, Körper und Beine sind erkennbar.",
     "chaos": "Ein Teil muss eine andere Hauptfarbe erhalten.",
     "templateSlug": "mini-giraffe",
