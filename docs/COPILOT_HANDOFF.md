@@ -4,11 +4,11 @@
 Aus dem gelieferten **V27-HTML-Starter** eine stabile, mobile-first, statische Mini-App machen und über GitHub Pages veröffentlichen. Der spätere **V28 UX Refinement**-Stand ist nicht im ZIP enthalten; dessen Verbesserungen erst gezielt nach Stabilisierung übertragen.
 
 ## Ausgangslage
-- 100 Challenges in sieben Kapiteln A–G, feste IDs (A-001 etc.).
+- 135 Challenges in sieben Kapiteln A–G, feste IDs (A-001 etc.).
 - Dunkles Schwarz-Gold-Design, Blueprint-Bilder, Start Here, Christmas Run, LEGO-Inventar.
 - Spielmodus mit Regeln, Timer, W6-Würfel, Teamgenerator, Favoriten, Sternebewertungen und zusätzlichen Namen.
 - Vorhandenes JavaScript und CSS wurden nur aus HTML ausgelagert.
-- `data/challenges.json` wurde aus den 100 Karten exportiert, ist **noch nicht** mit dem Renderer verbunden.
+- `data/challenges.json` wurde aus den 135 Karten exportiert, ist **noch nicht** mit dem Renderer verbunden.
 
 ## Verbindliche Arbeitsweise
 - Zuerst **lokal starten und bestehendes Verhalten prüfen**. Fehler dokumentieren, nicht blind umstrukturieren.
@@ -19,7 +19,7 @@ Aus dem gelieferten **V27-HTML-Starter** eine stabile, mobile-first, statische M
 
 ## Phase 1: Funktionalität sichern
 1. Browserkonsole prüfen; CSS, JS und alle Bilder laden ohne 404.
-2. 100 Karten und Kapitel A–G zählen, Suche, Filter, Favoriten, Bewertungen testen.
+2. 135 Karten und Kapitel A–G zählen, Suche, Filter, Favoriten, Bewertungen testen.
 3. Jede Challenge lässt sich öffnen und schließen; Timer startet/pausiert/resetet, W6 zeigt 1–6.
 4. Personen auswählen, hinzufügen, löschen; 2er-/3er-Teams auslosen, Jokerfälle prüfen.
 5. Mobile Breiten 320, 375, 390, 768 px: kein horizontaler Overflow, große Touch-Ziele.
@@ -34,7 +34,7 @@ Aus dem gelieferten **V27-HTML-Starter** eine stabile, mobile-first, statische M
 
 ## Phase 3: Datenstruktur nur wenn stabil
 - Eine **einzige** führende Datenquelle definieren: `data/challenges.json` und daraus Karten rendern **oder** den HTML-Katalog bewusst beibehalten. Nicht parallel divergierende Inhalte pflegen.
-- Bei JSON-Migration sämtliche 100 IDs, Regeln, Siegbedingungen und Chaosvarianten 1:1 vergleichen.
+- Bei JSON-Migration sämtliche 135 IDs, Regeln, Siegbedingungen und Chaosvarianten 1:1 vergleichen.
 - Such- und Sortierlogik, Bewertungen und Favoriten mit bestehenden LocalStorage-Keys kompatibel halten; Migration nur falls nötig.
 
 ## Phase 4: GitHub Pages
@@ -44,7 +44,7 @@ Aus dem gelieferten **V27-HTML-Starter** eine stabile, mobile-first, statische M
 - URL am Smartphone testen. Keine Veröffentlichung als erledigt melden, bevor die Pages-URL tatsächlich funktioniert.
 
 ## Abnahmekriterien
-- 100 eindeutige Challenges; alle sieben Kapitel.
+- 135 eindeutige Challenges; alle sieben Kapitel.
 - Keine Konsolenfehler oder fehlenden Bilder; keine horizontalen Scrollbalken bei 320 px.
 - Challenge Finder, Teamgenerator, Timer, Würfel, Bewertungen und Favoriten funktionieren.
 - Keine verlorenen Inhalte oder veränderten Challenge-IDs.
