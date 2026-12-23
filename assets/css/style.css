@@ -1332,3 +1332,117 @@ body.players-open{
     grid-template-columns:repeat(4,minmax(0,1fr));
   }
 }
+
+/* Blueprint chapter motifs: visible, compact and subordinate to the heading. */
+@media (min-width:768px){
+  .chapter-group>summary.chapter{
+    grid-template-columns:50px minmax(0,1fr) 112px 24px;
+  }
+  .chapter-art{
+    display:block!important;
+    grid-column:3;
+    width:112px;
+    height:72px;
+    object-fit:contain;
+    opacity:.34;
+    filter:grayscale(.2) contrast(1.15);
+  }
+  .chapter-group[open] .chapter-art{
+    opacity:.48;
+  }
+  .chapter-copy{
+    grid-column:2;
+  }
+  .chapter-group>summary.chapter:after{
+    grid-column:4;
+  }
+}
+
+@media (min-width:768px) and (max-width:1199px){
+  .chapter-group>summary.chapter{
+    grid-template-columns:46px minmax(0,1fr) 82px 22px;
+  }
+  .chapter-art{
+    width:82px;
+    height:62px;
+  }
+}
+
+@media (max-width:767px){
+  .chapter-art{
+    display:block;
+    width:56px;
+    height:50px;
+    opacity:.26;
+  }
+}
+
+/* Desktop overview correction: three independent full-width tiles. */
+@media (min-width:768px){
+  .desktop-overview{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    width:100%;
+    margin:0 0 16px;
+  }
+  .desktop-overview>.panel{
+    width:100%;
+    margin:0;
+    padding:18px 20px;
+  }
+  .desktop-overview>.panel h2{
+    font-size:1.35rem;
+  }
+  .desktop-overview .intro-steps{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:10px;
+  }
+  .desktop-overview .intro-steps>div{
+    min-height:58px;
+  }
+  .desktop-overview .intro-steps small{
+    display:block;
+  }
+  .desktop-overview .intro-rule{
+    display:block;
+  }
+  .desktop-overview .christmas-links{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:6px;
+  }
+  .desktop-overview .christmas-links a{
+    min-height:48px;
+    grid-template-columns:38px minmax(0,1fr);
+    grid-template-rows:auto auto;
+  }
+  .desktop-overview .christmas-links strong,
+  .desktop-overview .christmas-links small{
+    display:block;
+    min-width:0;
+    white-space:normal;
+    overflow:visible;
+    text-overflow:clip;
+  }
+  .desktop-overview .inventory-summary{
+    display:block;
+  }
+  .desktop-overview .inventory-summary .inventory-copy{
+    min-width:0;
+  }
+  .desktop-overview .inventory-summary .inventory-visual,
+  .desktop-overview .inventory-summary .inventory-hint{
+    display:none;
+  }
+  .desktop-overview .inventory-summary .inventory-stats{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    max-width:650px;
+    margin:10px 0;
+  }
+  .desktop-overview .inventory-summary .inventory-link{
+    display:inline-flex;
+    width:auto;
+  }
+}
