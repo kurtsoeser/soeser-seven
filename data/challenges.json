@@ -405,10 +405,7 @@
     "material": "Zwei vergleichbare 12-Stein-Sets je Team",
     "rules": "Je Team erhält der Architekt 12 Steine und baut hinter einem Sichtschutz 60 Sekunden ein Modell. Der Partner bekommt dieselben Steintypen. Der Architekt beschreibt 3 Minuten lang ausschließlich mit Worten; zeigen, berühren und vormachen sind verboten. Danach werden beide Modelle nebeneinandergestellt.",
     "win": "Zählt Steine, die in Farbe, Position und Verbindung richtig sitzen. Mehr Treffer gewinnen; bei Gleichstand neue Runde mit 8 Steinen.",
-    "chaos": "Der Architekt darf keine Farbnamen verwenden.",
-    "templateSlug": "leuchtturm",
-    "templateVisibility": "visible",
-    "templatePair": ""
+    "chaos": "Der Architekt darf keine Farbnamen verwenden."
   },
   {
     "id": "C-202",
@@ -493,10 +490,7 @@
     "material": "Je Zweierteam zwei Sätze mit je zwölf 1×2-Steinen; zwei Papierraster, Timer",
     "rules": "Eine Person legt auf ihrem Raster ein Muster. Die andere legt es gleichzeitig spiegelverkehrt. Beide dürfen reden, aber nicht auf dem anderen Raster bauen. Nach vier Minuten Hände weg.",
     "win": "Ein Punkt pro gespiegeltem Stein mit richtiger Lage und Ausrichtung. Farbe zählt nicht.",
-    "chaos": "Nach zwei Minuten nicht mehr sprechen.",
-    "templateSlug": "farbenfenster",
-    "templateVisibility": "visible",
-    "templatePair": "farbenfenster-paar"
+    "chaos": "Nach zwei Minuten nicht mehr sprechen."
   },
   {
     "id": "C-207",

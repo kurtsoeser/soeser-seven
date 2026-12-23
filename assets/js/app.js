@@ -199,7 +199,29 @@ updateHeaderCount();
 
 (()=>{
 let modelManifest=null;
-fetch('assets/models/manifest.json').then(r=>r.ok?r.json():null).then(data=>{modelManifest=data}).catch(()=>{modelManifest=null});
+let activeTemplateCardId='';
+let manifestRequest=0;
+fetch('assets/models/manifest.json').then(r=>{
+ if(!r.ok)throw new Error('Manifest konnte nicht geladen werden');
+ return r.json();
+}).then(data=>{
+ modelManifest=data;
+ const active=document.getElementById('playId')?.textContent;
+ if(active){
+  const card=document.getElementById(active);
+  if(card?.dataset.templateSlug)setTemplateForCard(card);
+ }
+}).catch(()=>{
+ modelManifest=null;
+ const active=document.getElementById('playId')?.textContent;
+ const area=document.getElementById('playTemplate');
+ if(area&&!area.hidden){
+  const name=document.getElementById('playTemplateName');
+  const capacity=document.getElementById('playTemplateCapacity');
+  name.textContent='Vorlage derzeit nicht verfügbar';
+  capacity.textContent='Die Modellinformation konnte nicht geladen werden.';
+ }
+});
 
 function templateArea(){
  let area=document.getElementById('playTemplate');
@@ -223,18 +245,23 @@ function modelCapacity(model){
 }
 
 function pairCapacity(pair){
- const cap=(pair?.capacityForOneOfEach || pair?.capacityForOneEach || pair?.capacityForOneOfEachPair)?.maxCopiesPooledByBoxCount;
+ const cap=pair?.capacityForOneOfEach?.maxCopiesPooledByBoxCount;
  if(!cap)return '';
  return `Vergleichspaar · ein Modell von jeder Variante aus 1/2/3 Boxen: ${cap['1']}/${cap['2']}/${cap['3']}`;
 }
 
-function resetTemplate(){
+function clearTemplateArea(){
+ activeTemplateCardId='';
  const area=document.getElementById('playTemplate');
  if(!area)return;
  area.hidden=true;
- area.querySelectorAll('.play-template-images img').forEach(img=>{img.hidden=true;img.removeAttribute('src')});
+ area.querySelector('.play-template-images')?.replaceChildren();
+ const name=document.getElementById('playTemplateName');
+ const capacity=document.getElementById('playTemplateCapacity');
  const toggle=document.getElementById('playTemplateToggle');
- if(toggle)toggle.textContent='Vorlage zeigen';
+ if(name)name.textContent='';
+ if(capacity)capacity.textContent='';
+ if(toggle){toggle.textContent='Vorlage zeigen';toggle.setAttribute('aria-pressed','false')}
 }
 
 function ensureTemplateImage(id,alt,src){
@@ -252,68 +279,106 @@ function ensureTemplateImage(id,alt,src){
  return img;
 }
 
+function renderTemplateImages(model,pair,visibility){
+ const container=document.querySelector('.play-template-images');
+ container.replaceChildren();
+ const list=pair?.modelSlugs?.length===2
+  ? pair.modelSlugs.map(slug=>modelManifest.models.find(m=>m.slug===slug)).filter(Boolean)
+  : [model];
+ const show=visibility==='visible';
+ for(let i=0;i<list.length;i++){
+  const item=list[i];
+  const img=document.createElement('img');
+  img.id=i===0?'playTemplateImageA':'playTemplateImageB';
+  img.loading='lazy';
+  img.alt=show?item.alt:'';
+  img.src=show?'assets/models/'+item.image:'';
+  img.hidden=!show;
+  container.append(img);
+ }
+}
+
 function setTemplateForCard(card){
- if(!card)return resetTemplate();
+ if(!card)return clearTemplateArea();
  const slug=card.dataset.templateSlug||'';
- if(!slug)return resetTemplate();
+ activeTemplateCardId=card.id;
+ if(!slug)return clearTemplateArea();
  const area=templateArea();
  if(!area)return;
+ area.hidden=false;
  const toggle=document.getElementById('playTemplateToggle');
  const name=document.getElementById('playTemplateName');
  const capacity=document.getElementById('playTemplateCapacity');
- const model=modelManifest?.models?.find(m=>m.slug===slug);
- if(!model){area.hidden=true;return}
  const pairId=card.dataset.templatePair||'';
- const pair=pairId?modelManifest.comparisonPairs?.find(p=>p.id===pairId):null;
- name.textContent=model.name;
- capacity.textContent=pair?pairCapacity(pair):modelCapacity(model);
- const imgA=ensureTemplateImage('playTemplateImageA',model.alt,'assets/models/'+model.image);
- let imgB=null;
- if(pair&&pair.modelSlugs?.length===2){
-  const second=modelManifest.models.find(m=>m.slug===pair.modelSlugs[1]);
-  if(second){
-   imgB=ensureTemplateImage('playTemplateImageB',second.alt,'assets/models/'+second.image);
-  }
+ const pair=pairId?modelManifest?.comparisonPairs?.find(p=>p.id===pairId):null;
+ if(!modelManifest){
+  name.textContent='Vorlage wird geladen';
+  capacity.textContent='';
+  document.querySelector('.play-template-images')?.replaceChildren();
+  toggle.disabled=true;
+  toggle.textContent='Vorlage laden';
+  toggle.setAttribute('aria-pressed','false');
+  return;
  }
- const visibleDefault=card.dataset.templateVisibility==='visible';
- area.hidden=false;
- if(visibleDefault){
-  imgA.hidden=false;
-  if(pair&&imgB?.src)imgB.hidden=false;
-  toggle.textContent='Vorlage ausblenden';
- }else{
-  imgA.hidden=true;
-  if(imgB)imgB.hidden=true;
+ toggle.disabled=false;
+ const model=modelManifest.models.find(m=>m.slug===slug);
+ if(!model){
+  name.textContent='Vorlage nicht verfügbar';
+  capacity.textContent='Die Modellinformation konnte nicht gefunden werden.';
+  document.querySelector('.play-template-images')?.replaceChildren();
+  toggle.disabled=true;
+  toggle.textContent='Vorlage nicht verfügbar';
+  toggle.setAttribute('aria-pressed','false');
+  return;
+ }
+ const visibility=card.dataset.templateVisibility==='hidden'?'hidden':'visible';
+ if(visibility==='hidden'){
+  name.textContent='Verdeckte Vorlage';
+  capacity.textContent='';
+  renderTemplateImages(model,pair,'hidden');
   toggle.textContent='Vorlage zeigen';
+  toggle.setAttribute('aria-pressed','false');
+  toggle.disabled=false;
+ }else{
+  name.textContent=model.name;
+  capacity.textContent=pair?pairCapacity(pair):modelCapacity(model);
+  renderTemplateImages(model,pair,'visible');
+  toggle.textContent='Vorlage ausblenden';
+  toggle.setAttribute('aria-pressed','true');
+  toggle.disabled=false;
  }
- if(toggle.dataset.bound!=='1'){
-  toggle.dataset.bound='1';
-  toggle.addEventListener('click',()=>{
-   const showing=imgA.hidden===false;
-   imgA.hidden=showing;
-   if(pairId&&imgB?.src)imgB.hidden=showing;
-   toggle.textContent=showing?'Vorlage zeigen':'Vorlage ausblenden';
-  });
- }
+ toggle.onclick=null;
+ toggle.onclick=()=>{
+  if(activeTemplateCardId!==card.id)return;
+  const areaImages=document.querySelectorAll('.play-template-images img');
+  const currentlyShown=[...areaImages].some(img=>!img.hidden&&img.src);
+  if(visibility==='hidden'){
+   renderTemplateImages(model,pair,currentlyShown?'hidden':'visible');
+   toggle.textContent=currentlyShown?'Vorlage zeigen':'Vorlage ausblenden';
+   toggle.setAttribute('aria-pressed',currentlyShown?'false':'true');
+  }else{
+   renderTemplateImages(model,pair,currentlyShown?'hidden':'visible');
+   toggle.textContent=currentlyShown?'Vorlage zeigen':'Vorlage ausblenden';
+   toggle.setAttribute('aria-pressed',currentlyShown?'false':'true');
+  }
+ };
 }
 
 document.querySelectorAll('[data-play]').forEach(button=>{
  button.addEventListener('click',()=>{
-  setTimeout(()=>{
-   const id=document.getElementById('playId')?.textContent||button.dataset.play;
-   const card=document.getElementById(id);
-   setTemplateForCard(card);
-  },0);
+  const id=button.dataset.play;
+  const card=document.getElementById(id);
+  setTemplateForCard(card);
  });
 });
 const closeButton=document.getElementById('playClose');
-closeButton?.addEventListener('click',resetTemplate);
-document.getElementById('playPrev')?.addEventListener('click',()=>setTimeout(()=>{
+closeButton?.addEventListener('click',clearTemplateArea);
+document.getElementById('playPrev')?.addEventListener('click',()=>{
  const id=document.getElementById('playId')?.textContent;
  setTemplateForCard(document.getElementById(id));
-},0));
-document.getElementById('playNext')?.addEventListener('click',()=>setTimeout(()=>{
+});
+document.getElementById('playNext')?.addEventListener('click',()=>{
  const id=document.getElementById('playId')?.textContent;
  setTemplateForCard(document.getElementById(id));
-},0));
+});
 })();
