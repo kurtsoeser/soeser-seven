@@ -194,5 +194,5 @@ document.querySelector('#teamClearAll')?.addEventListener('click',()=>setTimeout
 document.querySelector('#addPlayerForm')?.addEventListener('submit',()=>setTimeout(updateHeaderCount,0));
 teamRoot?.addEventListener('click',()=>setTimeout(updateHeaderCount,0));
 updateHeaderCount();
-[...catalog.querySelectorAll('.chapter-group')].forEach(group=>group.open=true);
+[...catalog.querySelectorAll('.chapter-group')].forEach(group=>group.open=false);
 })();
