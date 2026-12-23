@@ -123,7 +123,7 @@ if(playerFilter){
 })();
 
 (() => {
-const desktop=window.matchMedia('(min-width:1024px)');
+const topLayoutMedia=window.matchMedia('(min-width:320px)');
 const wrap=document.querySelector('.wrap');
 const header=wrap?.querySelector('header');
 const intro=wrap?.querySelector('.intro');
@@ -135,20 +135,17 @@ if(!wrap||!header||!intro||!people||!finder||!playHint||!catalog)return;
 const panels=[...intro.querySelectorAll(':scope>.panel')];
 if(panels.length<3)return;
 const [start,christmas,inventory]=panels;
-let shell=null;
-function enterDesktop(){
- if(shell||!desktop.matches)return;
- shell=document.createElement('div');
- shell.className='desktop-shell';
- const left=document.createElement('aside');
- left.className='desktop-left';
- const right=document.createElement('main');
- right.className='desktop-main';
+let topLayout=null;
+function enterTopLayout(){
+ if(topLayout||!topLayoutMedia.matches)return;
+ topLayout=document.createElement('section');
+ topLayout.className='top-workflow-layout';
  people.open=false;
  const nav=document.createElement('nav');
- nav.className='desktop-quick-nav';
- nav.setAttribute('aria-label','Schnellnavigation');
- nav.innerHTML='<a href="#"><span>1</span><strong>Start Here</strong></a><a href="#search-panel"><span>2</span><strong>Mission finden</strong></a><a href="#catalog"><span>3</span><strong>Kapitel starten</strong></a><a href="#B-110"><span>4</span><strong>Christmas Run</strong></a><a href="https://www.bricklink.com/catalogItemInv.asp?S=10696-1&amp;v=0&amp;bt=0&amp;sortBy=0&amp;sortAsc=A" target="_blank" rel="noopener noreferrer"><span>5</span><strong>LEGO-Inventar</strong></a>';
+ nav.className='top-workflow-nav';
+ nav.setAttribute('aria-label','Arbeitsnavigation');
+ nav.append(people);
+ nav.insertAdjacentHTML('beforeend','<a href="#"><strong>Start Here</strong></a><a href="#search-panel"><strong>Mission finden</strong></a><a href="#catalog"><strong>Kapitel starten</strong></a><a href="#B-110"><strong>Christmas Run</strong></a><a href="https://www.bricklink.com/catalogItemInv.asp?S=10696-1&amp;v=0&amp;bt=0&amp;sortBy=0&amp;sortAsc=A" target="_blank" rel="noopener noreferrer"><strong>LEGO-Inventar</strong></a>');
  nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',event=>{
   const href=link.getAttribute('href');
   if(href==='#'){
@@ -156,33 +153,40 @@ function enterDesktop(){
    header.scrollIntoView({behavior:'smooth',block:'start'});
    return;
   }
-  const target=document.querySelector(href);
-  if(!target)return;
-  event.preventDefault();
-  if(target.id==='search-panel')target.open=true;
-  if(target.tagName==='DETAILS')target.open=true;
-  target.scrollIntoView({behavior:'smooth',block:'start'});
+  if(href.startsWith('#')){
+   const target=document.querySelector(href);
+   if(!target)return;
+   event.preventDefault();
+   if(target.id==='search-panel')finder.open=true;
+   if(target.classList?.contains('chapter-group'))target.open=true;
+   if(href==='#B-110'){
+    const card=document.getElementById('B-110');
+    const group=card?.closest('.chapter-group');
+    if(group)group.open=true;
+    card?.scrollIntoView({behavior:'smooth',block:'start'});
+    return;
+   }
+   target.scrollIntoView({behavior:'smooth',block:'start'});
+  }
  }));
- left.append(people,nav);
- right.append(finder,catalog);
- [...catalog.querySelectorAll('.chapter-group')].forEach(group=>group.open=true);
- shell.append(left,right);
- wrap.insertBefore(shell,header.nextSibling);
+ topLayout.append(nav,finder);
+ wrap.insertBefore(topLayout,header.nextSibling);
+ wrap.insertBefore(catalog,topLayout.nextSibling);
  intro.remove();
+ [...catalog.querySelectorAll('.chapter-group')].forEach(group=>group.open=true);
 }
-function leaveDesktop(){
- if(!shell)return;
- wrap.insertBefore(intro,shell);
+function leaveTopLayout(){
+ if(!topLayout)return;
+ wrap.insertBefore(intro,topLayout);
  intro.append(start,christmas,inventory,people,finder);
- wrap.insertBefore(playHint,shell);
- wrap.insertBefore(catalog,shell);
- shell.remove();
- shell=null;
+ wrap.insertBefore(playHint,catalog);
+ topLayout.remove();
+ topLayout=null;
 }
-function syncDesktop(){
- if(desktop.matches)enterDesktop();
- else leaveDesktop();
+function syncTopLayout(){
+ if(topLayoutMedia.matches)enterTopLayout();
+ else leaveTopLayout();
 }
-syncDesktop();
-desktop.addEventListener?.('change',syncDesktop);
+syncTopLayout();
+topLayoutMedia.addEventListener?.('change',syncTopLayout);
 })();

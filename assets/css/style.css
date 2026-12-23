@@ -514,3 +514,294 @@ header .lead{margin:0 0 20px;max-width:720px}
     grid-column:auto;
   }
 }
+
+/* Horizontal desktop workflow: top navigation, one finder toolbar, full-width catalog. */
+.top-workflow-layout{
+  min-width:0;
+}
+.top-workflow-nav{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  min-width:0;
+  margin:12px 0;
+}
+.top-workflow-nav>a{
+  flex:1 1 145px;
+  min-width:145px;
+}
+.top-workflow-nav>details{
+  flex:1 1 180px;
+  min-width:180px;
+}
+.top-workflow-nav>a,
+.top-workflow-nav>details>summary{
+  min-height:46px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  border:1px solid #4b422f;
+  border-radius:9px;
+  background:#171717;
+  color:var(--ink);
+  text-decoration:none;
+  font-size:.82rem;
+  font-weight:800;
+  white-space:nowrap;
+  padding:8px 13px;
+  cursor:pointer;
+  list-style:none;
+}
+.top-workflow-nav>a:hover,
+.top-workflow-nav>a:focus-visible,
+.top-workflow-nav>details>summary:hover,
+.top-workflow-nav>details>summary:focus-visible{
+  border-color:#9a7a3a;
+  background:#211d16;
+  outline:none;
+}
+.top-workflow-nav>details>summary::-webkit-details-marker{
+  display:none;
+}
+.top-workflow-nav>details{
+  position:relative;
+  flex:0 0 auto;
+}
+.top-workflow-nav>details.people-panel{
+  flex:0 0 230px;
+  width:230px!important;
+  margin:0!important;
+}
+.top-workflow-nav>details.people-panel>summary{
+  flex-wrap:nowrap;
+  gap:6px;
+  padding:8px 10px;
+}
+.top-workflow-nav>details.people-panel .people-title{
+  font-size:.72rem;
+  white-space:nowrap;
+}
+.top-workflow-nav>details.people-panel>summary strong{
+  max-width:82px;
+  font-size:.68rem;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.top-workflow-nav>details>.team-panel{
+  position:absolute;
+  z-index:40;
+  top:calc(100% + 8px);
+  left:0;
+  width:min(520px,calc(100vw - 32px));
+  max-height:min(720px,calc(100vh - 150px));
+  overflow-y:auto;
+  background:#151515;
+  box-shadow:0 18px 45px rgba(0,0,0,.45);
+}
+.top-workflow-nav>details[open]>summary{
+  border-color:var(--gold);
+  color:var(--gold);
+}
+
+@media (min-width:768px){
+  .wrap{
+    max-width:none;
+    width:100%;
+  }
+  header{
+    min-height:190px;
+    padding:18px 0 16px;
+  }
+  header h1{
+    font-size:clamp(3.8rem,5.2vw,5.4rem);
+    margin:0 0 8px;
+  }
+  header .lead{
+    margin:0 0 8px;
+  }
+  .top-workflow-layout{
+    display:block;
+  }
+  .top-workflow-nav{
+    overflow-x:auto;
+    scrollbar-width:none;
+  }
+  .top-workflow-nav::-webkit-scrollbar{
+    display:none;
+  }
+  .top-workflow-layout #search-panel{
+    width:100%;
+    margin:0 0 28px;
+    border:1px solid #3b352a;
+    border-radius:10px;
+    background:#111;
+  }
+  .top-workflow-layout #search-panel>summary{
+    display:none;
+  }
+  .top-workflow-layout #search-panel .controls{
+    padding:10px;
+  }
+  .top-workflow-layout #search-panel .filters{
+    display:grid;
+    grid-template-columns:minmax(190px,1.45fr) repeat(4,minmax(110px,1fr));
+    gap:8px;
+  }
+  .top-workflow-layout #search-panel .filters label{
+    flex-basis:auto;
+  }
+  .top-workflow-layout #search-panel .actions{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:8px;
+    margin-top:8px;
+  }
+  .top-workflow-layout #search-panel .actions button{
+    width:100%;
+  }
+  .top-workflow-layout #search-panel .count{
+    margin:8px 0 0;
+  }
+  #playHint{
+    display:none;
+  }
+  #catalog{
+    min-width:0;
+  }
+  .chapter-group{
+    margin:0 0 36px;
+    border:0;
+    border-radius:0;
+    background:transparent;
+    overflow:visible;
+  }
+  .chapter-group>summary.chapter{
+    min-height:76px;
+    margin:0 0 14px;
+    padding:10px 14px;
+    border:1px solid #39352e;
+    border-radius:10px;
+    background:#171717;
+  }
+  .chapter-art{
+    display:none;
+  }
+  .chapter-group>summary.chapter{
+    grid-template-columns:50px minmax(0,1fr) 24px;
+  }
+  .chapter-letter{
+    width:48px;
+    height:48px;
+  }
+  .chapter-group .grid{
+    padding:0;
+  }
+  .card{
+    min-height:100%;
+  }
+  .card-description{
+    min-height:3.8em;
+  }
+  .rating{
+    margin-top:auto;
+  }
+}
+
+@media (min-width:768px) and (max-width:1023px){
+  .top-workflow-nav{
+    flex-wrap:nowrap;
+  }
+  .top-workflow-layout #search-panel .filters{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .top-workflow-layout #search-panel .actions{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .chapter-group .grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media (min-width:1024px) and (max-width:1179px){
+  .top-workflow-layout #search-panel .filters{
+    grid-template-columns:minmax(180px,1.35fr) repeat(4,minmax(100px,1fr));
+  }
+  .chapter-group .grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+}
+
+@media (min-width:1180px){
+  .top-workflow-layout #search-panel .filters{
+    grid-template-columns:minmax(220px,1.45fr) repeat(4,minmax(120px,1fr));
+  }
+  .chapter-group .grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+}
+
+@media (min-width:1440px){
+  .chapter-group .grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+  .card{
+    padding:20px;
+  }
+}
+
+@media (min-width:1800px){
+  .chapter-group .grid{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+  }
+}
+
+@media (max-width:767px){
+  .top-workflow-layout{
+    display:block;
+  }
+  .top-workflow-nav{
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    margin:10px 0;
+  }
+  .top-workflow-nav>a,
+  .top-workflow-nav>details.people-panel{
+    flex:0 0 auto;
+  }
+  .top-workflow-nav>a{
+    min-width:0;
+  }
+  .top-workflow-nav>details.people-panel{
+    width:230px!important;
+  }
+  .top-workflow-layout #search-panel{
+    width:100%;
+  }
+  .top-workflow-layout #search-panel .filters{
+    display:grid;
+    grid-template-columns:1fr;
+  }
+  .top-workflow-layout #search-panel .actions{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .top-workflow-layout #search-panel .actions button{
+    width:100%;
+  }
+  .top-workflow-layout #search-panel .count{
+    margin-top:8px;
+  }
+  .chapter-group .grid{
+    grid-template-columns:1fr;
+  }
+  .top-workflow-nav>details>.team-panel{
+    position:fixed;
+    top:16px;
+    left:16px;
+    right:16px;
+    width:auto;
+    max-height:calc(100vh - 32px);
+  }
+}
