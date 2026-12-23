@@ -148,7 +148,7 @@ function enterDesktop(){
  const nav=document.createElement('nav');
  nav.className='desktop-quick-nav';
  nav.setAttribute('aria-label','Schnellnavigation');
- nav.innerHTML='<a href="#"><span>1</span><strong>Start Here</strong></a><a href="#search-panel"><span>2</span><strong>Mission finden</strong></a><a href="#catalog"><span>3</span><strong>Kapitel starten</strong></a>';
+ nav.innerHTML='<a href="#"><span>1</span><strong>Start Here</strong></a><a href="#search-panel"><span>2</span><strong>Mission finden</strong></a><a href="#catalog"><span>3</span><strong>Kapitel starten</strong></a><a href="#B-110"><span>4</span><strong>Christmas Run</strong></a><a href="https://www.bricklink.com/catalogItemInv.asp?S=10696-1&amp;v=0&amp;bt=0&amp;sortBy=0&amp;sortAsc=A" target="_blank" rel="noopener noreferrer"><span>5</span><strong>LEGO-Inventar</strong></a>';
  nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',event=>{
   const href=link.getAttribute('href');
   if(href==='#'){

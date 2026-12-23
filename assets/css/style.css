@@ -258,8 +258,8 @@ header .lead{margin:0 0 20px;max-width:720px}
     width:100%;
   }
   header{
-    min-height:250px;
-    padding:28px 0 22px;
+    min-height:210px;
+    padding:20px 0 18px;
     border-bottom:0;
   }
   header>.eyebrow{
@@ -267,8 +267,9 @@ header .lead{margin:0 0 20px;max-width:720px}
   }
   header h1{
     max-width:760px;
-    margin:0 0 18px;
-    font-size:clamp(4.2rem,6vw,5.8rem);
+    margin:0 0 10px;
+    font-size:clamp(4.1rem,5.2vw,5.6rem);
+    line-height:.84;
   }
   header .lead{
     max-width:760px;
@@ -278,7 +279,7 @@ header .lead{margin:0 0 20px;max-width:720px}
     font-size:1.05rem;
   }
   .hero-family-line{
-    margin:10px 0 0;
+    margin:7px 0 0;
   }
   #playHint{
     display:none;
@@ -384,19 +385,16 @@ header .lead{margin:0 0 20px;max-width:720px}
   }
   .search-panel .filters{
     display:grid;
-    grid-template-columns:repeat(6,minmax(0,1fr));
+    grid-template-columns:minmax(190px,1.45fr) repeat(4,minmax(110px,1fr));
     gap:8px;
   }
   .search-panel .filters label{
     min-width:0;
   }
-  .search-panel .filters label:first-child{
-    grid-column:span 2;
-  }
   .search-panel .actions{
-    display:flex;
-    align-items:center;
-    flex-wrap:wrap;
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:8px;
     margin-top:8px;
   }
   .search-panel .actions button{
@@ -416,12 +414,12 @@ header .lead{margin:0 0 20px;max-width:720px}
     overflow:visible;
   }
   .chapter-group>summary.chapter{
-    min-height:72px;
-    margin:0 0 12px;
-    padding:10px 14px;
+    min-height:78px;
+    margin:0 0 14px;
+    padding:12px 16px;
     background:#171717;
     border:1px solid #39352e;
-    border-radius:12px;
+    border-radius:10px;
   }
   .chapter-art{
     display:none;
@@ -430,8 +428,9 @@ header .lead{margin:0 0 20px;max-width:720px}
     grid-template-columns:48px minmax(0,1fr) 24px;
   }
   .chapter-letter{
-    width:46px;
-    height:46px;
+    width:50px;
+    height:50px;
+    border-radius:10px;
   }
   .chapter-group>summary.chapter:after{
     grid-column:3;
@@ -472,6 +471,9 @@ header .lead{margin:0 0 20px;max-width:720px}
   }
   .search-panel .filters label:first-child{
     grid-column:span 2;
+  }
+  .search-panel .actions{
+    grid-template-columns:repeat(2,minmax(0,1fr));
   }
 }
 
